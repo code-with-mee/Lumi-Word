@@ -27,6 +27,7 @@ Decisions made by the project owner. Docs (PLAN, FEATURES, SCREENS, TECH_SPEC, C
 | D21 | 2026-12-05 | Visual style | **Clean, professional, tactile**: raised 3D buttons (gloss face, light top rim, darker lip, soft drop shadow), cream letter keys, recessed answer wells, refined palettes for all 3 themes, real Bold/ExtraBold fonts | `UI/Polish.uss` loads last on every screen. Press = sink into the lip in 0.07 s; release = spring back (ease-out-back 0.34 s). Pages enter with fade + slide + 0.96→1 scale (0.42 s). Reduced motion turns it all off. |
 | D22 | 2026-12-05 | Music | **"Starlit lullaby"**: original 48 s procedural loop (80 BPM, F major): warm pad, soft bass, harp arpeggio, celesta melody, sparkles, light reverb | Still no audio files (SoundSynth.MusicLoop). Calm enough for thinking; fades in when ready. Preview: Docs/audio/starlit_lullaby_preview.wav (not in git). |
 | D23 | 2026-12-05 | Default theme | **Daybreak (light) is the default** for new players; listed first in Settings | PlayerData.theme default, ThemeService fallback and every screen's starting class use Daybreak. Night Sky and Aurora stay free in Settings. |
+| D24 | 2026-12-05 | Source control | **GitHub remote added** (replaces D11 local-only): https://github.com/code-with-mee/Lumi-Word | Push `main` there. `Reference/` (third-party APK) and `*.apk` stay gitignored and are never pushed. |
 
 ## Open decisions
 | Topic | Needed by |
