@@ -28,6 +28,9 @@ namespace Lumi.UI
         static bool _back;
         static bool _busy;
 
+        /// <summary>Editor: forget a transition left half-way when Play Mode was stopped (domain reload is off).</summary>
+        internal static void ResetStatics() { _back = false; _busy = false; }
+
         /// <summary>Call from a screen's OnEnable with the UXML root (".lumi-root").</summary>
         public static void PlayEnter(VisualElement lumiRoot)
         {

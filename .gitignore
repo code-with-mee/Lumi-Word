@@ -34,3 +34,4 @@ crashlytics-build.properties
 
 # Generated
 /Docs/tools/out/
+Docs/audio/*.wav

@@ -59,6 +59,21 @@ namespace Lumi.UI
             root.schedule.Execute(Boot).StartingIn(250);
         }
 
+        /// <summary>
+        /// The project enters Play Mode without a domain reload (faster iteration), so static state from the last
+        /// session survives. Reset it before any scene loads, or EnsureBooted would skip creating the audio object etc.
+        /// </summary>
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics()
+        {
+            Services.Clear();
+            EventBus.Clear();
+            GameLaunch.ReplayIndex = -1;
+            SettingsScreen.ReturnScene = MainScene;
+            ScreenTransition.ResetStatics();
+            LocalLog.Stop();                         // EnsureBooted starts it again
+        }
+
         public static void EnsureBooted()
         {
             if (Services.Has<SaveService>()) return;

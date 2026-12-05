@@ -11,9 +11,9 @@ namespace Lumi.Gameplay
     public static class SoundSynth
     {
         public const int SampleRate = 44100;
-        public const int MusicChordSeconds = 5;
-        public const int MusicChords = 4;
-        public const int MusicSeconds = MusicChordSeconds * MusicChords;     // 20 s loop
+        public const int MusicBpm = 80;
+        public const int MusicBars = 16;
+        public const int MusicSeconds = MusicBars * 4 * 60 / MusicBpm;       // 48 s loop
 
         /// <summary>Every cue name <see cref="Cue"/> understands (UiCueEvent names plus "hint").</summary>
         public static readonly string[] CueNames =
@@ -160,76 +160,190 @@ namespace Lumi.Gameplay
         // ---------- music ----------
 
         /// <summary>
-        /// Calm ambient pad, <see cref="MusicSeconds"/> long, loops seamlessly: four soft chords (Cmaj7, Am7, Fmaj7, G6)
-        /// with slow swells, a few quiet bell notes and a slow tremolo LFO. Every note's tail is wrapped to the start
-        /// and the LFO runs a whole number of cycles, so the end flows into the beginning.
+        /// "Starlit lullaby": an original, calm loop of <see cref="MusicSeconds"/> seconds (16 bars at 80 BPM, F major).
+        /// Layers: warm detuned pad · soft round bass on beats 1 and 3 · quiet harp arpeggio · celesta melody in two
+        /// 8-bar phrases · tiny high sparkles at each phrase start · light reverb. Every tail wraps to the start and the
+        /// reverb runs over the loop twice (second pass kept), so the end flows into the beginning with no seam.
         /// </summary>
         public static float[] MusicLoop(int rate = SampleRate)
         {
-            double[][] chords =
-            {
-                new[] { 130.81, 164.81, 196.00, 246.94 },   // Cmaj7
-                new[] { 110.00, 130.81, 164.81, 196.00 },   // Am7
-                new[] { 87.31, 130.81, 164.81, 220.00 },    // Fmaj7 (voiced F A C E)
-                new[] { 98.00, 146.83, 196.00, 246.94 },    // G (G D G B)
-            };
-            int seg = MusicChordSeconds * rate;
-            int total = seg * chords.Length;
+            int total = MusicSeconds * rate;
             var acc = new double[total];
-            double attack = 1.8, release = 2.4;
-            int noteLen = seg + (int)(release * rate);
+            double beat = 60.0 / MusicBpm;          // 0.75 s
+            double bar = beat * 4;                   // 3 s
+
+            // chord every 2 bars: (bass, pad voices) as MIDI notes
+            (int bass, int[] pad)[] chords =
+            {
+                (41, new[] { 53, 57, 60, 64 }),   // Fmaj7
+                (45, new[] { 52, 55, 57, 60 }),   // Am7
+                (46, new[] { 53, 57, 58, 62 }),   // Bbmaj7
+                (48, new[] { 52, 55, 60, 62 }),   // C add9
+                (50, new[] { 53, 57, 60, 62 }),   // Dm7
+                (45, new[] { 52, 55, 60, 64 }),   // Am7
+                (46, new[] { 53, 57, 58, 62 }),   // Bbmaj7
+                (48, new[] { 53, 55, 60, 65 }),   // Csus4 (bar 15) → C (bar 16) handled below
+            };
 
             for (int c = 0; c < chords.Length; c++)
             {
-                int start = c * seg;
-                foreach (var f in chords[c])
-                {
-                    double ampNote = f < 100 ? 0.8 : 0.6;
-                    double pA = 0, pB = 0, pC = 0;
-                    double dA = f * 0.9988 / rate, dB = f * 1.0012 / rate, dC = f * 2.0 / rate;
-                    for (int i = 0; i < noteLen; i++)
+                double t0 = c * 2 * bar;
+                var (bassNote, pad) = chords[c];
+                // pad: slow swell, held 2 bars, long release that overlaps the next chord
+                foreach (var m in pad) AddPad(acc, rate, t0, Midi(m), 2 * bar, 0.16);
+                // bass: beats 1 and 3 of both bars
+                for (int b = 0; b < 4; b++) AddBass(acc, rate, t0 + b * 2 * beat, Midi(bassNote), 0.30);
+                // harp arpeggio: eighth notes over the pad voices an octave up, soft and swaying
+                int[] order = { 0, 1, 2, 3, 2, 1, 2, 3 };
+                for (int barI = 0; barI < 2; barI++)
+                    for (int e = 0; e < 8; e++)
                     {
-                        double t = (double)i / rate;
-                        double env;
-                        if (t < attack) env = Smooth(t / attack);
-                        else if (i < seg) env = 1.0;
-                        else env = 0.5 + 0.5 * Math.Cos(Math.PI * (t - (double)seg / rate) / release);
-                        double v = SinCycles(pA) + SinCycles(pB) + 0.22 * SinCycles(pC);
-                        acc[(start + i) % total] += ampNote * env * v;
-                        pA += dA; pB += dB; pC += dC;
-                        if (pA > 1) pA -= 1; if (pB > 1) pB -= 1; if (pC > 1) pC -= 1;
+                        int[] voices = pad;
+                        if (c == 7 && barI == 1) voices = new[] { 52, 55, 60, 64 };   // resolve sus4 → C
+                        double vel = (e % 2 == 0 ? 1.0 : 0.7) * (e == 0 ? 1.15 : 1.0);
+                        AddPluck(acc, rate, t0 + barI * bar + e * beat * 0.5, Midi(voices[order[e]] + 12), 0.075 * vel);
                     }
-                }
             }
+            // the sus4 resolves in the pad too (bar 16): a soft E fades in
+            AddPad(acc, rate, 15 * bar, Midi(64), bar, 0.10);
 
-            // quiet bells (C major pentatonic, deterministic placement)
-            (double at, double f)[] bells =
+            // celesta melody (beat offset, MIDI, length in beats)
+            (double at, int m, double len)[] melody =
             {
-                (0.8, 783.99), (3.1, 659.25), (6.2, 880.0), (8.4, 783.99), (11.0, 659.25),
-                (13.3, 523.25), (16.1, 587.33), (18.2, 659.25),
+                (0, 69, 1.5), (1.5, 67, .5), (2, 65, 1), (3, 72, 1),       (4, 69, 3),
+                (8, 67, 1.5), (9.5, 69, .5), (10, 72, 1), (11, 76, 1),     (12, 74, 1.5), (13.5, 72, .5), (14, 69, 2),
+                (16, 77, 1), (17, 74, 1), (18, 72, 1), (19, 69, 1),        (20, 70, 2), (22, 69, 1), (23, 67, 1),
+                (24, 67, 1.5), (25.5, 69, .5), (26, 74, 1), (27, 72, 1),   (28, 72, 3),
+                (32, 74, 1.5), (33.5, 72, .5), (34, 69, 1), (35, 65, 1),   (36, 69, 2), (38, 67, 1), (39, 65, 1),
+                (40, 64, 1), (41, 67, 1), (42, 69, 1), (43, 72, 1),        (44, 76, 3), (47, 74, 1),
+                (48, 74, 1.5), (49.5, 72, .5), (50, 70, 1), (51, 69, 1),   (52, 65, 2), (54, 67, 1), (55, 69, 1),
+                (56, 67, 2), (58, 65, 1), (59, 67, 1),                     (60, 67, 4),
             };
-            int bellLen = (int)(2.6 * rate);
-            foreach (var (at, f) in bells)
+            foreach (var (at, m, len) in melody) AddCelesta(acc, rate, at * beat, Midi(m), len * beat, 0.24);
+
+            // sparkles: a quick rising glint at the start of each phrase
+            foreach (double at in new[] { 0.0, 8 * bar })
             {
-                int start = (int)(at * rate);
-                double p = 0, d = f / rate;
-                for (int i = 0; i < bellLen; i++)
-                {
-                    double t = (double)i / rate;
-                    double env = Math.Min(1.0, t / 0.01) * Math.Exp(-t * 2.2);
-                    acc[(start + i) % total] += 0.35 * env * (SinCycles(p) + 0.15 * SinCycles(p * 2.0));
-                    p += d; if (p > 1) p -= 1;
-                }
+                int[] glint = { 84, 86, 89, 93 };
+                for (int i = 0; i < glint.Length; i++) AddCelesta(acc, rate, at + 0.1 + i * 0.09, Midi(glint[i]), 0.6, 0.05);
             }
 
-            // slow tremolo: 3 whole cycles per loop
+            // gentle breathing: 4 whole cycles per loop
+            for (int i = 0; i < total; i++) acc[i] *= 1.0 - 0.08 * (0.5 - 0.5 * SinCycles(4.0 * i / total + 0.25));
+
+            var wet = CircularReverb(acc, rate);
             var outBuf = new float[total];
-            for (int i = 0; i < total; i++)
-            {
-                double lfo = 1.0 - 0.14 * (0.5 - 0.5 * Math.Cos(TwoPi * 3.0 * i / total));
-                outBuf[i] = (float)(acc[i] * lfo);
-            }
+            for (int i = 0; i < total; i++) outBuf[i] = (float)(acc[i] * 0.78 + wet[i] * 0.42);
             return Normalize(outBuf, 0.8f);
+        }
+
+        static double Midi(int m) => 440.0 * Math.Pow(2.0, (m - 69) / 12.0);
+
+        /// <summary>Adds samples at time <paramref name="t"/> (seconds) wrapped into the loop.</summary>
+        static void Put(double[] acc, int idx, double v) { int n = acc.Length; while (idx >= n) idx -= n; acc[idx] += v; }
+
+        static void AddPad(double[] acc, int rate, double start, double f, double hold, double amp)
+        {
+            double attack = 1.2, release = 2.2;
+            int s0 = (int)(start * rate), n = (int)((hold + release) * rate), holdN = (int)(hold * rate);
+            double pA = 0, pB = 0, pC = 0, dA = f * 0.9985 / rate, dB = f * 1.0015 / rate, dC = f * 2.0 / rate;
+            for (int i = 0; i < n; i++)
+            {
+                double t = (double)i / rate;
+                double env = t < attack ? Smooth(t / attack) : i < holdN ? 1.0 : 0.5 + 0.5 * Math.Cos(Math.PI * Math.Min(1.0, (t - hold) / release));
+                Put(acc, s0 + i, amp * env * (SinCycles(pA) + SinCycles(pB) + 0.18 * SinCycles(pC)));
+                pA += dA; pB += dB; pC += dC;
+            }
+        }
+
+        static void AddBass(double[] acc, int rate, double start, double f, double amp)
+        {
+            int s0 = (int)(start * rate), n = (int)(1.4 * rate);
+            double p = 0, d = f / rate;
+            double dec = Math.Exp(-2.4 / rate), e = 1.0;
+            for (int i = 0; i < n; i++)
+            {
+                double t = (double)i / rate;
+                double env = Math.Min(1.0, t / 0.025) * e * (i > n - 400 ? (n - i) / 400.0 : 1.0);
+                Put(acc, s0 + i, amp * env * (SinCycles(p) + 0.35 * SinCycles(p * 2) + 0.08 * SinCycles(p * 3)));
+                p += d; e *= dec;
+            }
+        }
+
+        /// <summary>Soft harp-like pluck: bright onset that mellows quickly.</summary>
+        static void AddPluck(double[] acc, int rate, double start, double f, double amp)
+        {
+            int s0 = (int)(start * rate), n = (int)(1.6 * rate);
+            double p = 0, d = f / rate;
+            double dec = Math.Exp(-3.2 / rate), decB = Math.Exp(-14.0 / rate), e = 1.0, bright = 1.0;
+            for (int i = 0; i < n; i++)
+            {
+                double t = (double)i / rate;
+                double env = Math.Min(1.0, t / 0.004) * e * (i > n - 400 ? (n - i) / 400.0 : 1.0);
+                double v = SinCycles(p);
+                if (bright > 1e-3) v += bright * (0.45 * SinCycles(p * 2) + 0.2 * SinCycles(p * 3));
+                Put(acc, s0 + i, amp * env * v);
+                p += d; e *= dec; bright *= decB;
+            }
+        }
+
+        /// <summary>Celesta / music-box tone: pure fundamental, a glassy inharmonic partial, soft vibrato on long notes.</summary>
+        static void AddCelesta(double[] acc, int rate, double start, double f, double len, double amp)
+        {
+            double ring = Math.Max(1.2, len + 0.9);
+            int s0 = (int)(start * rate), n = (int)(ring * rate);
+            double p = 0, q = 0, e = 1.0, glass = 0.10;
+            double decHold = Math.Exp(-1.1 / rate), decRel = Math.Exp(-3.5 / rate), decG = Math.Exp(-6.0 / rate);
+            for (int i = 0; i < n; i++)
+            {
+                double t = (double)i / rate;
+                double vib = 1.0 + 0.0025 * SinCycles(5.0 * t) * Math.Min(1.0, Math.Max(0.0, (t - 0.3) / 0.4));
+                p += f * vib / rate; q += f * 4.07 / rate;
+                double env = Math.Min(1.0, t / 0.006) * e * (i > n - 600 ? (n - i) / 600.0 : 1.0);
+                double v = SinCycles(p) + 0.12 * SinCycles(p * 2);
+                if (glass > 1e-4) v += glass * SinCycles(q);
+                Put(acc, s0 + i, amp * env * v);
+                e *= t < len ? decHold : decRel; glass *= decG;
+            }
+        }
+
+        /// <summary>Small Schroeder reverb (4 damped combs + 2 all-passes) run over the loop twice; the second pass is
+        /// returned so the reverb tail at the end continues into the start.</summary>
+        static double[] CircularReverb(double[] dry, int rate)
+        {
+            int n = dry.Length;
+            double k = rate / 44100.0;
+            int[] combD = { (int)(1557 * k), (int)(1617 * k), (int)(1491 * k), (int)(1422 * k) };
+            int[] apD = { (int)(225 * k) + 1, (int)(556 * k) + 1 };
+            var combs = new double[4][]; var cIdx = new int[4]; var cLp = new double[4];
+            for (int c = 0; c < 4; c++) combs[c] = new double[Math.Max(1, combD[c])];
+            var aps = new double[2][]; var aIdx = new int[2];
+            for (int a = 0; a < 2; a++) aps[a] = new double[apD[a]];
+            var wet = new double[n];
+            const double fb = 0.84, damp = 0.35, g = 0.5;
+            for (int pass = 0; pass < 2; pass++)
+                for (int i = 0; i < n; i++)
+                {
+                    double x = dry[i] * 0.25, y = 0;
+                    for (int c = 0; c < 4; c++)
+                    {
+                        var buf = combs[c]; double o = buf[cIdx[c]];
+                        cLp[c] = o * (1 - damp) + cLp[c] * damp;
+                        buf[cIdx[c]] = x + cLp[c] * fb;
+                        cIdx[c] = (cIdx[c] + 1) % buf.Length;
+                        y += o;
+                    }
+                    for (int a = 0; a < 2; a++)
+                    {
+                        var buf = aps[a]; double o = buf[aIdx[a]];
+                        double v = y + o * g;
+                        buf[aIdx[a]] = v;
+                        y = o - v * g;
+                        aIdx[a] = (aIdx[a] + 1) % buf.Length;
+                    }
+                    if (pass == 1) wet[i] = y;
+                }
+            return wet;
         }
 
         // ---------- helpers ----------
