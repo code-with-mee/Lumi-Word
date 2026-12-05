@@ -5,7 +5,7 @@
     <Style src="project://database/Assets/_Project/UI/Polish.uss" />
     <!-- Rewards shop [11] (F-B9, D6). Everything is priced in earned sparks; no real money anywhere (D4).
          Rows are built by ShopScreen.cs inside "hint-list" and "scene-list". -->
-    <ui:VisualElement name="root" class="lumi-root theme-night-sky">
+    <ui:VisualElement name="root" class="lumi-root theme-daybreak">
         <ui:VisualElement name="safe" class="safe">
             <ui:VisualElement class="page" style="padding-bottom: 0;">
                 <ui:VisualElement class="top-bar">

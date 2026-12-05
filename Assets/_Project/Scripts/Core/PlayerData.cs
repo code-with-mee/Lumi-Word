@@ -11,7 +11,7 @@ namespace Lumi.Core
 
         public int version = CurrentVersion;
         public string language = "en";
-        public string theme = "night_sky";
+        public string theme = "daybreak";          // D23: the light theme is the default
         public int sparks;
         public int streak;
         public HintState hints = new();

@@ -202,3 +202,8 @@
 .map-node.locked { border-width: 0; border-bottom-width: 8px; border-bottom-color: var(--edge); background-color: var(--surface); }
 .map-node.current { border-bottom-width: 10px; }
 .map-banner { top: auto; bottom: 6px; left: 50%; right: auto; translate: -50% 0; padding: 8px 30px; border-radius: 26px; background-color: var(--surface); }
+
+/* rank card: keep "… until you reach <rank>" on one line with the bolder font */
+.hp-rank-next { font-size: 35px; }
+.hp-rank-next-name { margin-left: 10px; }
+.text-l .hp-rank-next { font-size: 40px; }

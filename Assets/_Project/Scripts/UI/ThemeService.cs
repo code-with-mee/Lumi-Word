@@ -76,13 +76,13 @@ namespace Lumi.UI
         /// <summary>All themes in picker order (all free, PLAN.md D9).</summary>
         public static readonly ThemeInfo[] All =
         {
-            new ThemeInfo(NightSky, "Night Sky", "Indigo night, amber glow", "#12183A", "#1E2750", "#FFB547", "#7FB2FF"),
             new ThemeInfo(Daybreak, "Daybreak", "Warm sunrise, soft clouds", "#FFF4E8", "#FFFFFF", "#FF6F59", "#3E8E9E"),
+            new ThemeInfo(NightSky, "Night Sky", "Indigo night, amber glow", "#12183A", "#1E2750", "#FFB547", "#7FB2FF"),
             new ThemeInfo(Aurora, "Aurora", "Deep teal, mint and violet", "#062A2E", "#0D3B40", "#6EF0B5", "#B794FF"),
         };
 
         static readonly List<VisualElement> Roots = new();
-        static string _fallbackId = NightSky; // used only if SaveService is not registered
+        static string _fallbackId = Daybreak; // used only if SaveService is not registered
         static int _fadeStamp;
 
         /// <summary>The saved theme id (normalised to a known id).</summary>
@@ -90,7 +90,7 @@ namespace Lumi.UI
             Services.TryGet<SaveService>(out var save) && save.Data != null ? Normalize(save.Data.theme) : _fallbackId;
 
         public static bool IsValid(string id) => id == NightSky || id == Daybreak || id == Aurora;
-        public static string Normalize(string id) => IsValid(id) ? id : NightSky;
+        public static string Normalize(string id) => IsValid(id) ? id : Daybreak;
 
         /// <summary>"night_sky" -> "theme-night-sky".</summary>
         public static string ClassFor(string id) => "theme-" + Normalize(id).Replace('_', '-');

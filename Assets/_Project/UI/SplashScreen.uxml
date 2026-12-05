@@ -2,7 +2,7 @@
     <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
     <Style src="project://database/Assets/_Project/UI/Themes.uss" />
     <Style src="project://database/Assets/_Project/UI/Polish.uss" />
-    <ui:VisualElement name="root" class="lumi-root theme-night-sky">
+    <ui:VisualElement name="root" class="lumi-root theme-daybreak">
         <ui:VisualElement name="safe" class="safe">
             <ui:VisualElement class="page splash">
                 <ui:VisualElement class="spacer" />
