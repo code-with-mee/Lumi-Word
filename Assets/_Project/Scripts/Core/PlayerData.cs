@@ -5,7 +5,7 @@ namespace Lumi.Core
 {
     /// <summary>Everything saved for the player (Docs/TECH_SPEC.md §6). Plain serializable data, no logic.</summary>
     [Serializable]
-    public sealed class PlayerData
+    public sealed partial class PlayerData
     {
         public const int CurrentVersion = 1;
 
@@ -52,7 +52,7 @@ namespace Lumi.Core
     }
 
     [Serializable]
-    public sealed class HintState
+    public sealed partial class HintState
     {
         public int freeLeft = 5;
         public string lastRefillLocalDate = "";
@@ -60,7 +60,7 @@ namespace Lumi.Core
     }
 
     [Serializable]
-    public sealed class Settings
+    public sealed partial class Settings
     {
         public bool music = true;
         public bool sfx = true;
@@ -71,7 +71,7 @@ namespace Lumi.Core
     }
 
     [Serializable]
-    public sealed class Flags
+    public sealed partial class Flags
     {
         public bool tutorialDone;
         public bool languageChosen;

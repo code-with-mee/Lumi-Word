@@ -85,6 +85,7 @@ namespace Lumi.Gameplay
                 case HintKind.ClearWrong: s.ClearWrong(); break;
                 case HintKind.Solve: s.SolveAll(); break;
             }
+            EventBus.Publish(new HintUsedEvent(k == HintKind.Reveal ? "reveal" : k == HintKind.ClearWrong ? "clear" : "solve"));
             return HintResult.Used;
         }
 

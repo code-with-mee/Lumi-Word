@@ -35,6 +35,30 @@ namespace Lumi.Core
         public WordSolvedEvent(string wordId, int hintsUsed) { WordId = wordId; HintsUsed = hintsUsed; }
     }
 
+    /// <summary>A hint was used. Kind: "reveal", "clear", "solve".</summary>
+    public readonly struct HintUsedEvent
+    {
+        public readonly string Kind;
+        public HintUsedEvent(string kind) { Kind = kind; }
+    }
+
+    /// <summary>A rank was completed (1-based rank that was finished).</summary>
+    public readonly struct RankUpEvent
+    {
+        public readonly int Rank;
+        public RankUpEvent(int rank) { Rank = rank; }
+    }
+
+    /// <summary>A wrong answer was checked.</summary>
+    public readonly struct WrongAnswerEvent { }
+
+    /// <summary>UI sound / haptic cue requested by screens: "tap", "place", "erase", "shuffle", "wrong", "solved", "rankup", "coin", "open", "close".</summary>
+    public readonly struct UiCueEvent
+    {
+        public readonly string Cue;
+        public UiCueEvent(string cue) { Cue = cue; }
+    }
+
     public readonly struct SparksChangedEvent
     {
         public readonly int Balance;

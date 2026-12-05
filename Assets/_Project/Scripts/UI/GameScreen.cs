@@ -180,6 +180,7 @@ namespace Lumi.UI
         void Tap(int dockIndex)
         {
             if (_session == null || !_session.Place(dockIndex)) return;
+            EventBus.Publish(new UiCueEvent("place"));
             if (_session.IsFull) Evaluate(false);
         }
 
@@ -237,6 +238,8 @@ namespace Lumi.UI
                     break;
                 case CheckResult.Wrong:
                     UiUtil.Shake(_slots);
+                    EventBus.Publish(new WrongAnswerEvent());
+                    EventBus.Publish(new UiCueEvent("wrong"));
                     ShowToast("Not quite, try again");
                     Data.streak = 0;
                     _save.Save();
@@ -264,6 +267,7 @@ namespace Lumi.UI
                     _pendingRankUp = true;
                     _rankUpRank = Ranks.RankOfIndex(_wordIndex, _cfg.wordsPerRank);
                     RewardRules.GrantRankUp(Data, _cfg, _eco);
+                    EventBus.Publish(new RankUpEvent(_rankUpRank));
                 }
                 _progress.MarkSolved();
                 _save.Save();                                // every reward saved before any animation (exactly once)
@@ -276,6 +280,7 @@ namespace Lumi.UI
             _solvedReward.text = _replay ? "Replay · no sparks" : reward > 0 ? $"+{reward} sparks · streak ×{Data.streak}" : "Solved with a hint · no sparks this time";
             _solvedFact.text = word.fact;
             _solvedFact.Show(!string.IsNullOrEmpty(word.fact));
+            EventBus.Publish(new UiCueEvent("solved"));
             // celebrate: wave across the slots, then the overlay (reward is already saved above)
             int i = 0;
             foreach (var slot in _slots.Children())
