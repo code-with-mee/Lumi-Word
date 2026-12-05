@@ -23,11 +23,55 @@
                 <ui:VisualElement class="spacer" />
                 <ui:VisualElement name="dock" class="dock" />
                 <ui:VisualElement class="actions">
-                    <ui:Button name="hints" text="Hint" class="action" />
+                    <ui:Button name="hints" text="Hint" class="action">
+                        <ui:Label name="hints-badge" text="5" class="badge" picking-mode="Ignore" />
+                    </ui:Button>
                     <ui:Button name="erase" text="Erase" class="action" />
                     <ui:Button name="shuffle" text="Shuffle" class="action" />
                     <ui:Button name="check" text="Check" class="action check" />
                 </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="hint-sheet" class="sheet-scrim">
+            <ui:VisualElement name="hint-sheet-panel" class="sheet">
+                <ui:VisualElement class="sheet-handle" />
+                <ui:VisualElement class="sheet-head">
+                    <ui:Label text="Need a hand?" class="display sheet-title" />
+                    <ui:Button name="hint-close" text="X" class="icon-btn small" />
+                </ui:VisualElement>
+                <ui:Label name="hint-free" text="5 of 5 free hints left today" class="sheet-free" />
+                <ui:Label name="hint-balance" text="You have 0 sparks" class="muted sheet-sub" />
+                <ui:Button name="hint-reveal" class="hint-row">
+                    <ui:VisualElement class="hint-row-text" picking-mode="Ignore">
+                        <ui:Label text="Reveal a letter" class="hint-row-title" picking-mode="Ignore" />
+                        <ui:Label text="Puts one correct letter in place" class="hint-row-sub" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Label name="price-reveal" text="Free" class="hint-price" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="hint-clear" class="hint-row">
+                    <ui:VisualElement class="hint-row-text" picking-mode="Ignore">
+                        <ui:Label text="Clear wrong letters" class="hint-row-title" picking-mode="Ignore" />
+                        <ui:Label name="sub-clear" text="Removes letters not in the word" class="hint-row-sub" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Label name="price-clear" text="Free" class="hint-price" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="hint-solve" class="hint-row">
+                    <ui:VisualElement class="hint-row-text" picking-mode="Ignore">
+                        <ui:Label text="Solve this word" class="hint-row-title" picking-mode="Ignore" />
+                        <ui:Label text="Uses 2 hints · no sparks for this word" class="hint-row-sub" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:Label name="price-solve" text="Free" class="hint-price" picking-mode="Ignore" />
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="nohints" class="overlay">
+            <ui:VisualElement class="overlay-card">
+                <ui:Label text="Out of hints" class="overlay-title display" style="font-size: 90px;" />
+                <ui:Label name="nohints-msg" text="You've used today's 5 free hints." class="solved-fact" />
+                <ui:Label name="nohints-timer" text="New free hints in 05:12:40" class="solved-reward" />
+                <ui:Button name="nohints-buy" text="Buy 1 hint for 60 sparks" class="btn btn-primary" />
+                <ui:Label name="nohints-earn" text="Solve more words to earn sparks" class="solved-fact" />
+                <ui:Button name="nohints-close" text="Not now" class="btn btn-plain" />
             </ui:VisualElement>
         </ui:VisualElement>
         <ui:Label name="toast" text="Not quite" class="toast" />

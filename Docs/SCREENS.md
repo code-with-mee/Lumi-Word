@@ -15,10 +15,11 @@ Legend — **Type**: Screen (full) / Popup (modal over a screen) / Sheet (bottom
 - **Logic:** load config → save → word pack for language → go to 02 (first launch) or 04
 - **States:** loading · error (retry button if packs fail to load)
 - **Back:** ignored
-- **Exit:** first launch → 02 · otherwise → 04
+- **Exit:** → 04 Home (English by default, D16)
 
-## 02 Language Select
-- **Type:** Screen · **Features:** F-D2
+## 02 Language Select (inside Settings — D16)
+- **Type:** Section of Settings [13] · **Features:** F-D2
+- **D16:** the game starts in **English**; there is no language screen on first launch. Players switch language in Settings → Language.
 - **Elements:** Lumi, heading, explanation, language cards English / Français / Español / ភាសាខ្មែរ with word counts, Continue button
 - **States:** one selected (default = device language if supported, else EN)
 - **Back:** exits app (first launch) / returns to Settings (when opened from Settings)

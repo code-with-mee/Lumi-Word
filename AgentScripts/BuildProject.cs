@@ -38,15 +38,17 @@ public static class BuildProject
         MakeScene("Boot", null, go => go.AddComponent<GameBootstrap>());
         MakeScene("Main", $"{Root}/UI/HomeScreen.uxml", go => go.AddComponent<HomeScreen>(), ps);
         MakeScene("Game", $"{Root}/UI/GameScreen.uxml", go => go.AddComponent<GameScreen>(), ps);
+        MakeScene("Settings", $"{Root}/UI/SettingsScreen.uxml", go => go.AddComponent<SettingsScreen>(), ps);
 
         EditorBuildSettings.scenes = new[]
         {
             new EditorBuildSettingsScene($"{Root}/Scenes/Boot.unity", true),
             new EditorBuildSettingsScene($"{Root}/Scenes/Main.unity", true),
             new EditorBuildSettingsScene($"{Root}/Scenes/Game.unity", true),
+            new EditorBuildSettingsScene($"{Root}/Scenes/Settings.unity", true),
         };
         EditorSceneManager.OpenScene($"{Root}/Scenes/Boot.unity");
-        log.Add("Scenes Boot/Main/Game built and added to Build Settings");
+        log.Add("Scenes Boot/Main/Game/Settings built and added to Build Settings");
         return string.Join("\n", log);
     }
 

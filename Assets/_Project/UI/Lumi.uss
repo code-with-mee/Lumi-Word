@@ -30,7 +30,7 @@ Button { border-width: 0; margin: 0; padding: 0; -unity-text-align: middle-cente
 .icon-btn { width: 122px; height: 122px; border-radius: 38px; background-color: var(--surface); color: var(--text); font-size: 54px; -unity-font-style: bold; }
 
 /* Top bar */
-.top-bar { flex-direction: row; align-items: center; height: 122px; }
+.top-bar { flex-direction: row; align-items: center; justify-content: space-between; height: 122px; }
 .top-title { flex-grow: 1; align-items: center; }
 .pill { flex-direction: row; align-items: center; height: 122px; padding: 0 40px 0 26px; border-radius: 61px; background-color: var(--surface); }
 .coin { width: 60px; height: 60px; border-radius: 30px; background-color: var(--accent); margin-right: 18px; }
@@ -91,3 +91,91 @@ Button { border-width: 0; margin: 0; padding: 0; -unity-text-align: middle-cente
 .lang-btn { width: 200px; height: 130px; margin: 0 14px; border-radius: 40px; background-color: var(--surface); color: var(--text); font-size: 42px; -unity-font-style: bold; }
 .lang-btn.selected { background-color: var(--accent); color: var(--on-accent); }
 .lang-btn.km-font { font-size: 40px; }
+
+/* Hint badge */
+.action { overflow: visible; }
+.badge { position: absolute; top: -18px; right: -6px; min-width: 64px; height: 64px; padding: 0 14px; border-radius: 32px; background-color: var(--accent2); color: var(--bg);
+    font-size: 34px; -unity-font-style: bold; -unity-text-align: middle-center; }
+.badge.empty { background-color: var(--surface2); color: var(--muted); }
+
+/* Bottom sheet [07] */
+.sheet-scrim { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(8, 11, 30, 0.7); justify-content: flex-end; }
+.sheet { background-color: var(--surface); border-top-left-radius: 80px; border-top-right-radius: 80px; padding: 30px 60px 90px 60px; }
+.sheet-handle { width: 140px; height: 14px; border-radius: 7px; background-color: var(--surface2); align-self: center; margin-bottom: 30px; }
+.sheet-head { flex-direction: row; justify-content: space-between; align-items: center; }
+.sheet-title { font-size: 76px; }
+.icon-btn.small { width: 100px; height: 100px; font-size: 40px; background-color: var(--surface2); }
+.sheet-free { margin-top: 20px; font-size: 46px; color: var(--accent2); -unity-font-style: bold; }
+.sheet-sub { font-size: 38px; margin-bottom: 30px; }
+.hint-row { flex-direction: row; align-items: center; height: 190px; margin: 14px 0; padding: 0 44px; border-radius: 50px; background-color: var(--surface2); }
+.hint-row:hover { background-color: #36427A; }
+.hint-row:disabled { opacity: 0.4; }
+.hint-row-text { flex-grow: 1; }
+.hint-row-title { font-size: 48px; color: var(--text); -unity-font-style: bold; -unity-text-align: middle-left; }
+.hint-row-sub { font-size: 34px; color: var(--muted); -unity-text-align: middle-left; }
+.hint-price { min-width: 190px; height: 96px; border-radius: 48px; background-color: var(--accent); color: var(--on-accent); font-size: 40px; -unity-font-style: bold; -unity-text-align: middle-center; padding: 0 24px; }
+.hint-price.sparks { background-color: var(--bg); color: var(--accent); }
+.btn-plain { margin-top: 24px; width: 100%; background-color: rgba(0,0,0,0); color: var(--muted); }
+.overlay-card .btn-primary:disabled { opacity: 0.4; }
+
+/* ================= Motion (SCREENS.md "Transitions & timing") ================= */
+
+/* Screen to screen: page fades + slides, background stays */
+.safe { transition-property: opacity, translate; transition-duration: 0.3s, 0.3s; transition-timing-function: ease-out-cubic, ease-out-cubic; }
+.screen-enter .safe { opacity: 0; translate: 90px 0; transition-duration: 0s, 0s; }
+.screen-enter.from-left .safe { translate: -90px 0; }
+.screen-exit .safe { opacity: 0; translate: -70px 0; transition-duration: 0.2s, 0.2s; transition-timing-function: ease-in-cubic, ease-in-cubic; }
+.screen-exit.to-right .safe { translate: 70px 0; }
+
+/* Buttons: soft press */
+Button { transition-property: scale, translate, background-color, opacity, border-bottom-width;
+    transition-duration: 0.12s, 0.1s, 0.15s, 0.2s, 0.1s; transition-timing-function: ease-out-back, ease-out, ease-out, ease-out, ease-out; }
+.action:active, .btn:active, .icon-btn:active, .hint-row:active { scale: 0.95 0.95; }
+.tile:active { scale: 0.92 0.92; }
+
+/* Tiles & slots */
+.tile, .slot { transition-property: scale, opacity, background-color, translate, border-bottom-width, border-color;
+    transition-duration: 0.22s, 0.2s, 0.15s, 0.1s, 0.1s, 0.15s; transition-timing-function: ease-out-back, ease-out, ease-out, ease-out, ease-out, ease-out; }
+.tile.enter, .slot.enter { scale: 0.4 0.4; opacity: 0; transition-duration: 0s, 0s, 0s, 0s, 0s, 0s; }
+.tile.removed { opacity: 0; scale: 0.4 0.4; }
+.pop { scale: 1.14 1.14; }
+.slot.win { background-color: var(--accent); color: var(--on-accent); scale: 1.08 1.08; translate: 0 -14px; }
+.slots { transition-property: translate; transition-duration: 0.05s; }
+.clue-card { transition-property: scale; transition-duration: 0.2s; transition-timing-function: ease-out-back; }
+.clue-card.pop { scale: 1.03 1.03; }
+
+/* Popups: fade + scale-in with a small overshoot */
+.overlay { opacity: 0; transition-property: opacity; transition-duration: 0.2s; transition-timing-function: ease-out; }
+.overlay.open { opacity: 1; }
+.overlay-card { scale: 0.86 0.86; transition-property: scale; transition-duration: 0.28s; transition-timing-function: ease-out-back; }
+.overlay.open .overlay-card { scale: 1 1; }
+
+/* Bottom sheet: scrim fades, panel slides up */
+.sheet-scrim { opacity: 0; transition-property: opacity; transition-duration: 0.2s; }
+.sheet-scrim.open { opacity: 1; }
+.sheet { translate: 0 100%; transition-property: translate; transition-duration: 0.3s; transition-timing-function: ease-out-back; }
+.sheet-scrim.open .sheet { translate: 0 0; }
+
+/* Toast: fade + rise */
+.toast { opacity: 0; translate: 0 30px; transition-property: opacity, translate; transition-duration: 0.18s, 0.25s; transition-timing-function: ease-out, ease-out-back; }
+.toast.open { opacity: 1; translate: 0 0; }
+.badge { transition-property: scale, background-color; transition-duration: 0.2s, 0.2s; transition-timing-function: ease-out-back, ease-out; }
+
+/* Settings [13] */
+.icon-btn.wide { width: auto; padding: 0 44px; font-size: 40px; }
+.screen-title { font-size: 70px; -unity-text-align: middle-center; flex-grow: 1; }
+.settings-scroll { flex-grow: 1; margin-top: 30px; }
+.section-label { margin-top: 50px; font-size: 34px; color: var(--accent2); -unity-font-style: bold; letter-spacing: 4px; }
+.section-help { font-size: 34px; white-space: normal; margin: 10px 0 24px 0; }
+.settings-card { border-radius: 50px; background-color: var(--surface); padding: 12px; }
+.settings-row { flex-direction: row; align-items: center; justify-content: space-between; min-height: 160px; padding: 0 40px; margin: 6px 0;
+    border-radius: 40px; background-color: rgba(0,0,0,0); }
+.settings-row:hover { background-color: var(--surface2); }
+.settings-row.selected { background-color: var(--surface2); border-width: 5px; border-color: var(--accent); }
+.settings-row-title { font-size: 50px; color: var(--text); -unity-font-style: bold; -unity-text-align: middle-left; }
+.settings-row-sub { font-size: 34px; color: var(--muted); -unity-text-align: middle-right; }
+.settings-row .check { width: 70px; height: 70px; border-radius: 35px; background-color: var(--surface2); }
+.settings-row.selected .check { background-color: var(--accent); }
+.settings-row.danger .settings-row-title { color: #FF8A7A; }
+.km-font, .km-font Label { -unity-font: url("project://database/Assets/_Project/Fonts/NotoSansKhmer/NotoSansKhmer-Variable.ttf"); -unity-font-style: normal; }
+.badge.infinite { font-size: 54px; padding-bottom: 6px; }

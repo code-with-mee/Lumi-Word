@@ -128,5 +128,15 @@ namespace Lumi.Tests
             Assert.IsFalse(g.Erase());
             Assert.AreEqual(CheckResult.Incomplete, g.Check());
         }
+    
+        [Test] public void FrenchAndSpanishDocks_HaveNoAccentedDecoys()
+        {
+            foreach (var lang in new[] { "fr", "es" })
+                for (int seed = 0; seed < 40; seed++)
+                {
+                    var g = Start("MAISON", seed, lang);
+                    Assert.IsTrue(g.Dock.All(t => System.Text.RegularExpressions.Regex.IsMatch(t, "^[A-ZÑ]$")), $"{lang}: {string.Join(" ", g.Dock)}");
+                }
+        }
     }
 }

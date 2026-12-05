@@ -45,13 +45,14 @@ namespace Lumi.Gameplay
         public string SlotTile(int slot) => State.slots[slot] >= 0 ? State.dock[State.slots[slot]] : null;
         public bool IsSlotHinted(int slot) => State.hinted.Contains(slot);
         public bool IsDockUsed(int dockIndex) => State.slots.Contains(dockIndex);
+        public bool IsDockRemoved(int dockIndex) => State.removed.Contains(dockIndex);
         public bool IsFull => State.slots.All(s => s >= 0);
         public int NextEmptySlot => State.slots.IndexOf(-1);
 
         /// <summary>Tap a dock tile: it fills the next empty slot.</summary>
         public bool Place(int dockIndex)
         {
-            if (dockIndex < 0 || dockIndex >= State.dock.Count || IsDockUsed(dockIndex)) return false;
+            if (dockIndex < 0 || dockIndex >= State.dock.Count || IsDockUsed(dockIndex) || IsDockRemoved(dockIndex)) return false;
             int slot = NextEmptySlot;
             if (slot < 0) return false;
             State.slots[slot] = dockIndex;
@@ -93,6 +94,7 @@ namespace Lumi.Gameplay
             var remap = new int[order.Count];
             for (int newIdx = 0; newIdx < order.Count; newIdx++) remap[order[newIdx]] = newIdx;
             for (int s = 0; s < SlotCount; s++) if (State.slots[s] >= 0) State.slots[s] = remap[State.slots[s]];
+            for (int r = 0; r < State.removed.Count; r++) State.removed[r] = remap[State.removed[r]];
             State.dock.Clear(); State.dock.AddRange(newDock);
             Changed?.Invoke();
         }
@@ -134,10 +136,53 @@ namespace Lumi.Gameplay
             return -1;
         }
 
+        /// <summary>True while some slot is empty or wrong.</summary>
+        public bool HasUnsolvedSlot => Enumerable.Range(0, SlotCount).Any(s => SlotTile(s) != Word.tiles[s]);
+
+        /// <summary>Dock indexes that "Clear wrong letters" would remove (tiles the answer doesn't need).</summary>
+        public List<int> WrongDockTiles()
+        {
+            var keep = new HashSet<int>();
+            var stillNeeded = new List<string>();
+            for (int s = 0; s < SlotCount; s++)
+            {
+                if (SlotTile(s) == Word.tiles[s]) keep.Add(State.slots[s]);
+                else stillNeeded.Add(Word.tiles[s]);
+            }
+            foreach (var t in stillNeeded)
+                for (int i = 0; i < State.dock.Count; i++)
+                    if (!keep.Contains(i) && !IsDockRemoved(i) && State.dock[i] == t) { keep.Add(i); break; }
+            return Enumerable.Range(0, State.dock.Count).Where(i => !keep.Contains(i) && !IsDockRemoved(i)).ToList();
+        }
+
+        public bool CanClearWrong => !State.clearedWrong && WrongDockTiles().Count > 0;
+
+        /// <summary>Hint F-B4: take away every tile the answer doesn't need (once per word). Returns how many.</summary>
+        public int ClearWrong()
+        {
+            if (!CanClearWrong) return 0;
+            var wrong = WrongDockTiles();
+            for (int s = 0; s < SlotCount; s++)
+                if (State.slots[s] >= 0 && wrong.Contains(State.slots[s])) State.slots[s] = -1;
+            State.removed.AddRange(wrong);
+            State.clearedWrong = true;
+            State.hintsUsed++;
+            Changed?.Invoke();
+            return wrong.Count;
+        }
+
+        /// <summary>Hint F-B5: fill every remaining slot with the right tile. Returns slots filled.</summary>
+        public int SolveAll()
+        {
+            int n = 0;
+            while (RevealOne() >= 0) n++;
+            return n;
+        }
+
         int FindFreeDockTile(string tile)
         {
             for (int i = 0; i < State.dock.Count; i++)
-                if (State.dock[i] == tile && !IsDockUsed(i)) return i;
+                if (State.dock[i] == tile && !IsDockUsed(i) && !IsDockRemoved(i)) return i;
             return -1;
         }
     }

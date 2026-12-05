@@ -1,0 +1,749 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e81f86f35f2354ff791f97783198d3fa, type: 3}
+  m_Name: WordPack_es
+  m_EditorClassIdentifier: Lumi.Data::Lumi.Data.WordPack
+  language: es
+  source: es_test_rank1.csv
+  words:
+  - id: es-0001
+    lang: es
+    rank: 1
+    answer: CASA
+    clue: Edificio donde vive una familia y guarda sus cosas
+    fact: 
+    tiles:
+    - C
+    - A
+    - S
+    - A
+  - id: es-0002
+    lang: es
+    rank: 1
+    answer: PERRO
+    clue: "Animal dom\xE9stico que ladra y mueve la cola cuando est\xE1 contento"
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - R
+    - O
+  - id: es-0003
+    lang: es
+    rank: 1
+    answer: GATO
+    clue: "Felino casero que ma\xFAlla, ronronea y caza ratones"
+    fact: "Suelen pasar entre 12 y 16 horas al d\xEDa durmiendo."
+    tiles:
+    - G
+    - A
+    - T
+    - O
+  - id: es-0004
+    lang: es
+    rank: 1
+    answer: SOL
+    clue: "Estrella que nos da luz y calor durante el d\xEDa"
+    fact: Su luz tarda unos ocho minutos en llegar a la Tierra.
+    tiles:
+    - S
+    - O
+    - L
+  - id: es-0005
+    lang: es
+    rank: 1
+    answer: LUNA
+    clue: "Sat\xE9lite que gira alrededor de la Tierra y brilla de noche"
+    fact: 
+    tiles:
+    - L
+    - U
+    - N
+    - A
+  - id: es-0006
+    lang: es
+    rank: 1
+    answer: ARBOL
+    clue: Planta grande con tronco de madera, ramas y hojas
+    fact: 
+    tiles:
+    - A
+    - R
+    - B
+    - O
+    - L
+  - id: es-0007
+    lang: es
+    rank: 1
+    answer: FLOR
+    clue: Parte colorida y perfumada de una planta que atrae a las abejas
+    fact: 
+    tiles:
+    - F
+    - L
+    - O
+    - R
+  - id: es-0008
+    lang: es
+    rank: 1
+    answer: AGUA
+    clue: "L\xEDquido transparente que bebemos y que llena r\xEDos y mares"
+    fact: "Mares y oc\xE9anos cubren cerca del 70 % de la superficie terrestre."
+    tiles:
+    - A
+    - G
+    - U
+    - A
+  - id: es-0009
+    lang: es
+    rank: 1
+    answer: PAN
+    clue: Alimento horneado hecho con harina, agua y levadura
+    fact: 
+    tiles:
+    - P
+    - A
+    - N
+  - id: es-0010
+    lang: es
+    rank: 1
+    answer: LECHE
+    clue: Bebida blanca que dan las vacas y se toma con cereales
+    fact: 
+    tiles:
+    - L
+    - E
+    - C
+    - H
+    - E
+  - id: es-0011
+    lang: es
+    rank: 1
+    answer: MANZANA
+    clue: Fruta redonda, roja o verde, que cruje al morderla
+    fact: Existen miles de variedades de esta fruta en el mundo.
+    tiles:
+    - M
+    - A
+    - N
+    - Z
+    - A
+    - N
+    - A
+  - id: es-0012
+    lang: es
+    rank: 1
+    answer: NARANJA
+    clue: "Fruta c\xEDtrica de c\xE1scara gruesa, jugosa y llena de gajos"
+    fact: 
+    tiles:
+    - N
+    - A
+    - R
+    - A
+    - N
+    - J
+    - A
+  - id: es-0013
+    lang: es
+    rank: 1
+    answer: LIBRO
+    clue: "Conjunto de p\xE1ginas impresas y encuadernadas para leer"
+    fact: 
+    tiles:
+    - L
+    - I
+    - B
+    - R
+    - O
+  - id: es-0014
+    lang: es
+    rank: 1
+    answer: MESA
+    clue: Mueble con patas y una superficie plana para comer o trabajar
+    fact: 
+    tiles:
+    - M
+    - E
+    - S
+    - A
+  - id: es-0015
+    lang: es
+    rank: 1
+    answer: SILLA
+    clue: Asiento con respaldo y cuatro patas para una sola persona
+    fact: 
+    tiles:
+    - S
+    - I
+    - L
+    - L
+    - A
+  - id: es-0016
+    lang: es
+    rank: 1
+    answer: CAMA
+    clue: "Mueble con colch\xF3n donde dormimos por la noche"
+    fact: 
+    tiles:
+    - C
+    - A
+    - M
+    - A
+  - id: es-0017
+    lang: es
+    rank: 1
+    answer: PUERTA
+    clue: "Hoja que se abre y se cierra para entrar en una habitaci\xF3n"
+    fact: 
+    tiles:
+    - P
+    - U
+    - E
+    - R
+    - T
+    - A
+  - id: es-0018
+    lang: es
+    rank: 1
+    answer: VENTANA
+    clue: Abertura con cristal en la pared para que entren luz y aire
+    fact: 
+    tiles:
+    - V
+    - E
+    - N
+    - T
+    - A
+    - N
+    - A
+  - id: es-0019
+    lang: es
+    rank: 1
+    answer: "NI\xD1O"
+    clue: "Persona peque\xF1a que todav\xEDa no ha llegado a la adolescencia"
+    fact: 
+    tiles:
+    - N
+    - I
+    - "\xD1"
+    - O
+  - id: es-0020
+    lang: es
+    rank: 1
+    answer: "A\xD1O"
+    clue: Periodo de doce meses que tarda la Tierra en rodear el Sol
+    fact: "Los bisiestos tienen 366 d\xEDas, con uno extra en febrero."
+    tiles:
+    - A
+    - "\xD1"
+    - O
+  - id: es-0021
+    lang: es
+    rank: 1
+    answer: "MONTA\xD1A"
+    clue: "Gran elevaci\xF3n natural del terreno, m\xE1s alta que una colina"
+    fact: "La m\xE1s alta del planeta, el Everest, mide unos 8849 metros."
+    tiles:
+    - M
+    - O
+    - N
+    - T
+    - A
+    - "\xD1"
+    - A
+  - id: es-0022
+    lang: es
+    rank: 1
+    answer: "ARA\xD1A"
+    clue: Animal de ocho patas que teje telas para atrapar insectos
+    fact: "Su seda es, para su peso, m\xE1s resistente que el acero."
+    tiles:
+    - A
+    - R
+    - A
+    - "\xD1"
+    - A
+  - id: es-0023
+    lang: es
+    rank: 1
+    answer: "SUE\xD1O"
+    clue: Ganas de dormir que sentimos cuando estamos muy cansados
+    fact: 
+    tiles:
+    - S
+    - U
+    - E
+    - "\xD1"
+    - O
+  - id: es-0024
+    lang: es
+    rank: 1
+    answer: "PI\xD1A"
+    clue: "Fruta tropical de piel \xE1spera con una corona de hojas"
+    fact: "Cada planta tarda cerca de dos a\xF1os en dar un solo fruto."
+    tiles:
+    - P
+    - I
+    - "\xD1"
+    - A
+  - id: es-0025
+    lang: es
+    rank: 1
+    answer: "LE\xD1A"
+    clue: Trozos de madera que se queman en la chimenea o la fogata
+    fact: 
+    tiles:
+    - L
+    - E
+    - "\xD1"
+    - A
+  - id: es-0026
+    lang: es
+    rank: 1
+    answer: "OTO\xD1O"
+    clue: "Estaci\xF3n en la que caen las hojas de los \xE1rboles"
+    fact: 
+    tiles:
+    - O
+    - T
+    - O
+    - "\xD1"
+    - O
+  - id: es-0027
+    lang: es
+    rank: 1
+    answer: PEZ
+    clue: Animal que vive en el agua, respira por branquias y nada
+    fact: 
+    tiles:
+    - P
+    - E
+    - Z
+  - id: es-0028
+    lang: es
+    rank: 1
+    answer: OSO
+    clue: "Mam\xEDfero grande y peludo que hiberna y adora la miel"
+    fact: "Los pandas pueden pasar hasta 14 horas al d\xEDa comiendo bamb\xFA."
+    tiles:
+    - O
+    - S
+    - O
+  - id: es-0029
+    lang: es
+    rank: 1
+    answer: MAR
+    clue: "Gran extensi\xF3n de agua salada que cubre gran parte del planeta"
+    fact: 
+    tiles:
+    - M
+    - A
+    - R
+  - id: es-0030
+    lang: es
+    rank: 1
+    answer: RIO
+    clue: Corriente de agua dulce que fluye hasta desembocar en el mar
+    fact: 
+    tiles:
+    - R
+    - I
+    - O
+  - id: es-0031
+    lang: es
+    rank: 1
+    answer: NUBE
+    clue: Masa blanca o gris de vapor que flota en el cielo
+    fact: 
+    tiles:
+    - N
+    - U
+    - B
+    - E
+  - id: es-0032
+    lang: es
+    rank: 1
+    answer: LLUVIA
+    clue: Gotas de agua que caen del cielo durante una tormenta
+    fact: 
+    tiles:
+    - L
+    - L
+    - U
+    - V
+    - I
+    - A
+  - id: es-0033
+    lang: es
+    rank: 1
+    answer: NIEVE
+    clue: "Copos blancos y fr\xEDos que caen en invierno y cubren el suelo"
+    fact: Se dice que no existen dos copos exactamente iguales.
+    tiles:
+    - N
+    - I
+    - E
+    - V
+    - E
+  - id: es-0034
+    lang: es
+    rank: 1
+    answer: PLAYA
+    clue: Orilla de arena junto al mar donde la gente toma el sol
+    fact: 
+    tiles:
+    - P
+    - L
+    - A
+    - Y
+    - A
+  - id: es-0035
+    lang: es
+    rank: 1
+    answer: ZAPATO
+    clue: Calzado que protege el pie al caminar por la calle
+    fact: 
+    tiles:
+    - Z
+    - A
+    - P
+    - A
+    - T
+    - O
+  - id: es-0036
+    lang: es
+    rank: 1
+    answer: CAMISA
+    clue: Prenda con botones, cuello y mangas que se lleva arriba
+    fact: 
+    tiles:
+    - C
+    - A
+    - M
+    - I
+    - S
+    - A
+  - id: es-0037
+    lang: es
+    rank: 1
+    answer: RELOJ
+    clue: "Aparato con agujas o n\xFAmeros que nos indica la hora"
+    fact: 
+    tiles:
+    - R
+    - E
+    - L
+    - O
+    - J
+  - id: es-0038
+    lang: es
+    rank: 1
+    answer: LLAVE
+    clue: Pieza de metal que sirve para abrir y cerrar una cerradura
+    fact: 
+    tiles:
+    - L
+    - L
+    - A
+    - V
+    - E
+  - id: es-0039
+    lang: es
+    rank: 1
+    answer: BICICLETA
+    clue: "Veh\xEDculo de dos ruedas que se mueve pedaleando"
+    fact: 
+    tiles:
+    - B
+    - I
+    - C
+    - I
+    - C
+    - L
+    - E
+    - T
+    - A
+  - id: es-0040
+    lang: es
+    rank: 1
+    answer: TREN
+    clue: "Veh\xEDculo largo formado por vagones que circula sobre v\xEDas"
+    fact: Algunos de alta velocidad superan los 300 km por hora.
+    tiles:
+    - T
+    - R
+    - E
+    - N
+  - id: es-0041
+    lang: es
+    rank: 1
+    answer: AVION
+    clue: "Veh\xEDculo con alas y motores que vuela de una ciudad a otra"
+    fact: 
+    tiles:
+    - A
+    - V
+    - I
+    - O
+    - N
+  - id: es-0042
+    lang: es
+    rank: 1
+    answer: BARCO
+    clue: "Embarcaci\xF3n grande que navega por mares y r\xEDos"
+    fact: 
+    tiles:
+    - B
+    - A
+    - R
+    - C
+    - O
+  - id: es-0043
+    lang: es
+    rank: 1
+    answer: PELOTA
+    clue: Objeto redondo que se lanza, se patea o se bota al jugar
+    fact: 
+    tiles:
+    - P
+    - E
+    - L
+    - O
+    - T
+    - A
+  - id: es-0044
+    lang: es
+    rank: 1
+    answer: GLOBO
+    clue: Bolsa de goma que se infla con aire en las fiestas
+    fact: 
+    tiles:
+    - G
+    - L
+    - O
+    - B
+    - O
+  - id: es-0045
+    lang: es
+    rank: 1
+    answer: CUCHARA
+    clue: "Utensilio con forma de cuenco peque\xF1o para tomar la sopa"
+    fact: 
+    tiles:
+    - C
+    - U
+    - C
+    - H
+    - A
+    - R
+    - A
+  - id: es-0046
+    lang: es
+    rank: 1
+    answer: VASO
+    clue: Recipiente sin asa del que bebemos agua o zumo
+    fact: 
+    tiles:
+    - V
+    - A
+    - S
+    - O
+  - id: es-0047
+    lang: es
+    rank: 1
+    answer: QUESO
+    clue: Alimento hecho al cuajar la leche, a veces con agujeros
+    fact: Los agujeros de algunos se deben a burbujas de gas al madurar.
+    tiles:
+    - Q
+    - U
+    - E
+    - S
+    - O
+  - id: es-0048
+    lang: es
+    rank: 1
+    answer: HUEVO
+    clue: "Lo que ponen las gallinas y se puede fre\xEDr o cocer"
+    fact: 
+    tiles:
+    - H
+    - U
+    - E
+    - V
+    - O
+  - id: es-0049
+    lang: es
+    rank: 1
+    answer: FRESA
+    clue: "Fruta roja y peque\xF1a con semillas diminutas por fuera"
+    fact: 
+    tiles:
+    - F
+    - R
+    - E
+    - S
+    - A
+  - id: es-0050
+    lang: es
+    rank: 1
+    answer: PLATANO
+    clue: Fruta alargada de piel amarilla que se pela con la mano
+    fact: 
+    tiles:
+    - P
+    - L
+    - A
+    - T
+    - A
+    - N
+    - O
+  - id: es-0051
+    lang: es
+    rank: 1
+    answer: CABALLO
+    clue: Animal de crin y cascos que se monta y galopa
+    fact: Puede dormir de pie gracias a un mecanismo especial de sus patas.
+    tiles:
+    - C
+    - A
+    - B
+    - A
+    - L
+    - L
+    - O
+  - id: es-0052
+    lang: es
+    rank: 1
+    answer: VACA
+    clue: Animal de granja que muge y nos da leche
+    fact: 
+    tiles:
+    - V
+    - A
+    - C
+    - A
+  - id: es-0053
+    lang: es
+    rank: 1
+    answer: MURCIELAGO
+    clue: "Mam\xEDfero volador que duerme cabeza abajo y sale de noche"
+    fact: "Es el \xFAnico mam\xEDfero capaz de volar de verdad."
+    tiles:
+    - M
+    - U
+    - R
+    - C
+    - I
+    - E
+    - L
+    - A
+    - G
+    - O
+  - id: es-0054
+    lang: es
+    rank: 1
+    answer: CONEJO
+    clue: Animal de orejas largas que salta y come zanahorias
+    fact: Sus dientes nunca dejan de crecer.
+    tiles:
+    - C
+    - O
+    - N
+    - E
+    - J
+    - O
+  - id: es-0055
+    lang: es
+    rank: 1
+    answer: ESCUELA
+    clue: Lugar donde los alumnos aprenden con sus maestros
+    fact: 
+    tiles:
+    - E
+    - S
+    - C
+    - U
+    - E
+    - L
+    - A
+  - id: es-0056
+    lang: es
+    rank: 1
+    answer: JARDIN
+    clue: "Terreno junto a una casa con plantas, c\xE9sped y flores"
+    fact: 
+    tiles:
+    - J
+    - A
+    - R
+    - D
+    - I
+    - N
+  - id: es-0057
+    lang: es
+    rank: 1
+    answer: CIELO
+    clue: Espacio azul sobre nosotros donde vemos nubes y estrellas
+    fact: 
+    tiles:
+    - C
+    - I
+    - E
+    - L
+    - O
+  - id: es-0058
+    lang: es
+    rank: 1
+    answer: ESTRELLA
+    clue: Punto de luz que brilla en el firmamento por la noche
+    fact: "El Sol es la m\xE1s cercana a la Tierra."
+    tiles:
+    - E
+    - S
+    - T
+    - R
+    - E
+    - L
+    - L
+    - A
+  - id: es-0059
+    lang: es
+    rank: 1
+    answer: MARIPOSA
+    clue: Insecto de alas grandes y coloridas que antes fue oruga
+    fact: Muchas saborean la comida con las patas.
+    tiles:
+    - M
+    - A
+    - R
+    - I
+    - P
+    - O
+    - S
+    - A
+  - id: es-0060
+    lang: es
+    rank: 1
+    answer: CORAZON
+    clue: "\xD3rgano que bombea la sangre por todo el cuerpo"
+    fact: "Late unas cien mil veces al d\xEDa."
+    tiles:
+    - C
+    - O
+    - R
+    - A
+    - Z
+    - O
+    - N

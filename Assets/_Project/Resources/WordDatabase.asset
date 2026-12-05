@@ -14,4 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Lumi.Data::Lumi.Data.WordDatabase
   packs:
   - {fileID: 11400000, guid: 720809eea61b24bd9ab107f9853add36, type: 2}
+  - {fileID: 11400000, guid: 9800dddb97b6a4760b80253836532ddc, type: 2}
+  - {fileID: 11400000, guid: 135f0bddf809e4ca0927c2c4c3a7abcb, type: 2}
   - {fileID: 11400000, guid: 19ec2d8458f864a3e8e2b1b910df7f24, type: 2}

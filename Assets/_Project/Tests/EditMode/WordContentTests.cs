@@ -12,6 +12,8 @@ namespace Lumi.Tests
 
         [TestCase("en")]
         [TestCase("km")]
+        [TestCase("fr")]
+        [TestCase("es")]
         public void WordFiles_ParseAndValidate(string lang)
         {
             var files = Directory.GetFiles($"{Dir}/{lang}", "*.csv");

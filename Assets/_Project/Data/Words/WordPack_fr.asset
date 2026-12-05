@@ -1,0 +1,763 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e81f86f35f2354ff791f97783198d3fa, type: 3}
+  m_Name: WordPack_fr
+  m_EditorClassIdentifier: Lumi.Data::Lumi.Data.WordPack
+  language: fr
+  source: fr_test_rank1.csv
+  words:
+  - id: fr-0001
+    lang: fr
+    rank: 1
+    answer: CHAT
+    clue: Petit animal domestique qui ronronne et attrape les souris
+    fact: "Un chat passe en moyenne plus de la moiti\xE9 de sa journ\xE9e \xE0 dormir."
+    tiles:
+    - C
+    - H
+    - A
+    - T
+  - id: fr-0002
+    lang: fr
+    rank: 1
+    answer: CHIEN
+    clue: "Animal fid\xE8le qui aboie et remue la queue quand il est content"
+    fact: 
+    tiles:
+    - C
+    - H
+    - I
+    - E
+    - N
+  - id: fr-0003
+    lang: fr
+    rank: 1
+    answer: MAISON
+    clue: "B\xE2timent o\xF9 vit une famille, avec des murs et un toit"
+    fact: 
+    tiles:
+    - M
+    - A
+    - I
+    - S
+    - O
+    - N
+  - id: fr-0004
+    lang: fr
+    rank: 1
+    answer: SOLEIL
+    clue: "\xC9toile qui nous \xE9claire et nous r\xE9chauffe pendant la journ\xE9e"
+    fact: "Sa lumi\xE8re met environ huit minutes pour arriver jusqu'\xE0 la Terre."
+    tiles:
+    - S
+    - O
+    - L
+    - E
+    - I
+    - L
+  - id: fr-0005
+    lang: fr
+    rank: 1
+    answer: LUNE
+    clue: Astre qui tourne autour de la Terre et brille la nuit
+    fact: "On voit toujours la m\xEAme face de la Lune depuis la Terre."
+    tiles:
+    - L
+    - U
+    - N
+    - E
+  - id: fr-0006
+    lang: fr
+    rank: 1
+    answer: ARBRE
+    clue: Grande plante avec un tronc, des branches et des feuilles
+    fact: "On peut estimer l'\xE2ge d'un arbre en comptant les cernes de son tronc."
+    tiles:
+    - A
+    - R
+    - B
+    - R
+    - E
+  - id: fr-0007
+    lang: fr
+    rank: 1
+    answer: POMME
+    clue: "Fruit rond et croquant, rouge, vert ou jaune, avec des p\xE9pins"
+    fact: 
+    tiles:
+    - P
+    - O
+    - M
+    - M
+    - E
+  - id: fr-0008
+    lang: fr
+    rank: 1
+    answer: PAIN
+    clue: Aliment cuit au four, fait de farine, d'eau et de levure
+    fact: "Le savoir-faire artisanal de la baguette est inscrit au patrimoine immat\xE9riel de l'UNESCO depuis 2022."
+    tiles:
+    - P
+    - A
+    - I
+    - N
+  - id: fr-0009
+    lang: fr
+    rank: 1
+    answer: LIVRE
+    clue: "Ensemble de pages imprim\xE9es et reli\xE9es que l'on peut lire"
+    fact: 
+    tiles:
+    - L
+    - I
+    - V
+    - R
+    - E
+  - id: fr-0010
+    lang: fr
+    rank: 1
+    answer: ECOLE
+    clue: "Lieu o\xF9 les enfants vont apprendre \xE0 lire, \xE9crire et compter"
+    fact: 
+    tiles:
+    - E
+    - C
+    - O
+    - L
+    - E
+  - id: fr-0011
+    lang: fr
+    rank: 1
+    answer: FLEUR
+    clue: "Partie color\xE9e et parfum\xE9e d'une plante, qu'on offre en bouquet"
+    fact: 
+    tiles:
+    - F
+    - L
+    - E
+    - U
+    - R
+  - id: fr-0012
+    lang: fr
+    rank: 1
+    answer: OISEAU
+    clue: Animal couvert de plumes, avec un bec et deux ailes
+    fact: L'autruche est le plus grand oiseau du monde, mais elle ne peut pas voler.
+    tiles:
+    - O
+    - I
+    - S
+    - E
+    - A
+    - U
+  - id: fr-0013
+    lang: fr
+    rank: 1
+    answer: POISSON
+    clue: Animal qui vit dans l'eau, respire par des branchies et nage
+    fact: 
+    tiles:
+    - P
+    - O
+    - I
+    - S
+    - S
+    - O
+    - N
+  - id: fr-0014
+    lang: fr
+    rank: 1
+    answer: TABLE
+    clue: Meuble avec un plateau et des pieds, sur lequel on mange
+    fact: 
+    tiles:
+    - T
+    - A
+    - B
+    - L
+    - E
+  - id: fr-0015
+    lang: fr
+    rank: 1
+    answer: CHAISE
+    clue: "Si\xE8ge avec un dossier et quatre pieds, pour une seule personne"
+    fact: 
+    tiles:
+    - C
+    - H
+    - A
+    - I
+    - S
+    - E
+  - id: fr-0016
+    lang: fr
+    rank: 1
+    answer: PORTE
+    clue: "Panneau qu'on pousse ou qu'on tire pour entrer dans une pi\xE8ce"
+    fact: 
+    tiles:
+    - P
+    - O
+    - R
+    - T
+    - E
+  - id: fr-0017
+    lang: fr
+    rank: 1
+    answer: FENETRE
+    clue: "Ouverture vitr\xE9e dans un mur qui laisse entrer la lumi\xE8re"
+    fact: 
+    tiles:
+    - F
+    - E
+    - N
+    - E
+    - T
+    - R
+    - E
+  - id: fr-0018
+    lang: fr
+    rank: 1
+    answer: VELO
+    clue: "V\xE9hicule \xE0 deux roues qu'on fait avancer en p\xE9dalant"
+    fact: "Les tout premiers mod\xE8les, vers 1817, n'avaient pas de p\xE9dales : on avan\xE7ait en poussant avec les pieds."
+    tiles:
+    - V
+    - E
+    - L
+    - O
+  - id: fr-0019
+    lang: fr
+    rank: 1
+    answer: TRAIN
+    clue: "Suite de wagons tir\xE9s par une locomotive sur des rails"
+    fact: 
+    tiles:
+    - T
+    - R
+    - A
+    - I
+    - N
+  - id: fr-0020
+    lang: fr
+    rank: 1
+    answer: BATEAU
+    clue: "Engin qui flotte et permet de se d\xE9placer sur l'eau"
+    fact: 
+    tiles:
+    - B
+    - A
+    - T
+    - E
+    - A
+    - U
+  - id: fr-0021
+    lang: fr
+    rank: 1
+    answer: AVION
+    clue: Appareil muni d'ailes et de moteurs qui transporte des passagers dans le ciel
+    fact: 
+    tiles:
+    - A
+    - V
+    - I
+    - O
+    - N
+  - id: fr-0022
+    lang: fr
+    rank: 1
+    answer: NUAGE
+    clue: Masse blanche ou grise qui flotte dans le ciel et apporte la pluie
+    fact: Il est fait de minuscules gouttes d'eau ou de cristaux de glace.
+    tiles:
+    - N
+    - U
+    - A
+    - G
+    - E
+  - id: fr-0023
+    lang: fr
+    rank: 1
+    answer: PLUIE
+    clue: Gouttes d'eau qui tombent du ciel par temps gris
+    fact: 
+    tiles:
+    - P
+    - L
+    - U
+    - I
+    - E
+  - id: fr-0024
+    lang: fr
+    rank: 1
+    answer: NEIGE
+    clue: Flocons blancs et froids qui tombent du ciel en hiver
+    fact: "Chaque flocon a g\xE9n\xE9ralement six branches."
+    tiles:
+    - N
+    - E
+    - I
+    - G
+    - E
+  - id: fr-0025
+    lang: fr
+    rank: 1
+    answer: MER
+    clue: "Grande \xE9tendue d'eau sal\xE9e qui borde les c\xF4tes"
+    fact: "Son sel vient surtout des min\xE9raux arrach\xE9s aux roches et apport\xE9s par les rivi\xE8res."
+    tiles:
+    - M
+    - E
+    - R
+  - id: fr-0026
+    lang: fr
+    rank: 1
+    answer: PLAGE
+    clue: "Bord de mer couvert de sable ou de galets o\xF9 l'on se baigne"
+    fact: 
+    tiles:
+    - P
+    - L
+    - A
+    - G
+    - E
+  - id: fr-0027
+    lang: fr
+    rank: 1
+    answer: MONTAGNE
+    clue: "Tr\xE8s haute \xE9l\xE9vation de terrain, souvent enneig\xE9e au sommet"
+    fact: Le mont Blanc est le plus haut sommet des Alpes.
+    tiles:
+    - M
+    - O
+    - N
+    - T
+    - A
+    - G
+    - N
+    - E
+  - id: fr-0028
+    lang: fr
+    rank: 1
+    answer: JARDIN
+    clue: "Terrain pr\xE8s d'une maison o\xF9 l'on cultive fleurs et l\xE9gumes"
+    fact: 
+    tiles:
+    - J
+    - A
+    - R
+    - D
+    - I
+    - N
+  - id: fr-0029
+    lang: fr
+    rank: 1
+    answer: LAIT
+    clue: "Boisson blanche donn\xE9e par la vache, la ch\xE8vre ou la brebis"
+    fact: 
+    tiles:
+    - L
+    - A
+    - I
+    - T
+  - id: fr-0030
+    lang: fr
+    rank: 1
+    answer: FROMAGE
+    clue: "Aliment fait avec du lait caill\xE9, comme le camembert ou le brie"
+    fact: "La France produit plusieurs centaines de vari\xE9t\xE9s de fromages."
+    tiles:
+    - F
+    - R
+    - O
+    - M
+    - A
+    - G
+    - E
+  - id: fr-0031
+    lang: fr
+    rank: 1
+    answer: GATEAU
+    clue: "Dessert sucr\xE9 cuit au four, souvent servi pour un anniversaire"
+    fact: 
+    tiles:
+    - G
+    - A
+    - T
+    - E
+    - A
+    - U
+  - id: fr-0032
+    lang: fr
+    rank: 1
+    answer: CAROTTE
+    clue: "L\xE9gume orange et allong\xE9 que les lapins adorent croquer"
+    fact: "Les premi\xE8res carottes cultiv\xE9es \xE9taient plut\xF4t violettes ou jaunes."
+    tiles:
+    - C
+    - A
+    - R
+    - O
+    - T
+    - T
+    - E
+  - id: fr-0033
+    lang: fr
+    rank: 1
+    answer: CLE
+    clue: "Petit objet en m\xE9tal qui sert \xE0 ouvrir une serrure"
+    fact: 
+    tiles:
+    - C
+    - L
+    - E
+  - id: fr-0034
+    lang: fr
+    rank: 1
+    answer: MONTRE
+    clue: "Petit objet port\xE9 au poignet pour savoir l'heure"
+    fact: 
+    tiles:
+    - M
+    - O
+    - N
+    - T
+    - R
+    - E
+  - id: fr-0035
+    lang: fr
+    rank: 1
+    answer: LIT
+    clue: Meuble sur lequel on se couche pour dormir
+    fact: 
+    tiles:
+    - L
+    - I
+    - T
+  - id: fr-0036
+    lang: fr
+    rank: 1
+    answer: SAC
+    clue: Objet souple avec des anses pour porter ses affaires
+    fact: 
+    tiles:
+    - S
+    - A
+    - C
+  - id: fr-0037
+    lang: fr
+    rank: 1
+    answer: CRAYON
+    clue: "B\xE2ton de bois avec une mine pour \xE9crire ou dessiner"
+    fact: "La mine d'un crayon \xE0 papier ne contient pas de plomb, mais du graphite et de l'argile."
+    tiles:
+    - C
+    - R
+    - A
+    - Y
+    - O
+    - N
+  - id: fr-0038
+    lang: fr
+    rank: 1
+    answer: TELEPHONE
+    clue: "Appareil qui permet de parler \xE0 quelqu'un qui est loin"
+    fact: 
+    tiles:
+    - T
+    - E
+    - L
+    - E
+    - P
+    - H
+    - O
+    - N
+    - E
+  - id: fr-0039
+    lang: fr
+    rank: 1
+    answer: LAPIN
+    clue: "Petit animal aux longues oreilles qui saute et grignote des l\xE9gumes"
+    fact: 
+    tiles:
+    - L
+    - A
+    - P
+    - I
+    - N
+  - id: fr-0040
+    lang: fr
+    rank: 1
+    answer: CHEVAL
+    clue: "Grand animal \xE0 crini\xE8re que l'on peut monter et qui galope"
+    fact: 
+    tiles:
+    - C
+    - H
+    - E
+    - V
+    - A
+    - L
+  - id: fr-0041
+    lang: fr
+    rank: 1
+    answer: VACHE
+    clue: "Animal de la ferme qui broute l'herbe et fait \xAB meuh \xBB"
+    fact: 
+    tiles:
+    - V
+    - A
+    - C
+    - H
+    - E
+  - id: fr-0042
+    lang: fr
+    rank: 1
+    answer: MOUTON
+    clue: "Animal de la ferme dont la laine sert \xE0 faire des pulls"
+    fact: 
+    tiles:
+    - M
+    - O
+    - U
+    - T
+    - O
+    - N
+  - id: fr-0043
+    lang: fr
+    rank: 1
+    answer: ABEILLE
+    clue: "Insecte ray\xE9 jaune et noir qui fabrique le miel"
+    fact: "Elles se transmettent l'emplacement des fleurs en ex\xE9cutant une petite danse."
+    tiles:
+    - A
+    - B
+    - E
+    - I
+    - L
+    - L
+    - E
+  - id: fr-0044
+    lang: fr
+    rank: 1
+    answer: PAPILLON
+    clue: "Insecte aux grandes ailes color\xE9es qui na\xEEt d'une chenille"
+    fact: "Les papillons go\xFBtent avec leurs pattes."
+    tiles:
+    - P
+    - A
+    - P
+    - I
+    - L
+    - L
+    - O
+    - N
+  - id: fr-0045
+    lang: fr
+    rank: 1
+    answer: ETOILE
+    clue: Point lumineux qui scintille dans le ciel la nuit
+    fact: 
+    tiles:
+    - E
+    - T
+    - O
+    - I
+    - L
+    - E
+  - id: fr-0046
+    lang: fr
+    rank: 1
+    answer: HIVER
+    clue: "Saison la plus froide de l'ann\xE9e, entre l'automne et le printemps"
+    fact: 
+    tiles:
+    - H
+    - I
+    - V
+    - E
+    - R
+  - id: fr-0047
+    lang: fr
+    rank: 1
+    answer: ETE
+    clue: Saison chaude des grandes vacances, entre le printemps et l'automne
+    fact: 
+    tiles:
+    - E
+    - T
+    - E
+  - id: fr-0048
+    lang: fr
+    rank: 1
+    answer: MATIN
+    clue: "D\xE9but de la journ\xE9e, quand le soleil se l\xE8ve"
+    fact: 
+    tiles:
+    - M
+    - A
+    - T
+    - I
+    - N
+  - id: fr-0049
+    lang: fr
+    rank: 1
+    answer: TOMATE
+    clue: Fruit rouge et juteux qu'on mange souvent en salade
+    fact: "Pour les botanistes, la tomate est un fruit et non un l\xE9gume."
+    tiles:
+    - T
+    - O
+    - M
+    - A
+    - T
+    - E
+  - id: fr-0050
+    lang: fr
+    rank: 1
+    answer: BANANE
+    clue: "Fruit jaune et allong\xE9 qu'on \xE9pluche avant de le manger"
+    fact: 
+    tiles:
+    - B
+    - A
+    - N
+    - A
+    - N
+    - E
+  - id: fr-0051
+    lang: fr
+    rank: 1
+    answer: SOUPE
+    clue: "Plat liquide et chaud fait de l\xE9gumes, qu'on mange \xE0 la cuill\xE8re"
+    fact: 
+    tiles:
+    - S
+    - O
+    - U
+    - P
+    - E
+  - id: fr-0052
+    lang: fr
+    rank: 1
+    answer: CUILLERE
+    clue: Ustensile au bout arrondi et creux pour manger un yaourt
+    fact: 
+    tiles:
+    - C
+    - U
+    - I
+    - L
+    - L
+    - E
+    - R
+    - E
+  - id: fr-0053
+    lang: fr
+    rank: 1
+    answer: VERRE
+    clue: "R\xE9cipient transparent dans lequel on sert de l'eau pour boire"
+    fact: "Ce mat\xE9riau est fabriqu\xE9 surtout \xE0 partir de sable fondu \xE0 tr\xE8s haute temp\xE9rature."
+    tiles:
+    - V
+    - E
+    - R
+    - R
+    - E
+  - id: fr-0054
+    lang: fr
+    rank: 1
+    answer: CHAPEAU
+    clue: "Accessoire que l'on porte sur la t\xEAte pour se prot\xE9ger du soleil"
+    fact: 
+    tiles:
+    - C
+    - H
+    - A
+    - P
+    - E
+    - A
+    - U
+  - id: fr-0055
+    lang: fr
+    rank: 1
+    answer: GANT
+    clue: "V\xEAtement qui couvre la main et chaque doigt s\xE9par\xE9ment"
+    fact: 
+    tiles:
+    - G
+    - A
+    - N
+    - T
+  - id: fr-0056
+    lang: fr
+    rank: 1
+    answer: ROBE
+    clue: "V\xEAtement d'une seule pi\xE8ce, avec un haut et une jupe"
+    fact: 
+    tiles:
+    - R
+    - O
+    - B
+    - E
+  - id: fr-0057
+    lang: fr
+    rank: 1
+    answer: BALLON
+    clue: "Objet rond et gonfl\xE9 avec lequel on joue au football"
+    fact: 
+    tiles:
+    - B
+    - A
+    - L
+    - L
+    - O
+    - N
+  - id: fr-0058
+    lang: fr
+    rank: 1
+    answer: MUSIQUE
+    clue: "Art d'assembler des sons et des rythmes agr\xE9ables \xE0 \xE9couter"
+    fact: 
+    tiles:
+    - M
+    - U
+    - S
+    - I
+    - Q
+    - U
+    - E
+  - id: fr-0059
+    lang: fr
+    rank: 1
+    answer: HIBOU
+    clue: "Oiseau de nuit aux grands yeux avec des aigrettes sur la t\xEAte"
+    fact: "Il peut tourner la t\xEAte d'environ 270 degr\xE9s."
+    tiles:
+    - H
+    - I
+    - B
+    - O
+    - U
+  - id: fr-0060
+    lang: fr
+    rank: 1
+    answer: ORANGE
+    clue: "Agrume rond et juteux dont on presse le jus au petit-d\xE9jeuner"
+    fact: 
+    tiles:
+    - O
+    - R
+    - A
+    - N
+    - G
+    - E

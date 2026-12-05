@@ -21,6 +21,12 @@ namespace Lumi.Core
         public int revealCostSparks = 60;
         public int clearWrongCostSparks = 90;
         public int solveCostSparks = 200;
+        [Tooltip("Free hints a Solve uses (F-B5)")] public int solveFreeHintCost = 2;
+        [Tooltip("Price of one extra hint in the Out of hints popup [10]")] public int buyHintCostSparks = 60;
+
+        [Header("Editor demo")]
+        [Tooltip("When playing in the Unity Editor, hints are free and never run out. Builds always use the daily limit.")]
+        public bool unlimitedHintsInEditor = true;
 
         [Header("Rewards")]
         public int solveReward = 25;

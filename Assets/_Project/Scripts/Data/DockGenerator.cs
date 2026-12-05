@@ -14,7 +14,7 @@ namespace Lumi.Data
         static readonly Dictionary<string, string> Frequency = new()
         {
             ["en"] = "ETAOINSHRDLCUMWFGYPBVKJXQZ",
-            ["fr"] = "ESAITNRULODCPMÉVQFBGHJÀXÈYZÊÇK",
+            ["fr"] = "ESAITNRULODCPMVQFBGHJXYZK"   /* answers drop accents (crossword rule) */,
             ["es"] = "EAOSRNIDLCTUMPBGVYQHFZJÑXKW",
         };
 

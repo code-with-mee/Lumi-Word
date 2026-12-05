@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
+    <ui:VisualElement name="root" class="lumi-root theme-night-sky">
+        <ui:VisualElement name="safe" class="safe">
+            <ui:VisualElement class="page">
+                <ui:VisualElement class="top-bar">
+                    <ui:Button name="back" text="&lt;" class="icon-btn" />
+                    <ui:Label text="Settings" class="display screen-title" />
+                    <ui:VisualElement style="width: 122px;" />
+                </ui:VisualElement>
+                <ui:ScrollView class="settings-scroll">
+                    <ui:Label text="LANGUAGE" class="section-label" />
+                    <ui:Label text="Words, clues and letters change to the language you pick. Progress is kept for each language." class="muted section-help" />
+                    <ui:VisualElement name="lang-list" class="settings-card" />
+                    <ui:Label text="GAME" class="section-label" />
+                    <ui:VisualElement class="settings-card">
+                        <ui:Button name="reset" class="settings-row">
+                            <ui:Label text="Reset progress" class="settings-row-title" picking-mode="Ignore" />
+                            <ui:Label name="reset-note" text="All languages, sparks and hints" class="settings-row-sub" picking-mode="Ignore" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                    <ui:Label text="Themes, sound, vibration and more arrive in Phase 7." class="muted section-help" style="margin-top: 40px; -unity-text-align: middle-center;" />
+                </ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="toast" text="" class="toast" />
+    </ui:VisualElement>
+</ui:UXML>

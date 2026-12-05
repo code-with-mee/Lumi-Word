@@ -112,18 +112,18 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 
 ## Phase 4 — Hints & economy (no real money — D4, D5, D6)
 
-- [ ] `EconomyService`: sparks earned only, never negative (F-B1)
-- [ ] `DailyHintService`: 5 free hints/day, refill at local midnight, clock-change safe (F-B6)
-- [ ] Sparks pill + free-hints counter in top bars (F-B1, F-B6)
-- [ ] Hints bottom sheet [07]: free hints left, spark price after (F-B2)
-- [ ] Reveal a letter / tile (F-B3)
-- [ ] Clear wrong letters (once per word) (F-B4)
-- [ ] Solve word (2 free hints or sparks; no star/streak) (F-B5)
-- [ ] Out of hints popup [10]: refill countdown, spark price, daily gift link (F-B7)
-- [ ] Rewards on solve (+25) and streak ×1–×3 (F-A9, F-B8)
-- [ ] Word solved screen [08] with rewards & fact (F-A8)
-- [ ] Guard: rewards granted exactly once (save before animation)
-- [ ] Tests: free-hint refill, spending order (free first), balance edge cases
+- [x] `EconomyService`: sparks earned only, never negative (F-B1)
+- [x] `DailyHintService`: 5 free hints/day, refill at local midnight, clock-change safe (F-B6)
+- [x] Sparks pill + free-hints counter in top bars (F-B1, F-B6)
+- [x] Hints bottom sheet [07]: free hints left, spark price after (F-B2)
+- [x] Reveal a letter / tile (F-B3)
+- [x] Clear wrong letters (once per word) (F-B4)
+- [x] Solve word (2 free hints or sparks; no star/streak) (F-B5)
+- [x] Out of hints popup [10]: refill countdown, spark price, daily gift link (F-B7)
+- [x] Rewards on solve (+25) and streak ×1–×3 (F-A9, F-B8)
+- [x] Word solved screen [08] with rewards & fact (F-A8)
+- [x] Guard: rewards granted exactly once (save before animation)
+- [x] Tests: free-hint refill, spending order (free first), balance edge cases
 
 **Exit criteria:** in the Editor, free hints refill correctly and sparks are earned/spent correctly after restart.
 
@@ -146,7 +146,7 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 ## Phase 6 — Onboarding & menus
 
 - [ ] Splash / loading [01] with progress (F-D1)
-- [ ] Language select on first launch [02] (F-D2)
+- [x] Language switch in Settings, English by default (D16, F-D2)
 - [ ] Tutorial with Lumi, 3 steps, skippable, once only [03] (F-D3)
 - [ ] Home [04] with all buttons & gift badge (F-D4)
 - [ ] Pause [15] + quick audio toggles (F-D5)
@@ -335,7 +335,7 @@ Every screen goes through the same 12 standard steps plus its own specific tasks
 **Specific**
 - [ ] Load order: config → save → word pack → consent → route
 - [ ] Progress bar driven by real load steps
-- [ ] Route: first launch → 02, else → 04
+- [ ] Route: Boot → 04 Home (English by default, D16)
 - [ ] Cold start ≤ 3 s mid-range / ≤ 5 s low-end
 - [ ] ✅ Screen 01 complete & signed off
 

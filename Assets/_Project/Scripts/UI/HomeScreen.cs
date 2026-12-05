@@ -6,7 +6,7 @@ using UnityEngine.UIElements;
 
 namespace Lumi.UI
 {
-    /// <summary>Temporary Home (Main scene) until Phase 6: progress, Play, language switch for testing.</summary>
+    /// <summary>Temporary Home (Main scene) until Phase 6: progress, Play, Settings. Language is chosen in Settings (D16).</summary>
     [RequireComponent(typeof(UIDocument))]
     public sealed class HomeScreen : MonoBehaviour
     {
@@ -18,17 +18,11 @@ namespace Lumi.UI
             GameBootstrap.EnsureBooted();
             _root = GetComponent<UIDocument>().rootVisualElement;
             new SafeArea(_root.Need<VisualElement>("safe"));
+            ScreenTransition.PlayEnter(_root.Need<VisualElement>("root"));
             _progress = _root.Need<Label>("progress");
             _sparks = _root.Need<Label>("sparks");
-            _root.Need<Button>("play").clicked += () => GameBootstrap.OpenScene(GameBootstrap.GameScene);
-            foreach (var lang in new[] { "en", "fr", "es", "km" })
-            {
-                var b = _root.Q<Button>("lang-" + lang);
-                if (b == null) continue;
-                var l = lang;
-                b.clicked += () => { Data.language = l; Save.Save(); Refresh(); };
-            }
-            _root.Need<Button>("reset").clicked += () => { Save.ResetAll(); Save.Save(); Refresh(); };
+            _root.Need<Button>("play").clicked += () => ScreenTransition.Go(_root.Need<VisualElement>("root"), GameBootstrap.GameScene);
+            _root.Need<Button>("settings").clicked += () => ScreenTransition.Go(_root.Need<VisualElement>("root"), GameBootstrap.SettingsScene);
             Refresh();
         }
 
@@ -42,8 +36,6 @@ namespace Lumi.UI
                 ? $"No word pack for '{Data.language}' yet"
                 : $"{Data.language.ToUpper()} · word {Mathf.Min(wp.Progress.solved + 1, wp.TotalWords)} of {wp.TotalWords}";
             _sparks.text = Data.sparks.ToString("N0");
-            foreach (var lang in new[] { "en", "fr", "es", "km" })
-                _root.Q<Button>("lang-" + lang)?.EnableInClassList("selected", Data.language == lang);
         }
 
         void Update() => BackButton.Poll(() => Application.Quit());

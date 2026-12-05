@@ -43,11 +43,12 @@ namespace Lumi.Core
         public List<string> dock = new();       // tile text, in dock order
         public List<int> slots = new();         // dock index per slot, -1 = empty
         public List<int> hinted = new();        // slot indexes filled by hints (locked)
+        public List<int> removed = new();      // dock indexes taken away by "Clear wrong letters"
         public bool clearedWrong;
         public int hintsUsed;
 
         public bool IsActive => !string.IsNullOrEmpty(wordId) && dock.Count > 0;
-        public void Clear() { wordId = ""; dock.Clear(); slots.Clear(); hinted.Clear(); clearedWrong = false; hintsUsed = 0; }
+        public void Clear() { wordId = ""; dock.Clear(); slots.Clear(); hinted.Clear(); removed.Clear(); clearedWrong = false; hintsUsed = 0; }
     }
 
     [Serializable]
@@ -55,7 +56,7 @@ namespace Lumi.Core
     {
         public int freeLeft = 5;
         public string lastRefillLocalDate = "";
-        public int extra;
+        public int extra;                       // hints bought with sparks; used after the free ones
     }
 
     [Serializable]

@@ -19,6 +19,10 @@ Decisions made by the project owner. Docs (PLAN, FEATURES, SCREENS, TECH_SPEC, C
 | D13 | 2026-12-05 | UI system | **UI Toolkit** (UXML/USS) with the **Advanced text generator** | Needed for Khmer shaping; themes as USS variables; replaces uGUI/TMP in the plan. |
 | D14 | 2026-12-05 | Git LFS | **Skipped for now** | Plain local git; add LFS when art/audio grows. |
 | D15 | 2026-12-05 | Fonts | **Baloo 2, Nunito, Noto Sans Khmer** (SIL OFL) from google/fonts | Stored in Assets/_Project/Fonts with OFL licence files. |
+| D16 | 2026-12-05 | Default language | **English by default; other languages are switched only in Settings** | No language screen on first launch: Boot → Home in English. Screen [02] becomes the Language section of Settings [13]. |
+| D17 | 2026-12-05 | Editor demo | **Unlimited free hints while playing in the Unity Editor** | `GameConfig.unlimitedHintsInEditor` (on). Builds always use 5/day + sparks. |
+| D18 | 2026-12-05 | Accents | **FR/ES answers drop accents (crossword rule); Spanish keeps Ñ** | Clues keep normal accents; dock decoys never show accented letters. |
+| D19 | 2026-12-05 | Motion | **Smooth UI animation and screen-to-screen transitions everywhere** | Page fade+slide between scenes (0.2 s out / 0.32 s in), popups scale-in, sheet slide-up, tile pop, slot pop, solve wave. |
 
 ## Open decisions
 | Topic | Needed by |
