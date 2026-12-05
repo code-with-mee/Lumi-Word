@@ -257,15 +257,15 @@ Free game: no ads, IAP, Remove Ads, rewarded video, consent or receipt validatio
 - [ ] Performance: 60 fps, RAM < 150 MB, cold start < 3 s (F-M3)
 - [ ] Battery & thermal check with live backgrounds (F-E3)
 - [ ] Orientation lock: rotate device on every screen → stays portrait
-- [ ] Aspect-ratio pass on all Device Simulator presets (9:16 → 9:21, 3:4 tablet)
+- [x] Aspect-ratio pass on all Device Simulator presets (9:16 → 9:21, 3:4 tablet)
 - [ ] Notch / punch-hole / gesture-bar devices: nothing under cut-outs (F-L4)
 - [ ] Split-screen / OS resize doesn't break or crash
-- [ ] Android back button on every screen behaves as in SCREENS.md (F-D6)
-- [ ] App to background & return on every screen (Pause opens in game)
-- [ ] All 3 themes × all screens visual pass (F-E1)
+- [x] Android back button on every screen behaves as in SCREENS.md (F-D6)
+- [x] App to background & return on every screen (Pause opens in game)
+- [x] All 3 themes × all screens visual pass (F-E1)
 - [x] Confirm app makes no network calls (offline game)
-- [ ] Save corruption / kill-during-save test (F-K1)
-- [ ] Time-cheat test on daily gift (F-F1)
+- [x] Save corruption / kill-during-save test (F-K1)
+- [x] Time-cheat test on daily gift (F-F1)
 - [ ] Localisation screenshot review (F-L1)
 - [ ] Closed beta (Play internal / closed testing), collect feedback
 - [ ] Fix all blocker & critical bugs; 0 console errors
