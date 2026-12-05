@@ -4,7 +4,7 @@ The UI language **is** `PlayerData.language` (the word-pack language picked in S
 one static class (`Lumi.UI.Loc`) + one JSON table in Resources. English source strings are the keys.
 
 > **Khmer needs a native review before release.** The Khmer column was written carefully but not by a native speaker.
-> Ask a native Khmer reviewer to read every `km` value in `strings.json` (312 rows), especially: rank names
+> Ask a native Khmer reviewer to read every `km` value in `strings.json` (313 rows), especially: rank names
 > (e.g. "Lumi Legend" = `វីរជនឆ្នើម Lumi`), achievement names, `CLUE · {0} TILES` (= `ព្យាង្គ`, "syllables"),
 > "sparks" (= `ផ្កាភ្លើង`), "hint" (= `ជំនួយ`), "clue" (= `តម្រុយ`) and the Privacy text. Numbers stay in Western digits
 > (same as the word data). French and Spanish should get a quick native read too (friendly "tu"/"tú" tone; French uses a
@@ -48,10 +48,13 @@ Loc.IsKhmer, Loc.Language              // current language (LanguageOverride for
 ## 3. Edits to existing files (current Assets code)
 
 `python3 Staging/loc/tools/loc_patch.py --check` lists each edit as `ok` / `done` / `NO MATCH`; `--apply` makes them.
-All 61 edits apply cleanly to the files in Assets as of 2026-12-05 and the patched Lumi.UI compiles (C# 9, Roslyn, against the
-6000.6.10f1 engine DLLs + current Lumi.Core/Data/Gameplay). **If you integrate the audio_settings `SettingsScreen.cs` first,
-its version replaces the current one: make the Settings edits by hand from section 4.3 instead.** No `using` line is needed
-(everything is in `Lumi.UI`).
+All **112 edits** apply cleanly to `Assets/_Project/Scripts/UI` as it is now (2026-12-05 ~11:01, i.e. **after** you
+integrated Shop / Daily gift / Trophies / Credits / Privacy / the new Settings). After applying them to a copy, all of
+Lumi.Core, Lumi.Data, Lumi.Gameplay and Lumi.UI (+ Loc.cs) and LocTests compile from source with Roslyn (C# 9) against the
+6000.6.10f1 engine DLLs, and `check_loc.py` reports 0 problems. If a file changes before you apply, `--check` names the
+exact edit to make by hand (the NEW text below shows the intent). No `using` line is needed (everything is in `Lumi.UI`).
+`Lumi.Gameplay` data (rank names, shop items, achievement defs, TextScaleRules labels) stays English and is wrapped with
+`Loc.T` / `Loc.Rank` where the UI shows it. The OFL licence body stays English (legal text).
 
 Per-screen `Loc.Apply` lines added by the patch (one per screen, after the UI is built and the dynamic texts are set):
 
@@ -60,10 +63,15 @@ Per-screen `Loc.Apply` lines added by the patch (one per screen, after the UI is
 | Splash (`GameBootstrap.Start`) | after `ThemeService.Apply(lumiRoot);` | `Loc.Apply(lumiRoot);` |
 | Home (`HomeScreen.OnEnable`) | after `Refresh();` | `Loc.Apply(_lumiRoot);` |
 | Star map (`StarMapScreen.OnEnable`) | after `play.SetEnabled(!finished);` | `Loc.Apply(_root.Need<VisualElement>("root"));` |
-| Settings (`OnEnable`) | after `BuildLanguages();` | `Loc.Apply(_root.Need<VisualElement>("root"));` |
-| Settings (`Pick`, language switch) | after `Save.Save();` | `BuildLanguages(); Loc.Apply(_root.Need<VisualElement>("root"));` (live re-translation) |
 | Game (`GameScreen.OnEnable`) | after `StartWord();` | `Loc.Apply(_root.Need<VisualElement>("root"));` (also covers the Pause popup) |
-| ConfirmDialog | inside `Show` | texts via `Loc.T`, `.km-font` on the overlay |
+| Shop (`ShopScreen.OnEnable`) | after `RefreshAll();` | `Loc.Apply(_lumiRoot);` |
+| Trophies (`TrophiesScreen.OnEnable`) | after `SelectTab(0, animate: false);` | `Loc.Apply(_lumiRoot);` |
+| Credits (`CreditsScreen.OnEnable`) | before the final `Stagger` | `Loc.Apply(_lumiRoot);` |
+| Settings (`OnEnable`, end) | before the final `Stagger` | `Loc.Apply(_lumiRoot);` |
+| Settings (`Pick`, language switch) | after `Save.Save();` | `BuildLanguages(); Loc.Apply(_lumiRoot);` (live re-translation) |
+| Font licence / Privacy popups | just before adding the overlay | `Loc.Apply(overlay);` |
+| Daily gift popup | static texts are in HomeScreen.uxml | covered by Home's `Loc.Apply`; dynamic texts via `Loc.T/F/Countdown` |
+| ConfirmDialog | inside `Show` | texts via `Loc.T`, `.km-font` on the overlay (callers keep passing English) |
 
 Every C# line that changes (`$"…"` -> `Loc.F(...)`, literals -> `Loc.T(...)`):
 
@@ -215,20 +223,22 @@ Every C# line that changes (`$"…"` -> `Loc.F(...)`, literals -> `Loc.T(...)`):
 #### `SettingsScreen.cs`
 
 ```diff
-- ShowToast("Theme: " + System.Array.Find(ThemeService.All, t => t.id == id).name);
-+ ShowToast(Loc.F("Theme: {0}", Loc.T(System.Array.Find(ThemeService.All, t => t.id == id).name)));
+- ShowToast("Theme: " + Array.Find(ThemeService.All, t => t.id == id).name);
++ ShowToast(Loc.F("Theme: {0}", Loc.T(Array.Find(ThemeService.All, t => t.id == id).name)));
 ```
-- Settings: translate UXML + theme rows + language rows
 ```diff
-- BuildLanguages();
-- }
-- 
-- void BuildLanguages()
-+ BuildLanguages();
-+ Loc.Apply(_root.Need<VisualElement>("root"));
-+ }
-+ 
-+ void BuildLanguages()
+- on => ShowToast(on ? "Daily reminder on" : "Daily reminder off"));
++ on => ShowToast(Loc.T(on ? "Daily reminder on" : "Daily reminder off")));
+```
+- Settings: translate UXML + theme rows + language rows (end of OnEnable)
+```diff
+- if (!ReducedMotion.On) UiUtil.Stagger(_root.Need<VisualElement>("settings-stack")
++ Loc.Apply(_lumiRoot);
++ if (!ReducedMotion.On) UiUtil.Stagger(_root.Need<VisualElement>("settings-stack")
+```
+```diff
+- ShowToast("Text size: " + TextScaleRules.LabelOf(size));
++ ShowToast(Loc.F("Text size: {0}", Loc.T(TextScaleRules.LabelOf(size))));
 ```
 ```diff
 - var sub = new Label(pack == null ? "Coming soon" : $"{pack.words.Count} words · {solved} solved") { pickingMode = PickingMode.Ignore };
@@ -242,13 +252,249 @@ Every C# line that changes (`$"…"` -> `Loc.F(...)`, literals -> `Loc.T(...)`):
 - ShowToast($"Language: {name}");
 + Save.Save();
 + BuildLanguages();
-+ Loc.Apply(_root.Need<VisualElement>("root"));
++ Loc.Apply(_lumiRoot);
 + UiUtil.Pop(_list.Q("lang-" + code));
 + ShowToast(Loc.F("Language: {0}", name));
 ```
 ```diff
+- ShowToast("The tutorial will show on your next word");
++ ShowToast(Loc.T("The tutorial will show on your next word"));
+```
+```diff
 - ShowToast("Progress reset");
 + ShowToast(Loc.T("Progress reset"));
+```
+
+#### `CreditsScreen.cs`
+
+```diff
+- _root.Need<Label>("cr-version").text = "Version " + Application.version;
++ _root.Need<Label>("cr-version").text = Loc.F("Version {0}", Application.version);
+```
+- Credits: translate the UXML (end of OnEnable)
+```diff
+- if (!ReducedMotion.On) UiUtil.Stagger(_root.Need<VisualElement>("credits-stack")
++ Loc.Apply(_lumiRoot);
++ if (!ReducedMotion.On) UiUtil.Stagger(_root.Need<VisualElement>("credits-stack")
+```
+- fallback text only (the OFL.txt body stays English: legal text)
+```diff
+- "These fonts are licensed under the SIL Open Font License, Version 1.1. The full licence is available at openfontlicense.org.";
++ Loc.T("These fonts are licensed under the SIL Open Font License, Version 1.1. The full licence is available at openfontlicense.org.");
+```
+- licence popup: "Font licence" / "Close" + Khmer font
+```diff
+- _lumiRoot.Add(overlay);
++ Loc.Apply(overlay);
++ _lumiRoot.Add(overlay);
+```
+
+#### `PrivacyPopup.cs`
+
+- privacy popup: title, the 5 points, "Got it" + Khmer font
+```diff
+- lumiRoot.Add(overlay);
++ Loc.Apply(overlay);
++ lumiRoot.Add(overlay);
+```
+
+#### `DailyGiftPopup.cs`
+
+```diff
+- cell.Add(new Label($"DAY {r.Day}")
++ cell.Add(new Label(Loc.F("DAY {0}", r.Day))
+```
+```diff
+- r.Hints > 0 ? (r.Hints == 1 ? "Sparks + hint" : "Sparks + hints") : "Sparks";
++ Loc.T(r.Hints > 0 ? (r.Hints == 1 ? "Sparks + hint" : "Sparks + hints") : "Sparks");
+```
+```diff
+- = isClaimed ? "Claimed" : isToday ? "Today" : isNext ? "Tomorrow" : NoteText(r);
++ = isClaimed ? Loc.T("Claimed") : isToday ? Loc.T("Today") : isNext ? Loc.T("Tomorrow") : NoteText(r);
+```
+```diff
+- _claim.text = can ? ClaimText(up) : "Come back tomorrow";
++ _claim.text = can ? ClaimText(up) : Loc.T("Come back tomorrow");
+```
+```diff
+- ? "Your device clock looks earlier than your last gift. The next gift unlocks when the date catches up."
+- : "Come back every day. Day 7 is the big one. Missing a day starts again at day 1.";
++ ? Loc.T("Your device clock looks earlier than your last gift. The next gift unlocks when the date catches up.")
++ : Loc.T("Come back every day. Day 7 is the big one. Missing a day starts again at day 1.");
+```
+```diff
+- if (r.Hints <= 0) return $"Claim {r.Sparks} sparks";
++ if (r.Hints <= 0) return Loc.F("Claim {0} sparks", r.Sparks);
+```
+```diff
+- return r.Hints == 1 ? $"Claim {r.Sparks} sparks + 1 hint" : $"Claim {r.Sparks} sparks + {r.Hints} hints";
++ return r.Hints == 1 ? Loc.F("Claim {0} sparks + 1 hint", r.Sparks) : Loc.F("Claim {0} sparks + {1} hints", r.Sparks, r.Hints);
+```
+```diff
+- if (gift.CanClaim) { _next.text = "Your gift is ready!"; return; }
++ if (gift.CanClaim) { _next.text = Loc.T("Your gift is ready!"); return; }
+```
+```diff
+- _next.text = "Next gift in " + DailyGiftService.FormatCountdown(gift.TimeUntilNext);
++ _next.text = Loc.F("Next gift in {0}", Loc.Countdown(gift.TimeUntilNext));
+```
+```diff
+- ? $"+{reward.Sparks} sparks  +{reward.Hints} {(reward.Hints == 1 ? "hint" : "hints")}"
+- : $"+{reward.Sparks} sparks";
++ ? (reward.Hints == 1 ? Loc.F("+{0} sparks  +1 hint", reward.Sparks) : Loc.F("+{0} sparks  +{1} hints", reward.Sparks, reward.Hints))
++ : Loc.F("+{0} sparks", reward.Sparks);
+```
+
+#### `ShopScreen.cs`
+
+- Shop: translate the UXML once the rows are built
+```diff
+- RefreshAll();
+- 
+- UiUtil.Stagger(hintList
++ RefreshAll();
++ Loc.Apply(_lumiRoot);
++ 
++ UiUtil.Stagger(hintList
+```
+```diff
+- new Label(item.Title)
++ new Label(Loc.T(item.Title))
+```
+```diff
+- row.Sub = new Label(item.Subtitle)
++ row.Sub = new Label(Loc.T(item.Subtitle))
+```
+```diff
+- ? $"You have {extra} extra {(extra == 1 ? "hint" : "hints")}. They are used after your free daily hints and never expire."
+- : "Used after your free daily hints. They never expire.";
++ ? (extra == 1 ? Loc.T("You have 1 extra hint. It is used after your free daily hints and never expires.") : Loc.F("You have {0} extra hints. They are used after your free daily hints and never expire.", extra))
++ : Loc.T("Used after your free daily hints. They never expire.");
+```
+```diff
+- r.PriceLabel.text = r.Item.IsFree ? "Free" : "Owned";
++ r.PriceLabel.text = Loc.T(r.Item.IsFree ? "Free" : "Owned");
+```
+```diff
+- r.Sub.text = r.Item.Subtitle + " · tap to preview";
++ r.Sub.text = Loc.F("{0} · tap to preview", Loc.T(r.Item.Subtitle));
+```
+```diff
+- r.Sub.text = $"Earn {_shop.Shortfall(r.Item):N0} more";
++ r.Sub.text = Loc.F("Earn {0:N0} more", _shop.Shortfall(r.Item));
+```
+```diff
+- r.Sub.text = r.Item.Subtitle;
++ r.Sub.text = Loc.T(r.Item.Subtitle);
+```
+```diff
+- ShowToast($"Earn {_shop.Shortfall(r.Item):N0} more sparks by solving words");
++ ShowToast(Loc.F("Earn {0:N0} more sparks by solving words", _shop.Shortfall(r.Item)));
+```
+```diff
+- ShowToast(r.Item.Hints == 1 ? "1 extra hint added" : $"{r.Item.Hints} extra hints added");
++ ShowToast(r.Item.Hints == 1 ? Loc.T("1 extra hint added") : Loc.F("{0} extra hints added", r.Item.Hints));
+```
+```diff
+- ShowToast($"{r.Item.Title} unlocked!");
++ ShowToast(Loc.F("{0} unlocked!", Loc.T(r.Item.Title)));
+```
+```diff
+- ShowToast($"Unlock {r.Item.Title} for {r.Item.Price:N0} sparks");
++ ShowToast(Loc.F("Unlock {0} for {1:N0} sparks", Loc.T(r.Item.Title), r.Item.Price));
+```
+```diff
+- ShowToast("Live background is off in Settings");
++ ShowToast(Loc.T("Live background is off in Settings"));
+```
+
+#### `TrophiesScreen.cs`
+
+- Trophies: translate the UXML (end of OnEnable)
+```diff
+- SelectTab(0, animate: false);
+- }
++ SelectTab(0, animate: false);
++ Loc.Apply(_lumiRoot);
++ }
+```
+```diff
+- var name = new Label(def.Name);
++ var name = new Label(Loc.T(def.Name));
+```
+```diff
+- var desc = new Label(def.Description);
++ var desc = new Label(Loc.T(def.Description));
+```
+```diff
+- var claim = new Button { name = "claim", text = "Claim" };
++ var claim = new Button { name = "claim", text = Loc.T("Claim") };
+```
+```diff
+- var done = new Label("DONE") { name = "done" };
++ var done = new Label(Loc.T("DONE")) { name = "done" };
+```
+```diff
+- _summary.text = "Your personal records";
++ _summary.text = Loc.T("Your personal records");
+```
+```diff
+- ShowToast($"+{st.Def.Reward} sparks · {st.Def.Name}");
++ ShowToast(Loc.F("+{0} sparks · {1}", st.Def.Reward, Loc.T(st.Def.Name)));
+```
+```diff
+- return claim > 0 ? $"{done} of {total} unlocked · {claim} to claim" : $"{done} of {total} unlocked";
++ return claim > 0 ? Loc.F("{0} of {1} unlocked · {2} to claim", done, total, claim) : Loc.F("{0} of {1} unlocked", done, total);
+```
+```diff
+- AddCard(s.wordsSolved, "Words solved", s.solvedNoHints == 1 ? "1 without hints" : $"{s.solvedNoHints} without hints", true);
++ AddCard(s.wordsSolved, Loc.T("Words solved"), s.solvedNoHints == 1 ? Loc.T("1 without hints") : Loc.F("{0} without hints", s.solvedNoHints), true);
+```
+```diff
+- AddCard(s.bestStreak, "Best streak", "in a row, no hints", false);
++ AddCard(s.bestStreak, Loc.T("Best streak"), Loc.T("in a row, no hints"), false);
+```
+```diff
+- AddCard(s.daysPlayed, "Days played", s.daysPlayed == 1 ? "1 day under the stars" : "under the stars", false);
++ AddCard(s.daysPlayed, Loc.T("Days played"), Loc.T(s.daysPlayed == 1 ? "1 day under the stars" : "under the stars"), false);
+```
+```diff
+- AddCard(dayStreak, "Day streak", $"best {s.longestDailyStreak} in a row", false);
++ AddCard(dayStreak, Loc.T("Day streak"), Loc.F("best {0} in a row", s.longestDailyStreak), false);
+```
+```diff
+- AddCard(s.HintsUsedTotal(), "Hints used", $"{s.hintsReveal} reveal · {s.hintsClear} clear · {s.hintsSolve} solve", false);
++ AddCard(s.HintsUsedTotal(), Loc.T("Hints used"), Loc.F("{0} reveal · {1} clear · {2} solve", s.hintsReveal, s.hintsClear, s.hintsSolve), false);
+```
+```diff
+- AddCard(s.ranksCompleted, "Ranks completed", ranks > 0 ? "best: " + Ranks.Name(ranks) : "first rank ahead", false);
++ AddCard(s.ranksCompleted, Loc.T("Ranks completed"), ranks > 0 ? Loc.F("best: {0}", Loc.Rank(ranks)) : Loc.T("first rank ahead"), false);
+```
+```diff
+- AddCard(_ach.CompletedCount, "Trophies", $"of {AchievementDefs.All.Count} unlocked", false);
++ AddCard(_ach.CompletedCount, Loc.T("Trophies"), Loc.F("of {0} unlocked", AchievementDefs.All.Count), false);
+```
+```diff
+- AddCard(s.wrongAnswers, "Wrong guesses", "every miss is a lesson", false);
++ AddCard(s.wrongAnswers, Loc.T("Wrong guesses"), Loc.T("every miss is a lesson"), false);
+```
+- numbers stay a plain $""
+```diff
+- var count = new Label(total > 0 ? $"{solved} / {total}" : "Coming soon");
++ var count = new Label(total > 0 ? $"{solved} / {total}" : Loc.T("Coming soon"));
+```
+```diff
+- if (total <= 0) return "This word pack is on its way";
++ if (total <= 0) return Loc.T("This word pack is on its way");
+```
+```diff
+- if (solved >= total) return "Every star lit!";
++ if (solved >= total) return Loc.T("Every star lit!");
+```
+```diff
+- string extra = Data.language == code ? " · playing now" : "";
+- return $"Rank {rank} · {Ranks.Name(rank)}{extra}";
++ return Loc.F(Data.language == code ? "Rank {0} · {1} · playing now" : "Rank {0} · {1}", rank, Loc.Rank(rank));
 ```
 
 #### `PauseController.cs`
@@ -367,110 +613,17 @@ Every C# line that changes (`$"…"` -> `Loc.F(...)`, literals -> `Loc.T(...)`):
 + ShowToast(Loc.T("+1 hint"));
 ```
 
-## 4. Features built in parallel (Staging/meta_shop, /trophies, /audio_settings)
+## 4. Features built in parallel
 
-Their strings are **already in `strings.json`** (read on 2026-12-05 ~10:56; re-run `check_loc.py` after integrating them, see
-section 5). Their files were still being written, so these edits are listed by exact current line, to make by hand after
-each feature is integrated. Everything is in `Lumi.UI`, so no `using` is needed; `Lumi.Gameplay` data (shop items,
-achievement defs, TextScaleRules) stays English and is wrapped with `Loc.T` where the UI shows it.
+Shop, Daily gift, Trophies & stats, Credits, Privacy and the Settings toggles (Staging/meta_shop, /trophies,
+/audio_settings) are covered: their UXML texts and C# strings are in `strings.json` (re-checked at the end of this task
+against both their Staging folders and the integrated copies in Assets) and their C# edits are part of section 3.
+Language names in the Settings and Trophies language lists stay as endonyms. Font names, copyright lines, `[Name]` /
+`[Studio name]` and version labels are intentionally not translated. `HomeScreen.ComingSoon` is still patched although
+nothing calls it any more.
 
-### 4.1 Daily gift (`DailyGiftPopup.cs`; its UXML lives in HomeScreen.uxml, so Home's `Loc.Apply` covers the static texts)
-
-| Current | Replace with |
-|---|---|
-| `cell.Add(new Label($"DAY {r.Day}") { name = "label" }...` | `cell.Add(new Label(Loc.F("DAY {0}", r.Day)) { name = "label" }...` |
-| `r.Hints > 0 ? (r.Hints == 1 ? "Sparks + hint" : "Sparks + hints") : "Sparks";` | `Loc.T(r.Hints > 0 ? (r.Hints == 1 ? "Sparks + hint" : "Sparks + hints") : "Sparks");` |
-| `... = isClaimed ? "Claimed" : isToday ? "Today" : isNext ? "Tomorrow" : NoteText(r);` | `... = isClaimed ? Loc.T("Claimed") : isToday ? Loc.T("Today") : isNext ? Loc.T("Tomorrow") : NoteText(r);` |
-| `_claim.text = can ? ClaimText(up) : "Come back tomorrow";` | `_claim.text = can ? ClaimText(up) : Loc.T("Come back tomorrow");` |
-| `? "Your device clock looks earlier ... catches up."` / `: "Come back every day. ... at day 1.";` | wrap both literals in `Loc.T(...)` |
-| `if (r.Hints <= 0) return $"Claim {r.Sparks} sparks";` | `if (r.Hints <= 0) return Loc.F("Claim {0} sparks", r.Sparks);` |
-| `return r.Hints == 1 ? $"Claim {r.Sparks} sparks + 1 hint" : $"Claim {r.Sparks} sparks + {r.Hints} hints";` | `return r.Hints == 1 ? Loc.F("Claim {0} sparks + 1 hint", r.Sparks) : Loc.F("Claim {0} sparks + {1} hints", r.Sparks, r.Hints);` |
-| `if (gift.CanClaim) { _next.text = "Your gift is ready!"; return; }` | `if (gift.CanClaim) { _next.text = Loc.T("Your gift is ready!"); return; }` |
-| `_next.text = "Next gift in " + DailyGiftService.FormatCountdown(gift.TimeUntilNext);` | `_next.text = Loc.F("Next gift in {0}", Loc.Countdown(gift.TimeUntilNext));` |
-| `? $"+{reward.Sparks} sparks  +{reward.Hints} {(reward.Hints == 1 ? "hint" : "hints")}"` / `: $"+{reward.Sparks} sparks";` | `? (reward.Hints == 1 ? Loc.F("+{0} sparks  +1 hint", reward.Sparks) : Loc.F("+{0} sparks  +{1} hints", reward.Sparks, reward.Hints))` / `: Loc.F("+{0} sparks", reward.Sparks);` |
-
-Home grid labels ("Daily gift", "Trophies", "Shop") are UXML, covered by Home's `Loc.Apply`. If the meta_shop HomeScreen
-patch removes `ComingSoon(...)`, drop the matching `ComingSoon` edit from section 3 (`--check` will report it as NO MATCH).
-
-### 4.2 Rewards shop (`ShopScreen.cs`)
-
-| Current | Replace with |
-|---|---|
-| end of `OnEnable` (after `RefreshAll();`) | add `Loc.Apply(<the screen's "root" element>);` |
-| `var title = new Label(item.Title) ...` | `var title = new Label(Loc.T(item.Title)) ...` |
-| `row.Sub = new Label(item.Subtitle) ...` | `row.Sub = new Label(Loc.T(item.Subtitle)) ...` |
-| `? $"You have {extra} extra {(extra == 1 ? "hint" : "hints")}. They are used after your free daily hints and never expire."` | `? (extra == 1 ? Loc.T("You have 1 extra hint. It is used after your free daily hints and never expires.") : Loc.F("You have {0} extra hints. They are used after your free daily hints and never expire.", extra))` |
-| `: "Used after your free daily hints. They never expire.";` | `: Loc.T("Used after your free daily hints. They never expire.");` |
-| `r.PriceLabel.text = r.Item.IsFree ? "Free" : "Owned";` | `r.PriceLabel.text = Loc.T(r.Item.IsFree ? "Free" : "Owned");` |
-| `r.Sub.text = r.Item.Subtitle + " · tap to preview";` | `r.Sub.text = Loc.F("{0} · tap to preview", Loc.T(r.Item.Subtitle));` |
-| `r.Sub.text = $"Earn {_shop.Shortfall(r.Item):N0} more";` | `r.Sub.text = Loc.F("Earn {0:N0} more", _shop.Shortfall(r.Item));` |
-| `r.Sub.text = r.Item.Subtitle;` | `r.Sub.text = Loc.T(r.Item.Subtitle);` |
-| `ShowToast($"Earn {_shop.Shortfall(r.Item):N0} more sparks by solving words");` | `ShowToast(Loc.F("Earn {0:N0} more sparks by solving words", _shop.Shortfall(r.Item)));` |
-| `ShowToast(r.Item.Hints == 1 ? "1 extra hint added" : $"{r.Item.Hints} extra hints added");` | `ShowToast(r.Item.Hints == 1 ? Loc.T("1 extra hint added") : Loc.F("{0} extra hints added", r.Item.Hints));` |
-| `ShowToast($"{r.Item.Title} unlocked!");` | `ShowToast(Loc.F("{0} unlocked!", Loc.T(r.Item.Title)));` |
-| `ShowToast($"Unlock {r.Item.Title} for {r.Item.Price:N0} sparks");` | `ShowToast(Loc.F("Unlock {0} for {1:N0} sparks", Loc.T(r.Item.Title), r.Item.Price));` |
-| `ShowToast("Live background is off in Settings");` | `ShowToast(Loc.T("Live background is off in Settings"));` |
-
-### 4.3 Settings with toggles (audio_settings `SettingsScreen.cs`, replaces the current one)
-
-Same intent as the section 3 Settings edits, plus the new toasts:
-
-| Current | Replace with |
-|---|---|
-| end of `OnEnable` (after `BuildLanguages();` / the last setup line) | add `Loc.Apply(_lumiRoot);` |
-| `ShowToast("Theme: " + Array.Find(ThemeService.All, t => t.id == id).name);` | `ShowToast(Loc.F("Theme: {0}", Loc.T(Array.Find(ThemeService.All, t => t.id == id).name)));` |
-| `on => ShowToast(on ? "Daily reminder on" : "Daily reminder off"));` | `on => ShowToast(Loc.T(on ? "Daily reminder on" : "Daily reminder off")));` |
-| `ShowToast("Text size: " + TextScaleRules.LabelOf(size));` | `ShowToast(Loc.F("Text size: {0}", Loc.T(TextScaleRules.LabelOf(size))));` |
-| `var sub = new Label(pack == null ? "Coming soon" : $"{pack.words.Count} words · {solved} solved") ...` | `var sub = new Label(pack == null ? Loc.T("Coming soon") : Loc.F("{0} words · {1} solved", pack.words.Count, solved)) ...` |
-| in `Pick(...)`: `ShowToast($"Language: {name}");` | before it: `BuildLanguages(); Loc.Apply(_lumiRoot);` then `ShowToast(Loc.F("Language: {0}", name));` |
-| `ShowToast("The tutorial will show on your next word");` | `ShowToast(Loc.T("The tutorial will show on your next word"));` |
-| `ShowToast("Progress reset");` | `ShowToast(Loc.T("Progress reset"));` |
-| ConfirmDialog call | unchanged (ConfirmDialog translates itself after section 3) |
-
-Text-size buttons "Small / Normal / Large" and all row titles/subtitles are UXML: covered by `Loc.Apply`.
-
-### 4.4 Credits (`CreditsScreen.cs`) and Privacy popup (`PrivacyPopup.cs`)
-
-| Current | Replace with |
-|---|---|
-| `CreditsScreen.OnEnable`, after the UI setup | add `Loc.Apply(_lumiRoot);` |
-| `CreditsScreen.ShowLicence`: fallback literal `"These fonts are licensed ... openfontlicense.org."` | `Loc.T("These fonts are licensed under the SIL Open Font License, Version 1.1. The full licence is available at openfontlicense.org.")` (the OFL.txt body itself stays English: legal text) |
-| `CreditsScreen.ShowLicence`: just before `_lumiRoot.Add(overlay);` | add `Loc.Apply(overlay);` (translates "Font licence" / "Close", Khmer font) |
-| `PrivacyPopup.Show`: just before `lumiRoot.Add(overlay);` | add `Loc.Apply(overlay);` (translates the title, the 5 points and "Got it") |
-
-Font names, copyright lines, `[Name]` / `[Studio name]` and version labels are intentionally not translated.
-
-### 4.5 Trophies & stats (`TrophiesScreen.cs`)
-
-| Current | Replace with |
-|---|---|
-| end of `OnEnable` | add `Loc.Apply(<the screen's "root" element>);` |
-| `var name = new Label(def.Name);` | `var name = new Label(Loc.T(def.Name));` |
-| `var desc = new Label(def.Description);` | `var desc = new Label(Loc.T(def.Description));` |
-| `var claim = new Button { name = "claim", text = "Claim" };` | `... text = Loc.T("Claim") };` |
-| `var done = new Label("DONE") { name = "done" };` | `var done = new Label(Loc.T("DONE")) { name = "done" };` |
-| `_summary.text = "Your personal records";` | `_summary.text = Loc.T("Your personal records");` |
-| `ShowToast($"+{st.Def.Reward} sparks · {st.Def.Name}");` | `ShowToast(Loc.F("+{0} sparks · {1}", st.Def.Reward, Loc.T(st.Def.Name)));` |
-| `return claim > 0 ? $"{done} of {total} unlocked · {claim} to claim" : $"{done} of {total} unlocked";` | `return claim > 0 ? Loc.F("{0} of {1} unlocked · {2} to claim", done, total, claim) : Loc.F("{0} of {1} unlocked", done, total);` |
-| `AddCard(s.wordsSolved, "Words solved", s.solvedNoHints == 1 ? "1 without hints" : $"{s.solvedNoHints} without hints", true);` | `AddCard(s.wordsSolved, Loc.T("Words solved"), s.solvedNoHints == 1 ? Loc.T("1 without hints") : Loc.F("{0} without hints", s.solvedNoHints), true);` |
-| `AddCard(s.bestStreak, "Best streak", "in a row, no hints", false);` | `AddCard(s.bestStreak, Loc.T("Best streak"), Loc.T("in a row, no hints"), false);` |
-| `AddCard(s.daysPlayed, "Days played", s.daysPlayed == 1 ? "1 day under the stars" : "under the stars", false);` | `AddCard(s.daysPlayed, Loc.T("Days played"), Loc.T(s.daysPlayed == 1 ? "1 day under the stars" : "under the stars"), false);` |
-| `AddCard(dayStreak, "Day streak", $"best {s.longestDailyStreak} in a row", false);` | `AddCard(dayStreak, Loc.T("Day streak"), Loc.F("best {0} in a row", s.longestDailyStreak), false);` |
-| `AddCard(s.HintsUsedTotal(), "Hints used", $"{s.hintsReveal} reveal · {s.hintsClear} clear · {s.hintsSolve} solve", false);` | `AddCard(s.HintsUsedTotal(), Loc.T("Hints used"), Loc.F("{0} reveal · {1} clear · {2} solve", s.hintsReveal, s.hintsClear, s.hintsSolve), false);` |
-| `AddCard(s.ranksCompleted, "Ranks completed", ranks > 0 ? "best: " + Ranks.Name(ranks) : "first rank ahead", false);` | `AddCard(s.ranksCompleted, Loc.T("Ranks completed"), ranks > 0 ? Loc.F("best: {0}", Loc.Rank(ranks)) : Loc.T("first rank ahead"), false);` |
-| `AddCard(_ach.CompletedCount, "Trophies", $"of {AchievementDefs.All.Count} unlocked", false);` | `AddCard(_ach.CompletedCount, Loc.T("Trophies"), Loc.F("of {0} unlocked", AchievementDefs.All.Count), false);` |
-| `AddCard(s.wrongAnswers, "Wrong guesses", "every miss is a lesson", false);` | `AddCard(s.wrongAnswers, Loc.T("Wrong guesses"), Loc.T("every miss is a lesson"), false);` |
-| `var count = new Label(total > 0 ? $"{solved} / {total}" : "Coming soon");` | `var count = new Label(total > 0 ? $"{solved} / {total}" : Loc.T("Coming soon"));` (numbers only: keep the `$`) |
-| `if (total <= 0) return "This word pack is on its way";` | `if (total <= 0) return Loc.T("This word pack is on its way");` |
-| `if (solved >= total) return "Every star lit!";` | `if (solved >= total) return Loc.T("Every star lit!");` |
-| `string extra = ...` + `return $"Rank {rank} · {Ranks.Name(rank)}{extra}";` | `return Loc.F(Data.language == code ? "Rank {0} · {1} · playing now" : "Rank {0} · {1}", rank, Loc.Rank(rank));` (delete the `extra` line) |
-
-Language names in the per-language list stay as endonyms.
-
-### 4.6 Anything added later
-
-Any new string: add a row to `tools/extra_rows.py`, regenerate `strings.json`, run the check. A string missing from the
-table simply shows in English (never an error).
+Anything added later: add a row to `tools/extra_rows.py`, run `python3 tools/gen_strings.py <Resources/Loc/strings.json>`,
+then `check_loc.py`. A string missing from the table simply shows in English (never an error).
 
 ## 5. Verification
 
@@ -486,7 +639,7 @@ table simply shows in English (never an error).
 3. Play Mode, English: every screen looks exactly as before (Apply only re-sets the same English text).
 4. Settings -> Français: the Settings screen re-translates live (headers, rows, theme names, language-row subtitles, toast
    "Langue : Français"). Back -> Home, Star map, Game, Hints sheet, Out of hints, Solved, Rank up, Tutorial (reset progress
-   to see it), Pause, Reset dialog: all French. Repeat for Español.
+   to see it), Pause, Reset dialog, Daily gift, Shop, Trophies (both tabs), Credits, Privacy, font licence: all French. Repeat for Español.
 5. Settings -> ភាសាខ្មែរ: all text in Noto Sans Khmer (including Baloo-styled titles and buttons), clusters never broken
    (no letter-spacing), nothing clipped on the action buttons / rank banner / clue tag. Check that digits, "·", "×", "+",
    "∞" and Latin "Lumi" render under the Khmer font; if a glyph is missing, add Nunito as a fallback font asset in the

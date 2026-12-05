@@ -180,6 +180,7 @@ EXTRA_ROWS = [
 ("Privacy policy", "Confidentialité", "Privacidad", "គោលការណ៍ឯកជនភាព"),
 ("No data collected", "Aucune donnée collectée", "No se recopilan datos", "មិនប្រមូលទិន្នន័យទេ"),
 ("Version", "Version", "Versión", "កំណែ"),
+("Version {0}", "Version {0}", "Versión {0}", "កំណែ {0}"),
 ("Lumi Words · free, offline, no ads", "Lumi Words · gratuit, hors ligne, sans pub", "Lumi Words · gratis, sin conexión, sin anuncios", "Lumi Words · ឥតគិតថ្លៃ ក្រៅបណ្ដាញ គ្មានពាណិជ្ជកម្ម"),
 
 # ---- Credits [16] (audio_settings/UI/CreditsScreen.uxml, Scripts/UI/CreditsScreen.cs)

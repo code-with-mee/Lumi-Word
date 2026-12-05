@@ -1,10 +1,23 @@
 {
   "name": "Lumi.Tests.EditMode",
   "rootNamespace": "Lumi.Tests",
-  "references": ["Lumi.Core", "Lumi.Data", "Lumi.Gameplay", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
-  "includePlatforms": ["Editor"],
+  "references": [
+    "Lumi.Core",
+    "Lumi.Data",
+    "Lumi.Gameplay",
+    "Lumi.UI",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
   "overrideReferences": true,
-  "precompiledReferences": ["nunit.framework.dll"],
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
   "autoReferenced": false,
-  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
 }

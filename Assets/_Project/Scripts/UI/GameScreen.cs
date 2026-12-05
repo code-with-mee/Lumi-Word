@@ -113,6 +113,7 @@ namespace Lumi.UI
             _rankUp.Show(false);
             _tutorial.Show(false);
             StartWord();
+            Loc.Apply(_root.Need<VisualElement>("root"));
             if (!Data.flags.tutorialDone && !_replay && _session != null)
                 _root.schedule.Execute(StartTutorial).StartingIn(600);
         }
@@ -145,10 +146,10 @@ namespace Lumi.UI
             bool km = TileSplitter.IsKhmer(word.lang);
             _root.EnableInClassList("lang-km", km);
             _clue.text = word.clue;
-            _clueTag.text = km ? $"CLUE · {word.tiles.Count} TILES" : $"CLUE · {word.tiles.Count} LETTERS";
-            _wordNo.text = _replay ? $"Word {_wordIndex + 1} · replay" : $"Word {_wordIndex + 1}";
-            _rank.text = $"{word.lang.ToUpper()} · {Ranks.Name(Ranks.RankOfIndex(_wordIndex, _cfg.wordsPerRank)).ToUpper()}";
-            _nextBtn.text = _replay ? "Back to star map" : "Next word";
+            _clueTag.text = Loc.F(km ? "CLUE · {0} TILES" : "CLUE · {0} LETTERS", word.tiles.Count);
+            _wordNo.text = Loc.F(_replay ? "Word {0} · replay" : "Word {0}", _wordIndex + 1);
+            _rank.text = $"{word.lang.ToUpper()} · {Loc.Rank(Ranks.RankOfIndex(_wordIndex, _cfg.wordsPerRank)).ToUpper()}";
+            _nextBtn.text = Loc.T(_replay ? "Back to star map" : "Next word");
             BuildSlots();
             _lastSlots = new string[_session.SlotCount];
             Render();
@@ -236,13 +237,13 @@ namespace Lumi.UI
             switch (_session.Check())
             {
                 case CheckResult.Incomplete:
-                    if (fromButton) ShowToast("Fill every slot first");
+                    if (fromButton) ShowToast(Loc.T("Fill every slot first"));
                     break;
                 case CheckResult.Wrong:
                     UiUtil.Shake(_slots);
                     EventBus.Publish(new WrongAnswerEvent());
                     EventBus.Publish(new UiCueEvent("wrong"));
-                    ShowToast("Not quite, try again");
+                    ShowToast(Loc.T("Not quite, try again"));
                     Data.streak = 0;
                     _save.Save();
                     break;
@@ -279,7 +280,7 @@ namespace Lumi.UI
             _session.Changed -= OnChanged;
             _session = null;                                 // board is finished: buttons do nothing until Next
             _solvedWord.text = word.answer;
-            _solvedReward.text = _replay ? "Replay · no sparks" : reward > 0 ? $"+{reward} sparks · streak ×{Data.streak}" : "Solved with a hint · no sparks this time";
+            _solvedReward.text = _replay ? Loc.T("Replay · no sparks") : reward > 0 ? Loc.F("+{0} sparks · streak ×{1}", reward, Data.streak) : Loc.T("Solved with a hint · no sparks this time");
             _solvedFact.text = word.fact;
             _solvedFact.Show(!string.IsNullOrEmpty(word.fact));
             EventBus.Publish(new UiCueEvent("solved"));
@@ -309,9 +310,9 @@ namespace Lumi.UI
             _pendingRankUp = false;
             int next = Mathf.Min(_rankUpRank + 1, Ranks.Count);
             bool lastRank = _progress.Finished;
-            _root.Q<Label>("rankup-title").text = lastRank ? "All constellations lit!" : $"You are now a {Ranks.Name(next)}";
-            _root.Q<Label>("rankup-sub").text = $"{Ranks.Name(_rankUpRank)} complete · rank {_rankUpRank} of {Ranks.Count}";
-            _root.Q<Label>("rankup-reward").text = $"+{_cfg.rankUpReward} sparks   ·   +{RewardRules.RankUpExtraHints} hints";
+            _root.Q<Label>("rankup-title").text = lastRank ? Loc.T("All constellations lit!") : Loc.F("You are now a {0}", Loc.Rank(next));
+            _root.Q<Label>("rankup-sub").text = Loc.F("{0} complete · rank {1} of {2}", Loc.Rank(_rankUpRank), _rankUpRank, Ranks.Count);
+            _root.Q<Label>("rankup-reward").text = Loc.F("+{0} sparks   ·   +{1} hints", _cfg.rankUpReward, RewardRules.RankUpExtraHints);
             _rankUp.Open();
             UiUtil.Stagger(_root.Q("rankup-stars"), "enter", 70, 250);
         }
@@ -343,8 +344,8 @@ namespace Lumi.UI
         {
             _tutStep++;
             if (_tutStep >= TutorialText.Length) { EndTutorial(); return; }
-            _root.Q<Label>("tut-text").text = TutorialText[_tutStep];
-            _root.Q<Button>("tut-next").text = _tutStep == TutorialText.Length - 1 ? "Let's play" : "Next";
+            _root.Q<Label>("tut-text").text = Loc.T(TutorialText[_tutStep]);
+            _root.Q<Button>("tut-next").text = Loc.T(_tutStep == TutorialText.Length - 1 ? "Let's play" : "Next");
             int d = 0;
             foreach (var dot in _root.Q("tut-dots").Children()) dot.EnableInClassList("on", d++ == _tutStep);
             var page = _slots.parent;
@@ -387,19 +388,19 @@ namespace Lumi.UI
         void RefreshHintSheet()
         {
             int free = _hints.FreeLeft, extra = _hints.Extra;
-            _hintFree.text = _hints.Unlimited ? "Editor demo · unlimited free hints" : $"{free} of {_cfg.freeHintsPerDay} free hints left today" + (extra > 0 ? $" · +{extra} extra" : "");
-            _hintBalance.text = $"You have {Data.sparks:N0} sparks";
+            _hintFree.text = _hints.Unlimited ? Loc.T("Editor demo · unlimited free hints") : Loc.F("{0} of {1} free hints left today", free, _cfg.freeHintsPerDay) + (extra > 0 ? " · " + Loc.F("+{0} extra", extra) : "");
+            _hintBalance.text = Loc.F("You have {0:N0} sparks", Data.sparks);
             SetRow("reveal", HintKind.Reveal);
             SetRow("clear", HintKind.ClearWrong);
             SetRow("solve", HintKind.Solve);
-            _root.Q<Label>("sub-clear").text = _session.State.clearedWrong ? "Already used on this word" : "Removes letters not in the word";
+            _root.Q<Label>("sub-clear").text = Loc.T(_session.State.clearedWrong ? "Already used on this word" : "Removes letters not in the word");
         }
 
         void SetRow(string id, HintKind kind)
         {
             var price = _root.Q<Label>("price-" + id);
             bool withHints = _hints.PaidWithHints(kind);
-            price.text = withHints ? (_hints.HintCost(kind) > 1 && !_hints.Unlimited ? $"{_hints.HintCost(kind)} free" : "Free") : $"{_hints.SparkCost(kind)} sparks";
+            price.text = withHints ? (_hints.HintCost(kind) > 1 && !_hints.Unlimited ? Loc.F("{0} free", _hints.HintCost(kind)) : Loc.T("Free")) : Loc.F("{0} sparks", _hints.SparkCost(kind));
             price.EnableInClassList("sparks", !withHints);
             _root.Q<Button>("hint-" + id).SetEnabled(HintService.IsAvailable(kind, _session));
         }
@@ -410,7 +411,7 @@ namespace Lumi.UI
             switch (_hints.TryUse(kind, _session))
             {
                 case HintResult.NotAvailable:
-                    ShowToast(kind == HintKind.ClearWrong ? "No wrong letters to clear" : "Nothing left to reveal");
+                    ShowToast(Loc.T(kind == HintKind.ClearWrong ? "No wrong letters to clear" : "Nothing left to reveal"));
                     return;
                 case HintResult.CantAfford:
                     CloseHintSheet();
@@ -425,11 +426,11 @@ namespace Lumi.UI
 
         void OpenNoHints()
         {
-            _noHintsMsg.text = $"You've used today's {_cfg.freeHintsPerDay} free hints.";
-            _noHintsBuy.text = $"Buy 1 hint for {_cfg.buyHintCostSparks} sparks";
+            _noHintsMsg.text = Loc.F("You've used today's {0} free hints.", _cfg.freeHintsPerDay);
+            _noHintsBuy.text = Loc.F("Buy 1 hint for {0} sparks", _cfg.buyHintCostSparks);
             bool canBuy = _eco.CanAfford(_cfg.buyHintCostSparks);
             _noHintsBuy.SetEnabled(canBuy);
-            _noHintsEarn.text = canBuy ? $"You have {Data.sparks:N0} sparks" : $"Solve more words to earn sparks ({Data.sparks:N0} / {_cfg.buyHintCostSparks})";
+            _noHintsEarn.text = canBuy ? Loc.F("You have {0:N0} sparks", Data.sparks) : Loc.F("Solve more words to earn sparks ({0:N0} / {1})", Data.sparks, _cfg.buyHintCostSparks);
             UpdateRefillTimer();
             _noHints.Open();
         }
@@ -437,7 +438,7 @@ namespace Lumi.UI
         void UpdateRefillTimer()
         {
             var t = _hints.TimeUntilRefill;
-            _noHintsTimer.text = $"New free hints in {(int)t.TotalHours:00}:{t.Minutes:00}:{t.Seconds:00}";
+            _noHintsTimer.text = Loc.F("New free hints in {0:00}:{1:00}:{2:00}", (int)t.TotalHours, t.Minutes, t.Seconds);
         }
 
         void BuyHint()
@@ -447,7 +448,7 @@ namespace Lumi.UI
             _noHints.Close();
             _sparks.text = Data.sparks.ToString("N0");
             RenderBadge();
-            ShowToast("+1 hint");
+            ShowToast(Loc.T("+1 hint"));
         }
 
         void ShowToast(string text)

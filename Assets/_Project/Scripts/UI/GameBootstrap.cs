@@ -28,6 +28,7 @@ namespace Lumi.UI
             new SafeArea(root.Q("safe"));
             EnsureBooted();
             ThemeService.Apply(lumiRoot);
+            Loc.Apply(lumiRoot);
             LiveBackground.AttachTo(lumiRoot);
             DisplayPrefs.Apply(lumiRoot);
             var fill = root.Q("splash-fill");
@@ -41,17 +42,17 @@ namespace Lumi.UI
             void Boot()
             {
                 retry.Show(false);
-                status.text = "Loading word packs…";
+                status.text = Loc.T("Loading word packs…");
                 EnsureBooted();
                 var db = Services.Get<WordDatabase>();
                 if (db == null || db.packs.Count == 0)
                 {
-                    status.text = "Couldn't load the word packs.";
+                    status.text = Loc.T("Couldn't load the word packs.");
                     retry.Show(true);
                     return;
                 }
                 fill.style.width = UnityEngine.UIElements.Length.Percent(60);
-                root.schedule.Execute(() => { fill.style.width = UnityEngine.UIElements.Length.Percent(100); status.text = "Ready!"; }).StartingIn(350);
+                root.schedule.Execute(() => { fill.style.width = UnityEngine.UIElements.Length.Percent(100); status.text = Loc.T("Ready!"); }).StartingIn(350);
                 root.schedule.Execute(() => ScreenTransition.Go(lumiRoot, MainScene)).StartingIn(1000);
             }
             retry.clicked += () => { Services.Clear(); Boot(); };

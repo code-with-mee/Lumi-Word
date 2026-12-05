@@ -105,7 +105,7 @@ namespace Lumi.UI
                 var cell = new VisualElement { name = $"gift-day-{i + 1}", pickingMode = PickingMode.Ignore };
                 cell.AddToClassList("dg-day");
                 if (r.IsBigDay) cell.AddToClassList("dg-big");
-                cell.Add(new Label($"DAY {r.Day}") { name = "label" }.With("dg-day-label"));
+                cell.Add(new Label(Loc.F("DAY {0}", r.Day)) { name = "label" }.With("dg-day-label"));
                 cell.Add(new VisualElement { name = "check" }.With("dg-check"));
                 cell.Add(new Label(ValueText(r)) { name = "value" }.With("display", "dg-day-value"));
                 cell.Add(new Label(NoteText(r)) { name = "note" }.With("dg-day-note"));
@@ -116,7 +116,7 @@ namespace Lumi.UI
 
         static string ValueText(GiftReward r) => r.Hints > 0 ? $"{r.Sparks} +{r.Hints}" : r.Sparks.ToString();
         static string NoteText(GiftReward r) =>
-            r.Hints > 0 ? (r.Hints == 1 ? "Sparks + hint" : "Sparks + hints") : "Sparks";
+            Loc.T(r.Hints > 0 ? (r.Hints == 1 ? "Sparks + hint" : "Sparks + hints") : "Sparks");
 
         void Refresh()
         {
@@ -140,28 +140,28 @@ namespace Lumi.UI
                 c.EnableInClassList("dg-next", isNext);
                 c.Q("check").Show(isClaimed);
                 c.Q("value").Show(!isClaimed);
-                c.Q<Label>("note").text = isClaimed ? "Claimed" : isToday ? "Today" : isNext ? "Tomorrow" : NoteText(r);
+                c.Q<Label>("note").text = isClaimed ? Loc.T("Claimed") : isToday ? Loc.T("Today") : isNext ? Loc.T("Tomorrow") : NoteText(r);
             }
 
             var up = gift.Upcoming;
             _claim.SetEnabled(can);
-            _claim.text = can ? ClaimText(up) : "Come back tomorrow";
+            _claim.text = can ? ClaimText(up) : Loc.T("Come back tomorrow");
             _sub.text = gift.ClockBehind
-                ? "Your device clock looks earlier than your last gift. The next gift unlocks when the date catches up."
-                : "Come back every day. Day 7 is the big one. Missing a day starts again at day 1.";
+                ? Loc.T("Your device clock looks earlier than your last gift. The next gift unlocks when the date catches up.")
+                : Loc.T("Come back every day. Day 7 is the big one. Missing a day starts again at day 1.");
             UpdateCountdown(gift);
         }
 
         static string ClaimText(GiftReward r)
         {
-            if (r.Hints <= 0) return $"Claim {r.Sparks} sparks";
-            return r.Hints == 1 ? $"Claim {r.Sparks} sparks + 1 hint" : $"Claim {r.Sparks} sparks + {r.Hints} hints";
+            if (r.Hints <= 0) return Loc.F("Claim {0} sparks", r.Sparks);
+            return r.Hints == 1 ? Loc.F("Claim {0} sparks + 1 hint", r.Sparks) : Loc.F("Claim {0} sparks + {1} hints", r.Sparks, r.Hints);
         }
 
         void UpdateCountdown(DailyGiftService gift)
         {
-            if (gift.CanClaim) { _next.text = "Your gift is ready!"; return; }
-            _next.text = "Next gift in " + DailyGiftService.FormatCountdown(gift.TimeUntilNext);
+            if (gift.CanClaim) { _next.text = Loc.T("Your gift is ready!"); return; }
+            _next.text = Loc.F("Next gift in {0}", Loc.Countdown(gift.TimeUntilNext));
         }
 
         void Tick()
@@ -190,8 +190,8 @@ namespace Lumi.UI
             Refresh();
 
             _reward.text = reward.Hints > 0
-                ? $"+{reward.Sparks} sparks  +{reward.Hints} {(reward.Hints == 1 ? "hint" : "hints")}"
-                : $"+{reward.Sparks} sparks";
+                ? (reward.Hints == 1 ? Loc.F("+{0} sparks  +1 hint", reward.Sparks) : Loc.F("+{0} sparks  +{1} hints", reward.Sparks, reward.Hints))
+                : Loc.F("+{0} sparks", reward.Sparks);
             _reward.AddToClassList("dg-show");
 
             // coin animation on a sparks pill behind the popup (Home), and clear the badge dot

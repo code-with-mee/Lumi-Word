@@ -53,12 +53,13 @@ namespace Lumi.UI
             int inRank = Ranks.IndexInRank(current, _cfg.wordsPerRank);
             int rankSize = Mathf.Min(_cfg.wordsPerRank, _total - Ranks.FirstIndexOfRank(rank, _cfg.wordsPerRank));
             bool finished = _progress.Finished;
-            _root.Need<Label>("map-rank").text = finished ? "All stars lit!" : Ranks.Name(rank);
-            _root.Need<Label>("map-progress").text = finished ? $"{_total} of {_total} words" : $"Word {inRank + 1} of {rankSize} in this rank";
+            _root.Need<Label>("map-rank").text = finished ? Loc.T("All stars lit!") : Loc.Rank(rank);
+            _root.Need<Label>("map-progress").text = finished ? Loc.F("{0} of {1} words", _total, _total) : Loc.F("Word {0} of {1} in this rank", inRank + 1, rankSize);
             _root.Need<VisualElement>("map-bar").style.width = Length.Percent(finished ? 100 : 100f * inRank / Mathf.Max(1, rankSize));
             var play = _root.Need<Button>("map-play");
-            play.text = finished ? "Done" : $"Play {current + 1}";
+            play.text = finished ? Loc.T("Done") : Loc.F("Play {0}", current + 1);
             play.SetEnabled(!finished);
+            Loc.Apply(_root.Need<VisualElement>("root"));
 
             _map = _root.Need<ListView>("map");
             _map.fixedItemHeight = RowHeight;
@@ -84,7 +85,7 @@ namespace Lumi.UI
 
         void Open(int index)
         {
-            if (index > _solved) { ShowToast($"Solve word {_solved + 1} first"); return; }
+            if (index > _solved) { ShowToast(Loc.F("Solve word {0} first", _solved + 1)); return; }
             if (index == _solved) { if (_progress.Finished) return; GameLaunch.Next(); }
             else GameLaunch.Replay(index);
             ScreenTransition.Go(_root.Need<VisualElement>("root"), GameBootstrap.GameScene);
@@ -142,7 +143,7 @@ namespace Lumi.UI
                 _node.EnableInClassList("locked", index > solved);
                 bool first = Ranks.IndexInRank(index, wordsPerRank) == 0;
                 int rank = Ranks.RankOfIndex(index, wordsPerRank);
-                _banner.text = first ? $"RANK {rank} · {Ranks.Name(rank).ToUpper()}" + (index > solved ? " · LOCKED" : "") : "";
+                _banner.text = !first ? "" : Loc.F(index > solved ? "RANK {0} · {1} · LOCKED" : "RANK {0} · {1}", rank, Loc.Rank(rank).ToUpper());
                 _banner.Show(first);
                 Place();
                 MarkDirtyRepaint();

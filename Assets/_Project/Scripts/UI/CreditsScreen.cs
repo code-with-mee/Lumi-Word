@@ -28,13 +28,14 @@ namespace Lumi.UI
             var owl = new LumiOwl { animate = !ReducedMotion.On };
             owl.AddToClassList("hp-owl");
             _root.Need<VisualElement>("cr-owl-slot").Add(owl);
-            _root.Need<Label>("cr-version").text = "Version " + Application.version;
+            _root.Need<Label>("cr-version").text = Loc.F("Version {0}", Application.version);
 
             _root.Need<Button>("back").clicked += GoBack;
             _root.Need<Button>("cr-privacy").clicked += () => PrivacyPopup.Show(_lumiRoot);
             _root.Need<Button>("cr-play").clicked += BackToPlaying;
             _root.Need<Button>("cr-ofl").clicked += ShowLicence;
 
+            Loc.Apply(_lumiRoot);
             if (!ReducedMotion.On) UiUtil.Stagger(_root.Need<VisualElement>("credits-stack"), "st-enter", 70, 120);
         }
 
@@ -46,7 +47,7 @@ namespace Lumi.UI
             if (_lumiRoot.Q(LicenceName) != null) return;
             var asset = Resources.Load<TextAsset>("Licences/OFL");
             var text = asset != null ? asset.text.Trim() :
-                "These fonts are licensed under the SIL Open Font License, Version 1.1. The full licence is available at openfontlicense.org.";
+                Loc.T("These fonts are licensed under the SIL Open Font License, Version 1.1. The full licence is available at openfontlicense.org.");
             var overlay = new VisualElement { name = LicenceName };
             overlay.AddToClassList("overlay");
             var card = new VisualElement();
@@ -63,6 +64,7 @@ namespace Lumi.UI
             ok.AddToClassList("btn"); ok.AddToClassList("btn-primary");
             card.Add(title); card.Add(scroll); card.Add(ok);
             overlay.Add(card);
+            Loc.Apply(overlay);
             _lumiRoot.Add(overlay);
             ok.clicked += () => CloseLicence(overlay);
             overlay.RegisterCallback<PointerDownEvent>(e => { if (e.target == overlay) CloseLicence(overlay); });

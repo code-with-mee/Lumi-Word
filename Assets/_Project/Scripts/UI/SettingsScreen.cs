@@ -55,7 +55,7 @@ namespace Lumi.UI
             ThemeService.BuildPicker(_root.Need<VisualElement>("theme-list"), id =>
             {
                 UiUtil.Pop(_root.Q("theme-" + id));
-                ShowToast("Theme: " + Array.Find(ThemeService.All, t => t.id == id).name);
+                ShowToast(Loc.F("Theme: {0}", Loc.T(Array.Find(ThemeService.All, t => t.id == id).name)));
             });
 
             // Sound & feel
@@ -65,7 +65,7 @@ namespace Lumi.UI
             BindLiveBackground();
             _root.Need<Button>("bg-shuffle").clicked += () => _bg?.Shuffle();
             BindToggle("reminder", s => s.reminder, (s, v) => s.reminder = v,
-                on => ShowToast(on ? "Daily reminder on" : "Daily reminder off"));
+                on => ShowToast(Loc.T(on ? "Daily reminder on" : "Daily reminder off")));
 
             // Language
             _list = _root.Need<VisualElement>("lang-list");
@@ -86,6 +86,7 @@ namespace Lumi.UI
             _toast.Show(false);
             _root.Need<Button>("back").clicked += GoBack;
 
+            Loc.Apply(_lumiRoot);
             if (!ReducedMotion.On) UiUtil.Stagger(_root.Need<VisualElement>("settings-stack"), "st-enter", 60, 120);
         }
 
@@ -141,7 +142,7 @@ namespace Lumi.UI
                     Render();
                     TextScale.Apply(_lumiRoot);
                     UiUtil.Pop(b);
-                    ShowToast("Text size: " + TextScaleRules.LabelOf(size));
+                    ShowToast(Loc.F("Text size: {0}", Loc.T(TextScaleRules.LabelOf(size))));
                 };
             }
             Render();
@@ -171,7 +172,7 @@ namespace Lumi.UI
                 title.AddToClassList("settings-row-title");
                 if (km) title.AddToClassList("km-font");
                 int solved = Save.Data.GetProgress(code).solved;
-                var sub = new Label(pack == null ? "Coming soon" : $"{pack.words.Count} words · {solved} solved") { pickingMode = PickingMode.Ignore };
+                var sub = new Label(pack == null ? Loc.T("Coming soon") : Loc.F("{0} words · {1} solved", pack.words.Count, solved)) { pickingMode = PickingMode.Ignore };
                 sub.AddToClassList("settings-row-sub");
                 sub.style.unityTextAlign = TextAnchor.MiddleLeft;
                 left.Add(title); left.Add(sub);
@@ -190,9 +191,10 @@ namespace Lumi.UI
             Save.Data.language = code;
             Save.Data.flags.languageChosen = true;
             Save.Save();
-            foreach (var row in _list.Children()) row.EnableInClassList("selected", row.name == "lang-" + code);
+            BuildLanguages();
+            Loc.Apply(_lumiRoot);
             UiUtil.Pop(_list.Q("lang-" + code));
-            ShowToast($"Language: {name}");
+            ShowToast(Loc.F("Language: {0}", name));
         }
 
         // ---------- game ----------
@@ -201,7 +203,7 @@ namespace Lumi.UI
         {
             Save.Data.flags.tutorialDone = false;
             Save.Save();
-            ShowToast("The tutorial will show on your next word");
+            ShowToast(Loc.T("The tutorial will show on your next word"));
         }
 
         void ResetProgress()
@@ -214,7 +216,7 @@ namespace Lumi.UI
                     Save.Save();
                     BuildLanguages();
                     RenderAll();
-                    ShowToast("Progress reset");
+                    ShowToast(Loc.T("Progress reset"));
                 }, danger: true);
         }
 

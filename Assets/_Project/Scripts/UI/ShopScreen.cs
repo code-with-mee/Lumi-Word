@@ -78,6 +78,7 @@ namespace Lumi.UI
 
             _sparks.text = Data.sparks.ToString("N0");
             RefreshAll();
+            Loc.Apply(_lumiRoot);
 
             UiUtil.Stagger(hintList, "sh-enter", 60, 140);
             UiUtil.Stagger(sceneList, "sh-enter", 60, 140 + 60 * ShopCatalog.HintPacks.Length);
@@ -102,9 +103,9 @@ namespace Lumi.UI
 
             var text = new VisualElement { pickingMode = PickingMode.Ignore };
             text.AddToClassList("sh-row-text");
-            var title = new Label(item.Title) { pickingMode = PickingMode.Ignore };
+            var title = new Label(Loc.T(item.Title)) { pickingMode = PickingMode.Ignore };
             title.AddToClassList("sh-row-title");
-            row.Sub = new Label(item.Subtitle) { pickingMode = PickingMode.Ignore };
+            row.Sub = new Label(Loc.T(item.Subtitle)) { pickingMode = PickingMode.Ignore };
             row.Sub.AddToClassList("sh-row-sub");
             text.Add(title);
             text.Add(row.Sub);
@@ -133,8 +134,8 @@ namespace Lumi.UI
         {
             int extra = _shop.ExtraHints;
             _hintHelp.text = extra > 0
-                ? $"You have {extra} extra {(extra == 1 ? "hint" : "hints")}. They are used after your free daily hints and never expire."
-                : "Used after your free daily hints. They never expire.";
+                ? (extra == 1 ? Loc.T("You have 1 extra hint. It is used after your free daily hints and never expires.") : Loc.F("You have {0} extra hints. They are used after your free daily hints and never expire.", extra))
+                : Loc.T("Used after your free daily hints. They never expire.");
             foreach (var r in _rows) RefreshRow(r);
         }
 
@@ -147,17 +148,17 @@ namespace Lumi.UI
             switch (state)
             {
                 case ShopItemState.Owned:
-                    r.PriceLabel.text = r.Item.IsFree ? "Free" : "Owned";
-                    r.Sub.text = r.Item.Subtitle + " · tap to preview";
+                    r.PriceLabel.text = Loc.T(r.Item.IsFree ? "Free" : "Owned");
+                    r.Sub.text = Loc.F("{0} · tap to preview", Loc.T(r.Item.Subtitle));
                     break;
                 case ShopItemState.CantAfford:
                     r.PriceLabel.text = r.Item.Price.ToString("N0");
-                    r.Sub.text = $"Earn {_shop.Shortfall(r.Item):N0} more";
+                    r.Sub.text = Loc.F("Earn {0:N0} more", _shop.Shortfall(r.Item));
                     r.Sub.AddToClassList("sh-short");
                     break;
                 default:
                     r.PriceLabel.text = r.Item.Price.ToString("N0");
-                    r.Sub.text = r.Item.Subtitle;
+                    r.Sub.text = Loc.T(r.Item.Subtitle);
                     break;
             }
             if (r.Swatch != null)
@@ -178,7 +179,7 @@ namespace Lumi.UI
             {
                 EventBus.Publish(new UiCueEvent("wrong"));
                 UiUtil.Shake(r.Price);
-                ShowToast($"Earn {_shop.Shortfall(r.Item):N0} more sparks by solving words");
+                ShowToast(Loc.F("Earn {0:N0} more sparks by solving words", _shop.Shortfall(r.Item)));
                 return;
             }
 
@@ -190,10 +191,10 @@ namespace Lumi.UI
             SparkCountUp.Animate(_sparks, before, Data.sparks, _pill);
             UiUtil.Pop(r.Price);
             if (r.Item.Kind == ShopItemKind.Hints)
-                ShowToast(r.Item.Hints == 1 ? "1 extra hint added" : $"{r.Item.Hints} extra hints added");
+                ShowToast(r.Item.Hints == 1 ? Loc.T("1 extra hint added") : Loc.F("{0} extra hints added", r.Item.Hints));
             else
             {
-                ShowToast($"{r.Item.Title} unlocked!");
+                ShowToast(Loc.F("{0} unlocked!", Loc.T(r.Item.Title)));
                 Preview(r);
             }
             RefreshAll();
@@ -204,11 +205,11 @@ namespace Lumi.UI
             if (_bg == null || r.Item.Kind != ShopItemKind.Scene) return;
             if (!_shop.IsOwned(r.Item))
             {
-                ShowToast($"Unlock {r.Item.Title} for {r.Item.Price:N0} sparks");
+                ShowToast(Loc.F("Unlock {0} for {1:N0} sparks", Loc.T(r.Item.Title), r.Item.Price));
                 return;
             }
             if (!ShopScenes.TryParse(r.Item.SceneId, out var scene)) return;
-            if (!_bg.IsLive) { ShowToast("Live background is off in Settings"); return; }
+            if (!_bg.IsLive) { ShowToast(Loc.T("Live background is off in Settings")); return; }
             EventBus.Publish(new UiCueEvent("tap"));
             _bg.ShowScene(scene);
             foreach (var row in _rows) if (row.Swatch != null) RefreshRow(row);

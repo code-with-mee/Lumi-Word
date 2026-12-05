@@ -208,12 +208,12 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 ## Phase 10 — Content production
 
 - [x] Write 480 EN words (8 ranks, original) (F-H5)
-- [ ] Write/license 480 FR words (F-H5)
-- [ ] Write/license 480 ES words (F-H5)
+- [x] Write/license 480 FR words (F-H5)
+- [x] Write/license 480 ES words (F-H5)
 - [ ] Write/license 480 Khmer words as cluster tiles (F-H5, F-H6)
 - [ ] Word facts for each word (optional field) (F-H1)
 - [ ] Native-speaker review per language
-- [ ] Validator passes all packs (F-H3)
+- [x] Validator passes all packs (F-H3)
 - [ ] Difficulty tuning from playtests (F-C5)
 
 **Exit criteria:** all launch packs validated and reviewed.
@@ -222,9 +222,9 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 
 ## Phase 11 — Localisation & accessibility
 
-- [ ] Move all UI strings to Localization tables (F-L1)
-- [ ] Translate UI to FR, ES & Khmer (F-L1)
-- [ ] Verify fonts render all accented letters and every Khmer cluster (F-L2)
+- [x] Move all UI strings to Localization tables (F-L1)
+- [x] Translate UI to FR, ES & Khmer (F-L1)
+- [x] Verify fonts render all accented letters and every Khmer cluster (F-L2)
 - [x] Text-size option & reduced-motion setting (F-L3)
 - [ ] Safe-area test on notch, punch-hole, tablet (F-L4)
 - [ ] Touch targets ≥ 44 px everywhere (F-L3)

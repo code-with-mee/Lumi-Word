@@ -85,6 +85,7 @@ namespace Lumi.UI
             _giftDot.Show(DailyGiftPopup.ShouldShowBadge());
 
             Refresh();
+            Loc.Apply(_lumiRoot);
 
             // staggered entrance: the stack rows, then the four grid tiles, then the rank bar fills
             UiUtil.Stagger(_stack, "hp-enter", 70, 60);
@@ -117,11 +118,11 @@ namespace Lumi.UI
             if (wp.Pack == null || total == 0)
             {
                 _finished = true;
-                _rankName.text = $"RANK 1 · {Ranks.Name(1).ToUpperInvariant()}";
+                _rankName.text = Loc.F("RANK {0} · {1}", 1, Loc.Rank(1).ToUpperInvariant());
                 _rankCount.text = "";
-                _rankNext.text = $"No words for '{Data.language}' yet.";
+                _rankNext.text = Loc.F("No words for '{0}' yet.", Data.language);
                 _rankNextName.text = "";
-                _playLabel.text = "More coming";
+                _playLabel.text = Loc.T("More coming");
                 _fillTarget = 0f;
                 return;
             }
@@ -134,38 +135,37 @@ namespace Lumi.UI
             int rankSize = Mathf.Clamp(total - first, 1, perRank);      // a short pack may end mid-rank
             int doneInRank = Mathf.Clamp(solved - first, 0, rankSize);
 
-            _rankName.text = $"RANK {rank} · {Ranks.Name(rank).ToUpperInvariant()}";
+            _rankName.text = Loc.F("RANK {0} · {1}", rank, Loc.Rank(rank).ToUpperInvariant());
             _fillTarget = doneInRank / (float)rankSize;
 
             if (_finished)
             {
-                _rankCount.text = $"{rankSize} of {rankSize}";
-                _rankNext.text = "Every star is lit. More words are coming soon!";
+                _rankCount.text = Loc.F("{0} of {1}", rankSize, rankSize);
+                _rankNext.text = Loc.T("Every star is lit. More words are coming soon!");
                 _rankNextName.text = "";
-                _playLabel.text = "More coming";
+                _playLabel.text = Loc.T("More coming");
                 return;
             }
 
-            _rankCount.text = $"Word {doneInRank + 1} of {rankSize}";
+            _rankCount.text = Loc.F("Word {0} of {1}", doneInRank + 1, rankSize);
             int left = rankSize - doneInRank;
-            string words = left == 1 ? "1 word" : $"{left} words";
             bool lastRank = rank >= Ranks.Count || first + rankSize >= total;
             if (lastRank)
             {
-                _rankNext.text = $"{words} left in the final rank";
+                _rankNext.text = left == 1 ? Loc.T("1 word left in the final rank") : Loc.F("{0} words left in the final rank", left);
                 _rankNextName.text = "";
             }
             else
             {
-                _rankNext.text = $"{words} until you reach";
-                _rankNextName.text = Ranks.Name(rank + 1);
+                _rankNext.text = left == 1 ? Loc.T("1 word until you reach") : Loc.F("{0} words until you reach", left);
+                _rankNextName.text = Loc.Rank(rank + 1);
             }
-            _playLabel.text = $"Play word {solved + 1}";
+            _playLabel.text = Loc.F("Play word {0}", solved + 1);
         }
 
         void OnPlay()
         {
-            if (_finished) { ShowToast("More words are coming soon"); return; }
+            if (_finished) { ShowToast(Loc.T("More words are coming soon")); return; }
             GameLaunch.Next();
             Go(GameBootstrap.GameScene);
         }
@@ -179,7 +179,7 @@ namespace Lumi.UI
 
         void OpenShop() => ShopScreen.Open(_lumiRoot, GameBootstrap.MainScene);
 
-        void ComingSoon(string what) => ShowToast($"{what} · coming soon");
+        void ComingSoon(string what) => ShowToast(Loc.F("{0} · coming soon", Loc.T(what)));
 
         void ShowToast(string text)
         {

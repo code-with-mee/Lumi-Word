@@ -10,13 +10,14 @@ namespace Lumi.UI
         {
             var overlay = new VisualElement { name = "confirm" };
             overlay.AddToClassList("overlay");
+            overlay.EnableInClassList(Loc.KhmerFontClass, Loc.IsKhmer);
             var card = new VisualElement();
             card.AddToClassList("overlay-card");
-            var t = new Label(title); t.AddToClassList("display"); t.AddToClassList("confirm-title");
-            var m = new Label(message); m.AddToClassList("solved-fact");
-            var yesBtn = new Button { text = yes }; yesBtn.AddToClassList("btn"); yesBtn.AddToClassList("btn-primary");
+            var t = new Label(Loc.T(title)); t.AddToClassList("display"); t.AddToClassList("confirm-title");
+            var m = new Label(Loc.T(message)); m.AddToClassList("solved-fact");
+            var yesBtn = new Button { text = Loc.T(yes) }; yesBtn.AddToClassList("btn"); yesBtn.AddToClassList("btn-primary");
             if (danger) yesBtn.AddToClassList("btn-danger");
-            var noBtn = new Button { text = no }; noBtn.AddToClassList("btn"); noBtn.AddToClassList("btn-plain");
+            var noBtn = new Button { text = Loc.T(no) }; noBtn.AddToClassList("btn"); noBtn.AddToClassList("btn-plain");
             card.Add(t); card.Add(m); card.Add(yesBtn); card.Add(noBtn);
             overlay.Add(card);
             lumiRoot.Add(overlay);

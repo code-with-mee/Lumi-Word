@@ -82,6 +82,7 @@ namespace Lumi.UI
             BuildStats();
             _statsPane.Show(false);
             SelectTab(0, animate: false);
+            Loc.Apply(_lumiRoot);
         }
 
         void OnDisable()
@@ -129,7 +130,7 @@ namespace Lumi.UI
             }
             else
             {
-                _summary.text = "Your personal records";
+                _summary.text = Loc.T("Your personal records");
                 AnimateStats();
             }
         }
@@ -175,10 +176,10 @@ namespace Lumi.UI
 
             var mid = new VisualElement { pickingMode = PickingMode.Ignore };
             mid.AddToClassList("tr-mid");
-            var name = new Label(def.Name);
+            var name = new Label(Loc.T(def.Name));
             name.AddToClassList("display");
             name.AddToClassList("tr-name");
-            var desc = new Label(def.Description);
+            var desc = new Label(Loc.T(def.Description));
             desc.AddToClassList("tr-desc");
             var progRow = new VisualElement();
             progRow.AddToClassList("tr-prog-row");
@@ -206,12 +207,12 @@ namespace Lumi.UI
             var amount = new Label("+" + def.Reward);
             amount.AddToClassList("tr-reward-text");
             reward.Add(coin); reward.Add(amount);
-            var claim = new Button { name = "claim", text = "Claim" };
+            var claim = new Button { name = "claim", text = Loc.T("Claim") };
             claim.AddToClassList("btn");
             claim.AddToClassList("btn-primary");
             claim.AddToClassList("tr-claim");
             claim.clicked += () => Claim(def.Id, row);
-            var done = new Label("DONE") { name = "done" };
+            var done = new Label(Loc.T("DONE")) { name = "done" };
             done.AddToClassList("tr-done");
             right.Add(reward); right.Add(claim); right.Add(done);
             row.Add(right);
@@ -253,7 +254,7 @@ namespace Lumi.UI
             UiUtil.Pop(row.Q("done"));
             EventBus.Publish(new UiCueEvent("coin"));
             CountSparks(before, Data.sparks);
-            ShowToast($"+{st.Def.Reward} sparks · {st.Def.Name}");
+            ShowToast(Loc.F("+{0} sparks · {1}", st.Def.Reward, Loc.T(st.Def.Name)));
             _summary.text = SummaryText();
             RefreshBadge();
         }
@@ -261,7 +262,7 @@ namespace Lumi.UI
         string SummaryText()
         {
             int done = _ach.CompletedCount, total = AchievementDefs.All.Count, claim = _ach.ClaimableCount;
-            return claim > 0 ? $"{done} of {total} unlocked · {claim} to claim" : $"{done} of {total} unlocked";
+            return claim > 0 ? Loc.F("{0} of {1} unlocked · {2} to claim", done, total, claim) : Loc.F("{0} of {1} unlocked", done, total);
         }
 
         void RefreshBadge()
@@ -303,14 +304,14 @@ namespace Lumi.UI
             int dayStreak = StatsService.LiveDailyStreak(s, time);
             int ranks = s.highestRank;
 
-            AddCard(s.wordsSolved, "Words solved", s.solvedNoHints == 1 ? "1 without hints" : $"{s.solvedNoHints} without hints", true);
-            AddCard(s.bestStreak, "Best streak", "in a row, no hints", false);
-            AddCard(s.daysPlayed, "Days played", s.daysPlayed == 1 ? "1 day under the stars" : "under the stars", false);
-            AddCard(dayStreak, "Day streak", $"best {s.longestDailyStreak} in a row", false);
-            AddCard(s.HintsUsedTotal(), "Hints used", $"{s.hintsReveal} reveal · {s.hintsClear} clear · {s.hintsSolve} solve", false);
-            AddCard(s.ranksCompleted, "Ranks completed", ranks > 0 ? "best: " + Ranks.Name(ranks) : "first rank ahead", false);
-            AddCard(_ach.CompletedCount, "Trophies", $"of {AchievementDefs.All.Count} unlocked", false);
-            AddCard(s.wrongAnswers, "Wrong guesses", "every miss is a lesson", false);
+            AddCard(s.wordsSolved, Loc.T("Words solved"), s.solvedNoHints == 1 ? Loc.T("1 without hints") : Loc.F("{0} without hints", s.solvedNoHints), true);
+            AddCard(s.bestStreak, Loc.T("Best streak"), Loc.T("in a row, no hints"), false);
+            AddCard(s.daysPlayed, Loc.T("Days played"), Loc.T(s.daysPlayed == 1 ? "1 day under the stars" : "under the stars"), false);
+            AddCard(dayStreak, Loc.T("Day streak"), Loc.F("best {0} in a row", s.longestDailyStreak), false);
+            AddCard(s.HintsUsedTotal(), Loc.T("Hints used"), Loc.F("{0} reveal · {1} clear · {2} solve", s.hintsReveal, s.hintsClear, s.hintsSolve), false);
+            AddCard(s.ranksCompleted, Loc.T("Ranks completed"), ranks > 0 ? Loc.F("best: {0}", Loc.Rank(ranks)) : Loc.T("first rank ahead"), false);
+            AddCard(_ach.CompletedCount, Loc.T("Trophies"), Loc.F("of {0} unlocked", AchievementDefs.All.Count), false);
+            AddCard(s.wrongAnswers, Loc.T("Wrong guesses"), Loc.T("every miss is a lesson"), false);
 
             var db = Services.Get<WordDatabase>();
             foreach (var (code, name, km) in LanguageNames)
@@ -328,7 +329,7 @@ namespace Lumi.UI
                 var title = new Label(name);
                 title.AddToClassList("tr-lang-name");
                 if (km) title.AddToClassList("km-font");
-                var count = new Label(total > 0 ? $"{solved} / {total}" : "Coming soon");
+                var count = new Label(total > 0 ? $"{solved} / {total}" : Loc.T("Coming soon"));
                 count.AddToClassList("tr-lang-count");
                 head.Add(title); head.Add(count);
                 var bar = new VisualElement();
@@ -347,12 +348,11 @@ namespace Lumi.UI
 
         string LanguageSub(string code, int solved, int total, PlayerStats s)
         {
-            if (total <= 0) return "This word pack is on its way";
-            if (solved >= total) return "Every star lit!";
+            if (total <= 0) return Loc.T("This word pack is on its way");
+            if (solved >= total) return Loc.T("Every star lit!");
             int perRank = Mathf.Max(1, _cfg.wordsPerRank);
             int rank = Ranks.RankOfIndex(solved, perRank);
-            string extra = Data.language == code ? " · playing now" : "";
-            return $"Rank {rank} · {Ranks.Name(rank)}{extra}";
+            return Loc.F(Data.language == code ? "Rank {0} · {1} · playing now" : "Rank {0} · {1}", rank, Loc.Rank(rank));
         }
 
         void AddCard(int value, string label, string sub, bool wide)

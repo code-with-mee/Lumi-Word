@@ -43,6 +43,7 @@ namespace Lumi.UI
             ok.AddToClassList("btn"); ok.AddToClassList("btn-primary");
             card.Add(ok);
             overlay.Add(card);
+            Loc.Apply(overlay);
             lumiRoot.Add(overlay);
 
             ok.clicked += () => Close(overlay);

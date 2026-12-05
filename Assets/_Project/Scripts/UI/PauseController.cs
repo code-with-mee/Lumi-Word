@@ -58,8 +58,8 @@ namespace Lumi.UI
         {
             if (IsOpen) return;
             _note.text = wordNumber > 0
-                ? $"Your letters on word {wordNumber} are saved. Hints you used stay used."
-                : "Your letters are saved. Hints you used stay used.";
+                ? Loc.F("Your letters on word {0} are saved. Hints you used stay used.", wordNumber)
+                : Loc.T("Your letters are saved. Hints you used stay used.");
             RenderToggles();
             _overlay.Open();
         }
@@ -86,8 +86,8 @@ namespace Lumi.UI
             _sound.EnableInClassList("hp-off", !s);
             _musicIcon.shape = m ? LumiIcon.Shape.Music : LumiIcon.Shape.MusicOff;
             _soundIcon.shape = s ? LumiIcon.Shape.Sound : LumiIcon.Shape.SoundOff;
-            _musicLabel.text = m ? "Music on" : "Music off";
-            _soundLabel.text = s ? "Sound on" : "Sound off";
+            _musicLabel.text = Loc.T(m ? "Music on" : "Music off");
+            _soundLabel.text = Loc.T(s ? "Sound on" : "Sound off");
         }
     }
 }
