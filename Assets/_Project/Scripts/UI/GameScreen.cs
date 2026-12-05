@@ -88,7 +88,8 @@ namespace Lumi.UI
             _noHintsBuy = _root.Need<Button>("nohints-buy");
             _pause = new PauseController(_root,
                 onQuit: () => { GameLaunch.Next(); GoToMap(); },
-                onSettings: () => { SettingsScreen.ReturnScene = GameBootstrap.GameScene; ScreenTransition.Go(_root.Need<VisualElement>("root"), GameBootstrap.SettingsScene); });
+                onSettings: () => { SettingsScreen.ReturnScene = GameBootstrap.GameScene; ScreenTransition.Go(_root.Need<VisualElement>("root"), GameBootstrap.SettingsScene); },
+                onHome: () => { GameLaunch.Next(); GoBack(); });   // letters on this word are saved; Play resumes them
 
             _root.Need<Button>("pause").clicked += OpenPause;
             _root.Need<Button>("erase").clicked += () => { if (_session != null && _session.Erase()) EventBus.Publish(new UiCueEvent("erase")); };

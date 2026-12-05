@@ -194,3 +194,11 @@
 .sh-price.sh-cant .sh-price-label { color: var(--muted); }
 .sh-price.sh-cant .sh-price-coin { background-color: var(--muted); opacity: 0.6; }
 .hp-pause-settings { background-image: none; }
+.hp-pause-home { margin-top: 26px; }
+
+/* Star map: path climbs bottom → top; the rank banner sits under the first star of each rank */
+.map-node { top: 40px; border-bottom-width: 8px; }
+.map-node.solved { border-bottom-color: var(--accent-shadow); }
+.map-node.locked { border-width: 0; border-bottom-width: 8px; border-bottom-color: var(--edge); background-color: var(--surface); }
+.map-node.current { border-bottom-width: 10px; }
+.map-banner { top: auto; bottom: 6px; left: 50%; right: auto; translate: -50% 0; padding: 8px 30px; border-radius: 26px; background-color: var(--surface); }

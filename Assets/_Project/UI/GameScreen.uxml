@@ -131,6 +131,10 @@
                     <ui:VisualElement name="pause-settings-icon" class="hp-icon hp-pause-btn-icon" picking-mode="Ignore" />
                     <ui:Label text="Settings" class="hp-pause-btn-label" picking-mode="Ignore" />
                 </ui:Button>
+                <ui:Button name="pause-home" class="btn hp-pause-settings hp-pause-home">
+                    <ui:VisualElement name="pause-home-icon" class="hp-icon hp-pause-btn-icon" picking-mode="Ignore" />
+                    <ui:Label text="Main menu" class="hp-pause-btn-label" picking-mode="Ignore" />
+                </ui:Button>
                 <ui:Button name="pause-quit" text="Quit to star map" class="btn hp-pause-quit" />
                 <ui:VisualElement class="hp-pause-toggles">
                     <ui:Button name="pause-music" class="hp-pause-toggle">

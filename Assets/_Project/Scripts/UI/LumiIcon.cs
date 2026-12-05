@@ -11,7 +11,7 @@ namespace Lumi.UI
     [UxmlElement]
     public partial class LumiIcon : VisualElement
     {
-        public enum Shape { None, Gear, Play, Plus, StarMap, Gift, Trophy, Bag, Music, MusicOff, Sound, SoundOff }
+        public enum Shape { None, Gear, Play, Plus, StarMap, Gift, Trophy, Bag, Music, MusicOff, Sound, SoundOff, Home }
 
         static readonly CustomStyleProperty<Color> IconColorProp = new("--icon-color");
 
@@ -124,6 +124,12 @@ namespace Lumi.UI
                     p.BeginPath(); p.MoveTo(P(9, 8)); p.LineTo(P(9, 6));
                     p.Arc(P(12, 6), 3 * s, Angle.Degrees(180f), Angle.Degrees(360f), ArcDirection.Clockwise);
                     p.LineTo(P(15, 8)); p.Stroke();
+                    break;
+
+                case Shape.Home:
+                    p.BeginPath(); p.MoveTo(P(3, 11.5f)); p.LineTo(P(12, 3.5f)); p.LineTo(P(21, 11.5f)); p.Stroke();
+                    p.BeginPath(); p.MoveTo(P(5.5f, 10)); p.LineTo(P(5.5f, 20.5f)); p.LineTo(P(18.5f, 20.5f)); p.LineTo(P(18.5f, 10)); p.Stroke();
+                    p.BeginPath(); p.MoveTo(P(10, 20.5f)); p.LineTo(P(10, 14.5f)); p.LineTo(P(14, 14.5f)); p.LineTo(P(14, 20.5f)); p.Stroke();
                     break;
 
                 case Shape.Music:

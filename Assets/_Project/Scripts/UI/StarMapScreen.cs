@@ -10,6 +10,7 @@ namespace Lumi.UI
 {
     /// <summary>
     /// Star map [05] (F-C2, F-C3): a vertical constellation path of every word in the current language.
+    /// The path climbs from the bottom (word 1) to the top: list row r shows word (total - 1 - r).
     /// Uses a virtualised ListView so only visible rows exist (node pooling for 480+ words).
     /// Solved stars replay without rewards; the current star plays; locked stars explain what to do.
     /// </summary>
@@ -17,6 +18,7 @@ namespace Lumi.UI
     public sealed class StarMapScreen : MonoBehaviour
     {
         const int RowHeight = 250;
+        internal const float NodeCenterY = 110f;   // .map-node top 40 + half of 140 (Polish.uss)
 
         VisualElement _root;
         ListView _map;
@@ -67,7 +69,7 @@ namespace Lumi.UI
             _map.selectionType = SelectionType.None;
             _map.itemsSource = Enumerable.Range(0, _total).ToList();
             _map.makeItem = () => new MapRow(Open);
-            _map.bindItem = (e, i) => ((MapRow)e).Bind(i, _solved, _total, _cfg.wordsPerRank);
+            _map.bindItem = (e, i) => ((MapRow)e).Bind(_total - 1 - i, _solved, _total, _cfg.wordsPerRank);
             // auto-scroll so the current star sits in view
             var scroll = _map.Q<ScrollView>();
             scroll.verticalScrollerVisibility = ScrollerVisibility.Hidden;
@@ -78,7 +80,8 @@ namespace Lumi.UI
             {
                 if (_map.layout.height <= 0) return;
                 _map.UnregisterCallback<GeometryChangedEvent>(CenterOnCurrent);
-                float target = current * RowHeight - _map.layout.height * 0.5f + RowHeight * 0.5f;
+                // current star sits in the lower part of the view, with the stars still to come above it
+                float target = (_total - 1 - current) * RowHeight - _map.layout.height * 0.68f + RowHeight * 0.5f;
                 _map.schedule.Execute(() => scroll.scrollOffset = new Vector2(0, Mathf.Max(0, target))).StartingIn(30);
             }
         }
@@ -103,15 +106,15 @@ namespace Lumi.UI
 
         void Update() => BackButton.Poll(GoBack);
 
-        /// <summary>One star on the path, with the line to the next star and a rank banner on the first word of a rank.</summary>
+        /// <summary>One star on the path, with the line down to the previous star and a rank banner under the first word of a rank.</summary>
         sealed class MapRow : VisualElement
         {
             readonly Button _node;
             readonly Label _banner;
             readonly System.Action<int> _onTap;
             int _index;
-            float _x, _nextX;
-            bool _hasNext, _nextLit;
+            float _x, _prevX;
+            bool _hasPrev, _lineLit;
             Color _line = new(1f, 0.71f, 0.28f, 0.9f), _lineDim = new(0.66f, 0.69f, 0.84f, 0.25f);
 
             public MapRow(System.Action<int> onTap)
@@ -134,9 +137,9 @@ namespace Lumi.UI
             {
                 _index = index;
                 _x = XFor(index);
-                _hasNext = index + 1 < total;
-                _nextX = XFor(index + 1);
-                _nextLit = index + 1 <= solved;
+                _hasPrev = index > 0;                    // the line runs down to the previous word's star
+                _prevX = XFor(index - 1);
+                _lineLit = index <= solved;
                 _node.text = (index + 1).ToString();
                 _node.EnableInClassList("solved", index < solved);
                 _node.EnableInClassList("current", index == solved);
@@ -159,15 +162,16 @@ namespace Lumi.UI
 
             void Draw(MeshGenerationContext ctx)
             {
-                if (!_hasNext) return;
+                if (!_hasPrev) return;
                 float w = contentRect.width, h = contentRect.height;
                 var p = ctx.painter2D;
                 p.lineWidth = 10;
                 p.lineCap = LineCap.Round;
-                p.strokeColor = _nextLit ? _line : _lineDim;
+                p.strokeColor = _lineLit ? _line : _lineDim;
+                float y0 = NodeCenterY, y1 = h + NodeCenterY;
                 p.BeginPath();
-                p.MoveTo(new Vector2(w * _x, h * 0.55f));
-                p.BezierCurveTo(new Vector2(w * _x, h * 1.0f), new Vector2(w * _nextX, h * 1.1f), new Vector2(w * _nextX, h * 1.55f));
+                p.MoveTo(new Vector2(w * _x, y0));
+                p.BezierCurveTo(new Vector2(w * _x, y0 + h * 0.45f), new Vector2(w * _prevX, y1 - h * 0.55f), new Vector2(w * _prevX, y1));
                 p.Stroke();
             }
         }

@@ -5,7 +5,7 @@ using UnityEngine.UIElements;
 namespace Lumi.UI
 {
     /// <summary>
-    /// Pause popup [15] over the Game screen: Resume, Settings, Quit to home, and Music / Sound quick toggles
+    /// Pause popup [15] over the Game screen: Resume, Settings, Main menu, Quit to star map, and Music / Sound quick toggles
     /// (PlayerData.settings.music / sfx, saved instantly). Expects the "pause" overlay from PauseOverlay.uxml.fragment
     /// inside <paramref name="root"/>. Back while open = Resume (SCREENS.md #15).
     /// </summary>
@@ -15,16 +15,17 @@ namespace Lumi.UI
         readonly Label _note, _musicLabel, _soundLabel;
         readonly Button _music, _sound;
         readonly LumiIcon _musicIcon, _soundIcon;
-        readonly Action _onQuit, _onSettings;
+        readonly Action _onQuit, _onSettings, _onHome;
 
         /// <summary>Raised after Close() (Resume button, Back, or code).</summary>
         public event Action Resumed;
         /// <summary>Raised after a quick toggle changed (so an audio system can react).</summary>
         public event Action<Lumi.Core.Settings> SettingsChanged;
 
-        public PauseController(VisualElement root, Action onQuit, Action onSettings)
+        public PauseController(VisualElement root, Action onQuit, Action onSettings, Action onHome = null)
         {
             _onQuit = onQuit;
+            _onHome = onHome;
             _onSettings = onSettings;
             _overlay = root.Need<VisualElement>("pause-overlay");
             _note = root.Need<Label>("pause-note");
@@ -34,12 +35,14 @@ namespace Lumi.UI
             _soundLabel = root.Need<Label>("pause-sound-label");
 
             LumiIcon.Into(root.Need<VisualElement>("pause-settings-icon"), LumiIcon.Shape.Gear);
+            LumiIcon.Into(root.Need<VisualElement>("pause-home-icon"), LumiIcon.Shape.Home);
             _musicIcon = LumiIcon.Into(root.Need<VisualElement>("pause-music-icon"), LumiIcon.Shape.Music);
             _soundIcon = LumiIcon.Into(root.Need<VisualElement>("pause-sound-icon"), LumiIcon.Shape.Sound);
 
             root.Need<Button>("pause-resume").clicked += Close;
             root.Need<Button>("pause-settings").clicked += () => _onSettings?.Invoke();
             root.Need<Button>("pause-quit").clicked += () => _onQuit?.Invoke();
+            root.Need<Button>("pause-home").clicked += () => _onHome?.Invoke();
             _music.clicked += () => { Data.settings.music = !Data.settings.music; Changed(_music); };
             _sound.clicked += () => { Data.settings.sfx = !Data.settings.sfx; Changed(_sound); };
             // tap on the dim area outside the card = Resume
