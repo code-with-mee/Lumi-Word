@@ -1,0 +1,30 @@
+# Lumi Words — Decision Log
+
+Decisions made by the project owner. Docs (PLAN, FEATURES, SCREENS, TECH_SPEC, CHECKLIST) follow these.
+
+| # | Date | Topic | Decision | Effect on the plan |
+|---|---|---|---|---|
+| D1 | 2026-12-05 | Game name | **Lumi Words** | Title, logo, store name. Trademark/store-name check still to do. |
+| D2 | 2026-12-05 | Bundle ID | **`com.ftsdm14.lumi`** | Android package name. Never change after the first Play upload. |
+| D3 | 2026-12-05 | Launch languages | **English, French, Spanish, Khmer** | 4 word packs × 480 words; UI in 4 languages; Khmer fonts. |
+| D4 | 2026-12-05 | Money | **Free, no ads, no in-app purchases** | No ad SDK, no IAP, no Remove Ads, no rewarded videos, no consent/ATT flow. |
+| D5 | 2026-12-05 | Hints | **5 free hints per day**, refill daily at local midnight; **extra hints bought with earned sparks** | Hint costs in sparks apply only after the 5 free ones are used. |
+| D6 | 2026-12-05 | Shop | **Rewards shop**: spend earned sparks (extra hints, hint bundles, background scenes) | Screen 11 becomes the Rewards shop; no real money anywhere. |
+| D7 | 2026-12-05 | Khmer tiles | **Syllable / cluster tiles** (e.g. ក្រុម as one tile) | Khmer answers are 2–5 tiles; separate tokeniser and validator. |
+| D8 | 2026-12-05 | Platforms | **Android only** | All iOS tasks removed. |
+| D9 | 2026-12-05 | Themes | **All 3 themes free** (Night Sky, Daybreak, Aurora) | No theme unlocks in the shop. |
+| D10 | 2026-12-05 | Online services | **Skipped for now** (no cloud save, Play Games leaderboard, analytics or crash reporting at launch) | Game is fully offline; no INTERNET permission needed. Revisit before beta. |
+| D11 | 2026-12-05 | Source control | **Local git only** (no remote) | git + LFS on this Mac; make regular backups of the folder. |
+| D12 | 2026-12-05 | Priority | **Finish playable gameplay in the Unity Editor first; no Android builds yet** | Work order: setup → architecture → words → gameplay → hints → progression, all tested in the Editor (Game view / Device Simulator, portrait 1080×1920). Android build, keystore and device tests move to Phase 15. |
+| D13 | 2026-12-05 | UI system | **UI Toolkit** (UXML/USS) with the **Advanced text generator** | Needed for Khmer shaping; themes as USS variables; replaces uGUI/TMP in the plan. |
+| D14 | 2026-12-05 | Git LFS | **Skipped for now** | Plain local git; add LFS when art/audio grows. |
+| D15 | 2026-12-05 | Fonts | **Baloo 2, Nunito, Noto Sans Khmer** (SIL OFL) from google/fonts | Stored in Assets/_Project/Fonts with OFL licence files. |
+
+## Open decisions
+| Topic | Needed by |
+|---|---|
+| Studio / developer name shown on Google Play | Phase 15 |
+| Mockup sign-off & requested changes | Phase 0 |
+| Spark prices for extra hints & bundles; background scene prices | Phase 4 |
+| Revisit online services (crash reporting strongly suggested) | Before beta (Phase 14) |
+| Who writes / reviews word lists for each language (esp. Khmer) | Phase 10 |

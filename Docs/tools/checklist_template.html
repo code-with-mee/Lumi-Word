@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumi Words Build Checklist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday work tracker for a small game team, warm but orderly
+   IDEA the game's own star map: every phase is a star you light on the way to launch
+   PICTURE a constellation route of 17 phase-stars across the top, lit by progress, tap to jump
+   COLOUR the game's Night Sky: indigo ground, off-white ink, amber for done, sky blue for current
+   TYPE Baloo 2 display + Nunito text (the game's fonts)
+   LAYOUT laptop: title + figures left, constellation right; phone: title, constellation, filters, list */
+:root{color-scheme:dark;--sky:#0E1430;--bg:#12183A;--s1:#1E2750;--s2:#2C3768;--ink:#F3F1EA;--mut:#A9B1D6;--amb:#FFB547;--blu:#7FB2FF;--line:#2C3768}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Baloo 2',sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0}
+code{font-size:.9em;background:var(--s2);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.hero{background:var(--sky);padding-block:clamp(24px,4vw,48px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(32px,4.4vw,50px);text-wrap:balance}
+.hero h1 span{color:var(--amb)}
+.lede{color:var(--mut);margin:10px 0 18px;max-width:46ch}
+.big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.big b{font:800 clamp(40px,6vw,64px)/1 'Baloo 2',sans-serif;color:var(--amb)}
+.big span{color:var(--mut);font-weight:700}
+.bar{height:12px;border-radius:99px;background:var(--s2);overflow:hidden;margin:12px 0 18px}
+.bar i{display:block;height:100%;background:var(--amb);border-radius:99px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fg{background:var(--s1);border-radius:14px;padding:10px 12px}
+.fg b{display:block;font:800 22px/1.1 'Baloo 2',sans-serif}
+.fg span{font-size:13px;color:var(--mut);font-weight:700}
+.now{margin-top:14px;font-weight:700;color:var(--mut)}
+.now a{color:var(--blu)}
+.fig{position:relative;min-height:340px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);font-weight:700;margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:99px;margin-right:6px;vertical-align:-1px}
+.tools{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-block:12px}
+.seg{display:flex;background:var(--s1);border-radius:12px;padding:3px}
+.seg button,.tbtn{font:800 14px Nunito,sans-serif;border:0;border-radius:10px;padding:0 14px;height:40px;background:transparent;color:var(--mut);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--amb);color:#12183A}
+.tbtn{background:var(--s1);color:var(--ink)}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--blu);outline-offset:2px}
+#q{flex:1 1 200px;height:44px;border-radius:12px;border:2px solid var(--s2);background:var(--s1);color:var(--ink);font:600 16px Nunito,sans-serif;padding:0 14px}
+.jump{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;scrollbar-width:thin}
+.jump a{flex:none;font-size:13px;font-weight:800;color:var(--mut);text-decoration:none;background:var(--s1);border-radius:99px;padding:6px 12px}
+.jump a.on{color:#12183A;background:var(--amb)}
+section.band{padding-block:clamp(24px,3vw,40px)}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sh h2{font-size:clamp(26px,3vw,34px)}
+.sh p{margin:0;color:var(--mut);font-weight:600}
+details.ph{background:var(--s1);border-radius:18px;margin-bottom:12px;overflow:hidden}
+details.ph>summary{list-style:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 16px;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+.star{width:46px;height:46px;flex:none}
+.pt{font:800 20px/1.15 'Baloo 2',sans-serif}
+.pm{font-size:13px;color:var(--mut);font-weight:700}
+.mini{height:6px;border-radius:99px;background:var(--s2);margin-top:6px;overflow:hidden;max-width:260px}
+.mini i{display:block;height:100%;background:var(--amb)}
+.cnt{font:800 16px 'Baloo 2',sans-serif;white-space:nowrap;color:var(--mut)}
+.chev{transition:transform .2s}
+details[open]>summary .chev{transform:rotate(90deg)}
+.body{padding:0 16px 16px}
+.sub{font:800 13px Nunito,sans-serif;color:var(--blu);margin:14px 0 6px}
+ul.t{list-style:none;margin:0;padding:0}
+ul.t li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+ul.t li:first-child{border-top:0}
+.ck{width:22px;height:22px;border-radius:7px;border:2px solid var(--s2);margin-top:1px;display:flex;align-items:center;justify-content:center}
+li.d .ck{background:var(--amb);border-color:var(--amb)}
+li.d .tx{color:var(--mut);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--mut) 60%,transparent)}
+.chip{display:inline-block;font-size:12px;font-weight:800;color:var(--blu);background:color-mix(in srgb,var(--blu) 14%,transparent);border-radius:6px;padding:0 6px;white-space:nowrap}
+.chip.scr{color:var(--amb);background:color-mix(in srgb,var(--amb) 14%,transparent)}
+.exit{margin-top:14px;background:var(--bg);border-radius:14px;padding:12px 14px;border:1px dashed var(--s2)}
+.exit b{color:var(--amb);font-size:13px;display:block}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:8px;margin:0 0 20px;padding:0;list-style:none;counter-reset:s}
+.steps li{background:var(--s1);border-radius:14px;padding:10px 12px 10px 46px;position:relative;font-weight:700;font-size:15px;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:12px;top:9px;width:24px;height:24px;border-radius:99px;background:var(--s2);color:var(--ink);font:800 13px/24px Nunito,sans-serif;text-align:center}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;align-items:start}
+details.sc{background:var(--s1);border-radius:18px;overflow:hidden}
+details.sc>summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center}
+.num{width:44px;height:44px;border-radius:14px;background:var(--s2);display:flex;align-items:center;justify-content:center;font:800 18px 'Baloo 2',sans-serif}
+.sc.done .num{background:var(--amb);color:#12183A}
+.meta{font-size:13px;color:var(--mut);margin:0 0 6px}
+.meta b{color:var(--ink)}
+.empty{display:none;color:var(--mut);font-weight:700;padding:20px;text-align:center;background:var(--s1);border-radius:18px}
+footer{color:var(--mut);font-size:13px;padding-block:28px;border-top:1px solid var(--line)}
+footer a{color:var(--blu)}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}}
+@media(max-width:600px){.figs{grid-template-columns:repeat(3,minmax(0,1fr))}.fg b{font-size:18px}.fig{min-height:260px}details.ph>summary{gap:10px;padding:12px}.star{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap hgrid">
+<div>
+<h1>Lumi Words <span>build checklist</span></h1>
+<p class="lede">Every task from first setup to launch, phase by phase, plus a build checklist for each game screen. Free, offline, Android only, in English, French, Spanish and Khmer.</p><p class="lede" style="margin-top:-8px;color:#7FB2FF;font-weight:800">Current focus: playable gameplay in the Unity Editor (Phases 0–5). No Android builds yet.</p>
+<div class="big"><b id="pct">0%</b><span id="cntTxt">0 of 0 tasks done</span></div>
+<div class="bar" aria-hidden="true"><i id="pbar" style="width:0"></i></div>
+<div class="figs">
+<div class="fg"><b id="fPh">17</b><span>phases</span></div>
+<div class="fg"><b id="fSc">17</b><span>screens</span></div>
+<div class="fg"><b id="fLeft">0</b><span>tasks to go</span></div>
+</div>
+<p class="now" id="now"></p>
+</div>
+<div>
+<div class="fig" id="map" role="img" aria-label="Constellation of build phases; lit stars are finished phases"><svg id="mapSvg"></svg></div>
+<div class="legend"><span><i style="background:#FFB547"></i>Phase done</span><span><i style="background:#7FB2FF"></i>In progress</span><span><i style="border:2px solid #A9B1D6"></i>Not started</span></div>
+</div>
+</div>
+</header>
+
+<div class="tools">
+<div class="wrap">
+<div class="tbar">
+<div class="seg" role="group" aria-label="Show tasks">
+<button type="button" data-f="all" aria-pressed="true">All</button>
+<button type="button" data-f="todo" aria-pressed="false">To do</button>
+<button type="button" data-f="done" aria-pressed="false">Done</button>
+</div>
+<input id="q" type="search" placeholder="Search tasks, e.g. portrait, F-A3, Shop" aria-label="Search tasks">
+<button type="button" class="tbtn" id="tog">Expand all</button>
+</div>
+<nav class="jump" id="jump" aria-label="Jump to phase"></nav>
+</div>
+</div>
+
+<main class="wrap">
+<section class="band" id="phases">
+<div class="sh"><h2>Phases, start to launch</h2><p>Finish every task and pass the exit check before moving on.</p></div>
+<div id="phList"></div>
+<p class="empty" id="phEmpty">No tasks match.</p>
+</section>
+
+<section class="band" id="screens">
+<div class="sh"><h2>Screen build checklists</h2><p>Each screen gets the same 12 steps plus its own tasks.</p></div>
+<ol class="steps" id="steps"></ol>
+<div class="sgrid" id="scList"></div>
+<p class="empty" id="scEmpty">No screen tasks match.</p>
+</section>
+</main>
+
+<footer><div class="wrap">Built from <code>Docs/CHECKLIST.md</code>. Feature IDs (F-xx) are defined in <code>Docs/FEATURES.md</code>, screen details in <code>Docs/SCREENS.md</code>. Mockups: <a href="https://claude.ai/artifact/N3A39uc6rczH2p7Tzh9A95">all 18 screens</a>.</div></footer>
+
+<script>
+{
+const D = /*DATA*/null;
+const $ = s => document.querySelector(s);
+const tick = '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#12183A" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>';
+const chev = '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="#A9B1D6" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>';
+const all = p => p.subs.flatMap(s => s.tasks);
+const stat = ts => ({ n: ts.length, d: ts.filter(t => t.d).length });
+D.phases.forEach(p => { const s = stat(all(p)); p.tot = s.n; p.dn = s.d; p.state = s.d === s.n ? 'done' : s.d > 0 ? 'cur' : 'todo'; });
+D.screens.forEach(s => { const x = stat(s.std.concat(s.spec)); s.tot = x.n; s.dn = x.d; });
+let N = 0, Dn = 0;
+D.phases.forEach(p => { N += p.tot; Dn += p.dn; });
+D.screens.forEach(s => { N += s.tot; Dn += s.dn; });
+const cur = D.phases.find(p => p.state !== 'done' && p.tot > 0) || D.phases[D.phases.length - 1];
+$('#pct').textContent = Math.round(Dn / N * 100) + '%';
+$('#cntTxt').textContent = Dn + ' of ' + N + ' tasks done';
+$('#pbar').style.width = (Dn / N * 100).toFixed(1) + '%';
+$('#fPh').textContent = D.phases.length;
+$('#fSc').textContent = D.screens.length;
+$('#fLeft').textContent = N - Dn;
+$('#now').innerHTML = 'Now: <a href="#phase-' + cur.n + '">Phase ' + cur.n + ' · ' + cur.title + '</a> (' + cur.dn + ' of ' + cur.tot + ' done)';
+
+const starSvg = st => {
+  const f = st === 'done' ? '#FFB547' : st === 'cur' ? '#7FB2FF' : 'none';
+  const s = st === 'todo' ? '#A9B1D6' : f;
+  return '<svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.8 6.2 6.7.6-5.1 4.5 1.5 6.6L12 17l-5.9 3.4 1.5-6.6-5.1-4.5 6.7-.6z" fill="' + f + '" stroke="' + s + '" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+};
+const taskLi = t => '<li class="' + (t.d ? 'd' : '') + '" data-d="' + (t.d ? 1 : 0) + '"><span class="ck">' + (t.d ? tick : '') + '</span><span class="tx">' + t.t + '</span></li>';
+
+$('#jump').innerHTML = D.phases.map(p => '<a href="#phase-' + p.n + '" class="' + (p === cur ? 'on' : '') + '">' + p.n + ' ' + p.title.split(/[,&(]/)[0].trim() + '</a>').join('') + '<a href="#screens">Screens</a>';
+
+$('#phList').innerHTML = D.phases.map(p => '<details class="ph" id="phase-' + p.n + '"' + (p === cur ? ' open' : '') + '><summary>' + starSvg(p.state) +
+  '<div><div class="pt">Phase ' + p.n + ' · ' + p.title + '</div><div class="pm">' + (p.tot === 0 ? 'Removed (free game)' : p.state === 'done' ? 'Complete' : p.state === 'cur' ? 'In progress' : 'Not started') + '</div><div class="mini"><i style="width:' + (p.tot ? p.dn / p.tot * 100 : 100).toFixed(0) + '%"></i></div></div>' +
+  '<div style="display:flex;align-items:center;gap:8px"><span class="cnt">' + p.dn + '/' + p.tot + '</span>' + chev + '</div></summary><div class="body">' +
+  p.subs.map(s => (s.title ? '<div class="sub">' + s.title + '</div>' : '') + '<ul class="t">' + s.tasks.map(taskLi).join('') + '</ul>').join('') +
+  (p.exit ? '<div class="exit"><b>Exit check</b>' + p.exit + '</div>' : '') + '</div></details>').join('');
+
+$('#steps').innerHTML = D.std.map(s => '<li>' + s + '</li>').join('');
+$('#scList').innerHTML = D.screens.map(s => '<details class="sc' + (s.dn === s.tot ? ' done' : '') + '" id="screen-' + s.n + '"><summary><span class="num">' + s.n + '</span><div><div class="pt" style="font-size:18px">' + s.name + '</div><div class="pm">Scene ' + s.scene + ' · ' + s.dn + '/' + s.tot + ' done</div></div>' + chev + '</summary><div class="body">' +
+  '<p class="meta"><b>States:</b> ' + s.states + '</p><p class="meta"><b>Back button:</b> ' + s.back + '</p><p class="meta"><b>Features:</b> ' + s.feat + '</p>' +
+  '<div class="sub">Its own tasks</div><ul class="t">' + s.spec.map(taskLi).join('') + '</ul>' +
+  '<div class="sub">12 standard steps</div><ul class="t">' + s.std.map(taskLi).join('') + '</ul></div></details>').join('');
+
+let filt = 'all';
+const apply = () => {
+  const q = $('#q').value.trim().toLowerCase();
+  const scope = [['#phList', 'details.ph', '#phEmpty'], ['#scList', 'details.sc', '#scEmpty']];
+  scope.forEach(([list, sel, empty]) => {
+    let anyBlock = false;
+    document.querySelectorAll(list + ' ' + sel).forEach(b => {
+      let any = false;
+      const head = b.querySelector('summary').textContent.toLowerCase();
+      b.querySelectorAll('li').forEach(li => {
+        const okF = filt === 'all' || (filt === 'done') === (li.dataset.d === '1');
+        const okQ = !q || li.textContent.toLowerCase().includes(q) || head.includes(q);
+        li.hidden = !(okF && okQ); if (!li.hidden) any = true;
+      });
+      b.querySelectorAll('.sub').forEach(h => { const ul = h.nextElementSibling; h.hidden = ul && ![...ul.children].some(li => !li.hidden); });
+      b.hidden = !any; if (any) anyBlock = true;
+      if (q && any) b.open = true;
+    });
+    $(empty).style.display = anyBlock ? 'none' : 'block';
+  });
+};
+document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
+  filt = b.dataset.f;
+  document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+  apply();
+}));
+$('#q').addEventListener('input', apply);
+let open = false;
+$('#tog').addEventListener('click', () => {
+  open = !open;
+  document.querySelectorAll('details.ph,details.sc').forEach(d => d.open = open);
+  $('#tog').textContent = open ? 'Collapse all' : 'Expand all';
+});
+
+const svg = $('#mapSvg');
+const draw = () => {
+  const W = svg.clientWidth, H = svg.clientHeight; if (!W || !H) return;
+  let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const n = D.phases.length, cols = W < 520 ? 4 : 6, rows = Math.ceil(n / cols);
+  const mx = W < 520 ? 26 : 40, my = 34, gx = (W - 2 * mx) / (cols - 1), gy = (H - 2 * my) / Math.max(rows - 1, 1);
+  const pts = D.phases.map((p, i) => {
+    const r = Math.floor(i / cols), c = i % cols, cc = r % 2 ? cols - 1 - c : c;
+    return { x: mx + cc * gx, y: my + r * gy + (cc % 2 ? -10 : 10), p };
+  });
+  let o = '';
+  for (let i = 0; i < 70; i++) o += '<circle cx="' + (rnd() * W).toFixed(1) + '" cy="' + (rnd() * H).toFixed(1) + '" r="' + (0.6 + rnd() * 1.3).toFixed(1) + '" fill="#F3F1EA" opacity="' + (0.2 + rnd() * 0.5).toFixed(2) + '"/>';
+  for (let i = 1; i < pts.length; i++) {
+    const a = pts[i - 1], b = pts[i], lit = a.p.state === 'done';
+    o += '<line x1="' + a.x + '" y1="' + a.y + '" x2="' + b.x + '" y2="' + b.y + '" stroke="' + (lit ? '#FFB547' : '#7FB2FF') + '" stroke-opacity="' + (lit ? 0.9 : 0.3) + '" stroke-width="' + (lit ? 3 : 2) + '"' + (lit ? '' : ' stroke-dasharray="4 6"') + '/>';
+  }
+  const R = W < 520 ? 15 : 19;
+  pts.forEach(({ x, y, p }) => {
+    const f = p.state === 'done' ? '#FFB547' : p.state === 'cur' ? '#7FB2FF' : '#1E2750';
+    const tc = p.state === 'todo' ? '#F3F1EA' : '#12183A';
+    o += '<a href="#phase-' + p.n + '" aria-label="Phase ' + p.n + ': ' + p.title + '">';
+    if (p.state === 'cur') o += '<circle cx="' + x + '" cy="' + y + '" r="' + (R + 9) + '" fill="#7FB2FF" opacity=".22"/>';
+    o += '<circle cx="' + x + '" cy="' + y + '" r="' + R + '" fill="' + f + '" stroke="' + (p.state === 'todo' ? '#A9B1D6' : f) + '" stroke-width="2"/>';
+    o += '<text x="' + x + '" y="' + (y + 5) + '" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="' + (W < 520 ? 13 : 15) + '" fill="' + tc + '">' + p.n + '</text></a>';
+  });
+  svg.innerHTML = o;
+};
+const ro = new ResizeObserver(draw); ro.observe(svg);
+draw();
+}
+</script>
+</body>
+</html>
