@@ -20,7 +20,7 @@
 .st-text-size { flex-wrap: wrap; padding-top: 20px; padding-bottom: 20px; }
 .st-seg { flex-direction: row; border-radius: 34px; background-color: var(--surface2); padding: 6px; }
 .st-seg-btn { height: 92px; padding: 0 26px; border-radius: 30px; background-color: rgba(0, 0, 0, 0); color: var(--muted);
-    font-size: 34px; -unity-font-style: bold; }
+    font-size: 34px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .st-seg-btn:hover { background-color: var(--surface); }
 .st-seg-btn.st-seg-on { background-color: var(--accent); color: var(--on-accent); }
 
@@ -39,9 +39,9 @@
 .cr-studio { font-size: 70px; color: var(--accent); margin-bottom: 16px; }
 .cr-role-row { flex-direction: row; justify-content: space-between; align-items: center; min-height: 80px; }
 .cr-role { font-size: 40px; color: var(--muted); }
-.cr-name { font-size: 40px; color: var(--text); -unity-font-style: bold; }
+.cr-name { font-size: 40px; color: var(--text); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .cr-body { font-size: 38px; color: var(--text); white-space: normal; margin-bottom: 10px; }
-.cr-font-name { font-size: 46px; color: var(--accent2); -unity-font-style: bold; margin-top: 14px; }
+.cr-font-name { font-size: 46px; color: var(--accent2); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); margin-top: 14px; }
 .cr-licence { margin-top: 24px; color: var(--muted); }
 .cr-unity { font-size: 64px; color: var(--text); margin-bottom: 10px; }
 .cr-actions { margin-top: 50px; }

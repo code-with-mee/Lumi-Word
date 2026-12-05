@@ -2,6 +2,7 @@
     <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
     <Style src="project://database/Assets/_Project/UI/Themes.uss" />
     <Style src="project://database/Assets/_Project/UI/Meta.uss" />
+    <Style src="project://database/Assets/_Project/UI/Polish.uss" />
     <!-- Home [04]. Icons and the Lumi owl are drawn in code (LumiIcon / LumiOwl) into the *-icon and owl-slot elements. -->
     <ui:VisualElement name="root" class="lumi-root theme-night-sky">
         <ui:VisualElement name="safe" class="safe">

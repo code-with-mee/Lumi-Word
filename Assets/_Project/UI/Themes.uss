@@ -38,7 +38,7 @@
 
 /* ---------- Smooth theme switch (F-E2): ThemeService adds .theme-fade to the root for ~0.6 s ---------- */
 .theme-fade, .theme-fade * {
-    transition-property: background-color, color, border-color, -unity-background-image-tint-color;
+    transition-property: background-color, color, border-top-color, border-bottom-color, border-left-color, border-right-color, -unity-background-image-tint-color;
     transition-duration: 0.5s;
     transition-timing-function: ease-in-out;
 }
@@ -46,7 +46,7 @@
 /* ---------- Live background (LiveBackground.cs): first child of .lumi-root, behind .safe ---------- */
 .live-bg { position: absolute; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden; }
 .live-bg-layer { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
-.live-bg-letter { position: absolute; left: 0; top: 0; margin: 0; padding: 0; -unity-font-style: bold; -unity-text-align: middle-center; }
+.live-bg-letter { position: absolute; left: 0; top: 0; margin: 0; padding: 0; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); -unity-text-align: middle-center; }
 
 /* ---------- Theme picker rows (ThemeService.BuildPicker, Settings [13]) ---------- */
 .theme-row { padding: 18px 30px; }

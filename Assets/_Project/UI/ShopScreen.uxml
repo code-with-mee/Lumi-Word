@@ -2,6 +2,7 @@
     <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
     <Style src="project://database/Assets/_Project/UI/Themes.uss" />
     <Style src="project://database/Assets/_Project/UI/Meta.uss" />
+    <Style src="project://database/Assets/_Project/UI/Polish.uss" />
     <!-- Rewards shop [11] (F-B9, D6). Everything is priced in earned sparks; no real money anywhere (D4).
          Rows are built by ShopScreen.cs inside "hint-list" and "scene-list". -->
     <ui:VisualElement name="root" class="lumi-root theme-night-sky">

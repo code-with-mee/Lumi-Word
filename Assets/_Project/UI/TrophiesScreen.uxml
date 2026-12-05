@@ -1,6 +1,7 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
     <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
     <Style src="project://database/Assets/_Project/UI/Themes.uss" />
+    <Style src="project://database/Assets/_Project/UI/Polish.uss" />
     <!-- Trophies [14] (F-F2, F-F3). Achievement rows, stat cards and language bars are built in TrophiesScreen.cs. -->
     <ui:VisualElement name="root" class="lumi-root theme-night-sky">
         <ui:VisualElement name="safe" class="safe">

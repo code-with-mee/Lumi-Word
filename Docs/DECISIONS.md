@@ -24,6 +24,7 @@ Decisions made by the project owner. Docs (PLAN, FEATURES, SCREENS, TECH_SPEC, C
 | D18 | 2026-12-05 | Accents | **FR/ES answers drop accents (crossword rule); Spanish keeps Ñ** | Clues keep normal accents; dock decoys never show accented letters. |
 | D19 | 2026-12-05 | Motion | **Smooth UI animation and screen-to-screen transitions everywhere** | Page fade+slide between scenes (0.2 s out / 0.32 s in), popups scale-in, sheet slide-up, tile pop, slot pop, solve wave. |
 | D20 | 2026-12-05 | Hint prices | **Cheap**: Reveal 30 · Clear wrong 45 · Solve 100 · buy 1 extra hint 30 sparks | Solve reward stays +25 (×1–×3 streak). Values in GameConfig. |
+| D21 | 2026-12-05 | Visual style | **Clean, professional, tactile**: raised 3D buttons (gloss face, light top rim, darker lip, soft drop shadow), cream letter keys, recessed answer wells, refined palettes for all 3 themes, real Bold/ExtraBold fonts | `UI/Polish.uss` loads last on every screen. Press = sink into the lip in 0.07 s; release = spring back (ease-out-back 0.34 s). Pages enter with fade + slide + 0.96→1 scale (0.42 s). Reduced motion turns it all off. |
 
 ## Open decisions
 | Topic | Needed by |

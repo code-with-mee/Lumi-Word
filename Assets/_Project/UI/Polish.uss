@@ -1,0 +1,196 @@
+/* =====================================================================================================
+   Lumi Words: Polish layer (D21). Loaded LAST in every screen UXML (after Lumi/Themes/Meta/SettingsCredits).
+   - Refined palettes for the 3 themes (+ depth tokens)
+   - Raised "3D" buttons: solid face + soft gloss + light top rim + darker bottom lip + soft drop shadow
+   - Press = face sinks into the lip (fast), release = springs back with a small overshoot (ease-out-back)
+   - Cards get a gentle lift; slots look recessed; tiles look like real keys
+   Depth tokens: --edge (lip under surfaces) --rim (top highlight) --tile/--tile-edge/--tile-text (letter keys)
+                 --slot (recessed well) --slot-rim (inner top shade) --accent2-edge --drop (shadow colour)
+   ===================================================================================================== */
+
+/* ---------------- Palettes ---------------- */
+.theme-night-sky {
+    --bg: #0E1433; --surface: #212B5C; --surface2: #2C3871; --text: #F7F4EC; --muted: #A3ACD4;
+    --accent: #FFB648; --accent-shadow: #C97F1E; --on-accent: #23180A; --accent2: #86B8FF; --key-shadow: #0A0F2A;
+    --edge: #131A40; --rim: rgba(255, 255, 255, 0.12); --tile: #FBF7EE; --tile-edge: #C9B994; --tile-text: #17204A;
+    --gloss: rgba(255, 255, 255, 0.38); --slot: #0A0F29; --slot-rim: rgba(0, 0, 0, 0.45); --accent2-edge: #4A7BC7; --drop: rgba(2, 4, 18, 0.55);
+}
+.theme-daybreak {
+    --bg: #FFF5EB; --surface: #FFFFFF; --surface2: #F8E8DA; --text: #2B2140; --muted: #7A6B83;
+    --accent: #FF6B57; --accent-shadow: #D4463A; --on-accent: #FFFFFF; --accent2: #2F8C9E; --key-shadow: #E3C6AF;
+    --edge: #E6C6AE; --rim: rgba(255, 255, 255, 0.9); --tile: #FFFFFF; --tile-edge: #E3C6AF; --tile-text: #2B2140;
+    --gloss: rgba(255, 255, 255, 1); --slot: #F3E2D3; --slot-rim: rgba(160, 110, 80, 0.20); --accent2-edge: #1F6878; --drop: rgba(150, 85, 45, 0.20);
+}
+.theme-aurora {
+    --bg: #072A2F; --surface: #124349; --surface2: #1A5860; --text: #EDFCF7; --muted: #9DCBC1;
+    --accent: #6EF0B5; --accent-shadow: #2FA874; --on-accent: #05262A; --accent2: #B794FF; --key-shadow: #041D20;
+    --edge: #062328; --rim: rgba(255, 255, 255, 0.10); --tile: #F0FFF9; --tile-edge: #7FBEAA; --tile-text: #05262A;
+    --gloss: rgba(255, 255, 255, 0.38); --slot: #041E22; --slot-rim: rgba(0, 0, 0, 0.45); --accent2-edge: #7D5CD1; --drop: rgba(0, 10, 12, 0.55);
+}
+
+/* ---------------- Shared motion for every pressable ----------------
+   Same property list everywhere so the specialised rules (.hp-item stagger, .tile.enter …) keep working. */
+.btn, .action, .icon-btn, .tile, .hp-tile, .lang-btn, .dg-close, .tut-btn, .sh-price, .tr-claim, .tr-empty-btn,
+.hint-row, .settings-row, .sh-row, .hp-pause-toggle, .st-seg-btn, .pill {
+    transition-property: translate, scale, border-bottom-width, background-color, opacity, top, color;
+    transition-duration: 0.34s, 0.34s, 0.34s, 0.18s, 0.3s, 0.5s, 0.18s;
+    transition-timing-function: ease-out-back, ease-out-back, ease-out-back, ease-out, ease-out, ease-out-back, ease-out;
+}
+/* press: quick and firm */
+.btn:active, .action:active, .icon-btn:active, .tile:active, .hp-tile:active, .lang-btn:active, .dg-close:active,
+.tut-btn:active, .sh-price:active, .tr-claim:active, .tr-empty-btn:active, .hint-row:active, .settings-row:active,
+.sh-row:active, .hp-pause-toggle:active, .st-seg-btn:active, .pill:active {
+    transition-duration: 0.07s, 0.07s, 0.07s, 0.08s, 0.1s, 0.5s, 0.08s;
+    transition-timing-function: ease-out, ease-out, ease-out, ease-out, ease-out, ease-out, ease-out;
+}
+
+/* ---------------- Raised surface buttons (secondary) ---------------- */
+.btn, .action, .icon-btn, .hp-tile, .lang-btn, .dg-close, .hp-dialog-btn-secondary, .cr-ofl-btn, .pill {
+    background-color: var(--surface);
+    background-image: url("project://database/Assets/_Project/UI/Art/gloss.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    border-width: 0; border-top-width: 3px; border-bottom-width: 12px;
+    border-top-color: var(--rim); border-bottom-color: var(--edge); border-left-color: var(--edge); border-right-color: var(--edge);
+    -unity-background-image-tint-color: var(--gloss);
+}
+.btn:hover, .action:hover, .icon-btn:hover, .hp-tile:hover, .lang-btn:hover, .hp-icon-btn:hover, .hp-pill:hover, .hp-dialog-btn-secondary:hover { background-color: var(--surface); }
+.btn:active, .action:active, .icon-btn:active, .hp-tile:active, .lang-btn:active, .dg-close:active, .pill:active {
+    translate: 0 8px; border-bottom-width: 4px; scale: 0.98 0.98;
+}
+.icon-btn, .pill, .dg-close { border-bottom-width: 9px; }
+.icon-btn:active, .pill:active, .dg-close:active { translate: 0 6px; border-bottom-width: 3px; }
+.icon-btn.small { background-color: var(--surface2); border-bottom-color: var(--edge); }
+.dg-close { background-color: var(--surface2); padding: 0; }
+.hp-dialog-btn-secondary, .cr-ofl-btn { background-color: var(--surface2); }
+.pill { height: 122px; }
+.hp-pill-plus { border-bottom-width: 6px; border-color: var(--accent-shadow); border-top-width: 0; border-left-width: 0; border-right-width: 0; }
+
+/* ---------------- Primary (accent) buttons ---------------- */
+.btn-primary, .action.check, .tut-btn, .sh-price, .tr-claim, .tr-empty-btn {
+    background-color: var(--accent); color: var(--on-accent);
+    background-image: url("project://database/Assets/_Project/UI/Art/gloss.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    border-width: 0; border-top-width: 3px; border-bottom-width: 16px;
+    border-top-color: rgba(255, 255, 255, 0.35); border-bottom-color: var(--accent-shadow);
+    border-left-color: var(--accent-shadow); border-right-color: var(--accent-shadow);
+    text-shadow: 0 3px 0 rgba(0, 0, 0, 0.14);
+}
+.btn-primary { filter: drop-shadow(0 18px 26px var(--drop)); }
+.btn-primary:hover, .action.check:hover { background-color: var(--accent); }
+.btn-primary:active, .action.check:active { translate: 0 12px; border-bottom-width: 4px; scale: 0.985 0.985; }
+.action.check { border-bottom-width: 12px; }
+.action.check:active { translate: 0 8px; border-bottom-width: 4px; }
+.tut-btn, .sh-price, .tr-claim, .tr-empty-btn { border-bottom-width: 9px; }
+.tut-btn:active, .sh-price:active, .tr-claim:active, .tr-empty-btn:active { translate: 0 6px; border-bottom-width: 3px; scale: 0.97 0.97; }
+.tut-btn.plain { background-color: rgba(0, 0, 0, 0); background-image: none; border-bottom-width: 0; border-top-width: 0; text-shadow: 0 0 0 rgba(0, 0, 0, 0); }
+.btn-plain { background-color: rgba(0, 0, 0, 0); background-image: none; border-width: 0; filter: none; }
+.btn-plain:hover { background-color: rgba(0, 0, 0, 0); }
+.btn-plain:active { translate: 0 2px; border-width: 0; scale: 0.96 0.96; }
+.btn-danger { background-color: #FF7B6B; border-bottom-color: #C4473A; border-left-color: #C4473A; border-right-color: #C4473A; color: #FFFFFF; }
+.btn-danger:hover { background-color: #FF7B6B; }
+.btn-primary:disabled, .sh-price.sh-cant { opacity: 0.45; filter: none; }
+.sh-price.sh-cant { border-bottom-width: 9px; }
+.sh-price.sh-owned { background-color: var(--surface2); border-bottom-color: var(--edge); border-left-color: var(--edge); border-right-color: var(--edge); border-bottom-width: 9px; text-shadow: 0 0 0 rgba(0, 0, 0, 0); }
+
+/* Home: big Play button */
+.hp-play { border-bottom-width: 20px; height: 196px; }
+.hp-play:active { translate: 0 15px; border-bottom-width: 5px; }
+.hp-play-label { font-size: 74px; text-shadow: 0 3px 0 rgba(0, 0, 0, 0.14); }
+.theme-daybreak .hp-play-icon { color: var(--on-accent); }
+
+/* Pause card buttons */
+.hp-pause-settings { background-color: var(--bg); border-bottom-color: rgba(0, 0, 0, 0.35); border-top-color: rgba(255, 255, 255, 0.08); }
+.hp-pause-settings:hover { background-color: var(--bg); }
+.hp-pause-quit { background-color: rgba(0, 0, 0, 0); background-image: none; border-width: 0; }
+.hp-pause-quit:active { translate: 0 2px; border-width: 0; }
+.hp-pause-toggle { border-bottom-width: 6px; border-color: rgba(0, 0, 0, 0.10); border-top-width: 0; border-left-width: 0; border-right-width: 0; }
+.hp-pause-toggle:active { translate: 0 4px; border-bottom-width: 2px; }
+
+/* ---------------- Game: letter keys ---------------- */
+.tile {
+    background-color: var(--tile); color: var(--tile-text);
+    background-image: url("project://database/Assets/_Project/UI/Art/gloss.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    border-width: 0; border-top-width: 3px; border-bottom-width: 13px;
+    border-top-color: rgba(255, 255, 255, 0.9); border-bottom-color: var(--tile-edge);
+    border-left-color: var(--tile-edge); border-right-color: var(--tile-edge);
+    border-radius: 36px; font-size: 74px;
+}
+.tile:hover { background-color: var(--tile); }
+.tile:active { translate: 0 9px; border-bottom-width: 4px; scale: 0.96 0.96; }
+.tile.used { opacity: 0.16; translate: 0 8px; border-bottom-width: 5px; }
+.tile.tut-target { border-top-width: 3px; border-bottom-width: 13px; border-bottom-color: var(--accent-shadow); border-left-color: var(--accent-shadow);
+    border-right-color: var(--accent-shadow); border-top-color: var(--accent); }
+
+/* answer slots: recessed wells, filled = a key sitting in the well */
+.slot { background-color: var(--slot); color: var(--tile-text); border-radius: 32px; background-image: none;
+    border-width: 0; border-top-width: 7px; border-top-color: var(--slot-rim); border-bottom-width: 0; }
+.slot.active { background-color: var(--slot); border-width: 5px; border-top-width: 7px; border-color: var(--accent); border-top-color: var(--accent); }
+.slot.filled { background-color: var(--tile); color: var(--tile-text); border-width: 0; border-top-width: 2px; border-bottom-width: 9px;
+    border-top-color: rgba(255, 255, 255, 0.9); border-bottom-color: var(--tile-edge);
+    background-image: url("project://database/Assets/_Project/UI/Art/gloss.png"); -unity-background-scale-mode: stretch-to-fill; }
+.slot.hinted { background-color: var(--accent2); color: #FFFFFF; border-bottom-width: 9px; border-bottom-color: var(--accent2-edge); border-top-width: 2px; border-top-color: rgba(255, 255, 255, 0.35); }
+.slot.win { background-color: var(--accent); color: var(--on-accent); border-bottom-width: 9px; border-bottom-color: var(--accent-shadow); }
+
+/* action row */
+.action { font-size: 40px; border-radius: 46px; }
+.action.check { font-size: 46px; }
+.badge { border-width: 6px; border-color: var(--bg); min-width: 74px; height: 74px; border-radius: 37px; top: -24px; right: -10px; }
+
+/* ---------------- Cards: gentle lift ---------------- */
+.clue-card, .hp-rank-card, .settings-card, .sh-list, .tr-card, .tr-row, .tr-lang, .tr-empty, .overlay-card, .map-bottom {
+    border-top-width: 3px; border-top-color: var(--rim);
+    border-bottom-width: 8px; border-bottom-color: var(--edge);
+    border-left-color: var(--edge); border-right-color: var(--edge);
+}
+.tr-row, .tr-lang { border-left-width: 0; border-right-width: 0; }
+.tr-row.claimable { border-width: 5px; border-bottom-width: 10px; border-color: var(--accent); border-bottom-color: var(--accent-shadow); }
+.tr-lang.current { border-width: 5px; border-bottom-width: 10px; border-color: var(--accent2); border-bottom-color: var(--accent2-edge); }
+.clue-card, .hp-rank-card { filter: drop-shadow(0 16px 28px var(--drop)); }
+.overlay-card { filter: drop-shadow(0 30px 50px rgba(0, 0, 0, 0.45)); border-bottom-width: 12px; }
+.hp-pause-card { border-top-color: rgba(255, 255, 255, 0.9); border-bottom-color: #C9C4B6; }
+.theme-daybreak .hp-pause-card { border-bottom-color: #E3C6AF; }
+.clue-card { border-radius: 60px; }
+.clue-tag { background-color: var(--surface2); }
+
+/* rows inside cards press gently (no lip) */
+.hint-row { border-width: 0; border-bottom-width: 8px; border-bottom-color: var(--edge); border-top-width: 2px; border-top-color: var(--rim); }
+.hint-row:hover { background-color: var(--surface2); }
+.hint-row:active { translate: 0 5px; border-bottom-width: 3px; scale: 0.99 0.99; }
+.hint-price { border-bottom-width: 6px; border-color: var(--accent-shadow); border-top-width: 0; border-left-width: 0; border-right-width: 0; }
+.hint-price.sparks { border-color: rgba(0, 0, 0, 0.3); }
+.settings-row:active, .sh-row:active { scale: 0.98 0.98; }
+.st-seg-btn:active { scale: 0.94 0.94; }
+
+/* sheet & handle */
+.sheet { border-top-width: 3px; border-top-color: var(--rim); }
+
+/* progress bars: rounded fill with a sheen */
+.bar-fill, .hp-bar-fill { background-image: url("project://database/Assets/_Project/UI/Art/gloss.png"); -unity-background-scale-mode: stretch-to-fill; }
+.hp-bar, .bar { background-color: var(--slot); }
+
+/* coins read as coins */
+.coin, .hp-coin, .tr-coin { border-width: 0; border-bottom-width: 5px; border-color: var(--accent-shadow); }
+
+/* ---------------- Typography ---------------- */
+.screen-title, .sheet-title, .overlay-title, .hp-title, .dg-title { letter-spacing: 1px; }
+.hp-title { text-shadow: 0 6px 0 rgba(0, 0, 0, 0.12); }
+.theme-daybreak .hp-title { text-shadow: 0 5px 0 rgba(140, 80, 40, 0.10); }
+
+/* ---------------- Screen transition (ScreenTransition.cs drives enter; exit is this class) ---------------- */
+.safe { transition-property: opacity, translate, scale; transition-duration: 0.22s, 0.22s, 0.22s;
+    transition-timing-function: ease-in-cubic, ease-in-cubic, ease-in-cubic; }
+.screen-exit .safe { opacity: 0; translate: -60px 0; scale: 0.97 0.97; transition-duration: 0.2s, 0.2s, 0.2s; }
+.screen-exit.to-right .safe { translate: 60px 0; }
+
+/* ---------------- Reduced motion keeps working ---------------- */
+.reduce-motion .btn, .reduce-motion .action, .reduce-motion .tile, .reduce-motion .icon-btn, .reduce-motion .hp-tile,
+.reduce-motion .safe, .reduce-motion .screen-exit .safe { transition-duration: 0s; }
+
+/* ---------------- Fixes after the first visual pass ---------------- */
+.tr-coin, .sh-price-coin { border-bottom-width: 3px; }
+.sh-price.sh-cant { opacity: 1; background-color: var(--surface2); border-bottom-color: var(--edge); border-left-color: var(--edge);
+    border-right-color: var(--edge); border-top-color: var(--rim); text-shadow: 0 0 0 rgba(0, 0, 0, 0); }
+.sh-price.sh-cant .sh-price-label { color: var(--muted); }
+.sh-price.sh-cant .sh-price-coin { background-color: var(--muted); opacity: 0.6; }
+.hp-pause-settings { background-image: none; }

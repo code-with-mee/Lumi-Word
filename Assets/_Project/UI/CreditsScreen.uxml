@@ -2,6 +2,7 @@
     <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
     <Style src="project://database/Assets/_Project/UI/Themes.uss" />
     <Style src="project://database/Assets/_Project/UI/SettingsCredits.uss" />
+    <Style src="project://database/Assets/_Project/UI/Polish.uss" />
     <!-- Credits [17] (F-G3). The Lumi owl is drawn in code (LumiOwl) into "cr-owl-slot". -->
     <ui:VisualElement name="root" class="lumi-root theme-night-sky">
         <ui:VisualElement name="safe" class="safe">

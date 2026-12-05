@@ -2,6 +2,7 @@
     <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
     <Style src="project://database/Assets/_Project/UI/Themes.uss" />
     <Style src="project://database/Assets/_Project/UI/SettingsCredits.uss" />
+    <Style src="project://database/Assets/_Project/UI/Polish.uss" />
     <!-- Settings [13] (F-G1). Toggle rows use .st-toggle + .st-on (switch drawn by .st-switch/.st-knob, see SettingsCredits.uss). -->
     <ui:VisualElement name="root" class="lumi-root theme-night-sky">
         <ui:VisualElement name="safe" class="safe">

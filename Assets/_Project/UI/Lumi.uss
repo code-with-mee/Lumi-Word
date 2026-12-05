@@ -9,25 +9,25 @@
     flex-grow: 1;
     background-color: var(--bg);
     color: var(--text);
-    -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-Variable.ttf");
+    -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-Bold.ttf");
     -unity-text-generator: advanced;
     font-size: 44px;
 }
 .safe { flex-grow: 1; padding: 0; }
 .page { flex-grow: 1; padding: 56px 56px 66px 56px; }
 
-.display { -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-Variable.ttf"); -unity-font-style: bold; }
+.display { -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-ExtraBold.ttf"); }
 .muted { color: var(--muted); }
 
 /* Buttons */
 Button { border-width: 0; margin: 0; padding: 0; -unity-text-align: middle-center; }
-.btn { height: 156px; border-radius: 50px; background-color: var(--surface); color: var(--text); font-size: 44px; -unity-font-style: bold; }
+.btn { height: 156px; border-radius: 50px; background-color: var(--surface); color: var(--text); font-size: 44px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .btn:hover { background-color: var(--surface2); }
 .btn-primary { background-color: var(--accent); color: var(--on-accent); border-bottom-width: 14px; border-color: var(--accent-shadow);
-    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-Variable.ttf"); -unity-font-style: bold; font-size: 60px; }
+    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-ExtraBold.ttf"); font-size: 60px; }
 .btn-primary:hover { background-color: #FFC26A; }
 .btn-primary:active { border-bottom-width: 4px; translate: 0 10px; }
-.icon-btn { width: 122px; height: 122px; border-radius: 38px; background-color: var(--surface); color: var(--text); font-size: 54px; -unity-font-style: bold; }
+.icon-btn { width: 122px; height: 122px; border-radius: 38px; background-color: var(--surface); color: var(--text); font-size: 54px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 
 /* Top bar */
 .top-bar { flex-direction: row; align-items: center; justify-content: space-between; height: 122px; }
@@ -37,13 +37,13 @@ Button { border-width: 0; margin: 0; padding: 0; -unity-text-align: middle-cente
 
 /* Clue */
 .clue-card { margin-top: 70px; padding: 60px 56px; border-radius: 66px; background-color: var(--surface); }
-.clue-tag { align-self: flex-start; padding: 10px 28px; border-radius: 30px; background-color: var(--surface2); color: var(--accent2); font-size: 32px; -unity-font-style: bold; margin-bottom: 26px; }
-.clue { font-size: 60px; -unity-font-style: bold; white-space: normal; }
+.clue-tag { align-self: flex-start; padding: 10px 28px; border-radius: 30px; background-color: var(--surface2); color: var(--accent2); font-size: 32px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); margin-bottom: 26px; }
+.clue { font-size: 60px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); white-space: normal; }
 
 /* Answer slots */
 .slots { flex-direction: row; justify-content: center; margin-top: 60px; }
 .slot { flex-grow: 1; flex-basis: 0; max-width: 150px; height: 156px; margin: 0 10px; border-radius: 34px; background-color: var(--surface2); color: var(--bg);
-    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-Variable.ttf"); -unity-font-style: bold; font-size: 78px; }
+    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-ExtraBold.ttf"); font-size: 78px; }
 .slot.active { background-color: var(--bg); border-width: 6px; border-color: var(--accent); }
 .slot.filled { background-color: var(--text); }
 .slot.hinted { background-color: var(--accent2); }
@@ -53,20 +53,20 @@ Button { border-width: 0; margin: 0; padding: 0; -unity-text-align: middle-cente
 .spacer { flex-grow: 1; }
 .dock { flex-direction: row; flex-wrap: wrap; justify-content: center; margin-bottom: 40px; }
 .tile { width: 15.4%; height: 150px; margin: 11px 0.6%; border-radius: 38px; background-color: var(--surface2); color: var(--text); border-bottom-width: 12px; border-color: var(--key-shadow);
-    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-Variable.ttf"); -unity-font-style: bold; font-size: 72px; }
+    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-ExtraBold.ttf"); font-size: 72px; }
 .tile:hover { background-color: #36427A; }
 .tile.used { opacity: 0.25; }
 .tile:active { border-bottom-width: 2px; translate: 0 8px; }
 
 /* Actions */
 .actions { flex-direction: row; justify-content: space-between; }
-.action { flex-grow: 1; flex-basis: 0; height: 178px; margin: 0 10px; border-radius: 44px; background-color: var(--surface); color: var(--text); font-size: 36px; -unity-font-style: bold; }
+.action { flex-grow: 1; flex-basis: 0; height: 178px; margin: 0 10px; border-radius: 44px; background-color: var(--surface); color: var(--text); font-size: 36px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .action:hover { background-color: var(--surface2); }
 .action.check { background-color: var(--accent); color: var(--on-accent); }
 
 /* Khmer: Khmer font and wider cluster tiles */
 .lang-km .clue, .lang-km .slot, .lang-km .tile, .lang-km .solved-word, .km-font {
-    -unity-font: url("project://database/Assets/_Project/Fonts/NotoSansKhmer/NotoSansKhmer-Variable.ttf"); -unity-font-style: normal;
+    -unity-font: url("project://database/Assets/_Project/Fonts/NotoSansKhmer/NotoSansKhmer-SemiBold.ttf"); -unity-font-style: normal;
 }
 .lang-km .slot { max-width: 230px; font-size: 64px; }
 .dock-km .tile { width: 23.8%; font-size: 60px; }
@@ -76,26 +76,26 @@ Button { border-width: 0; margin: 0; padding: 0; -unity-text-align: middle-cente
 .overlay-card { width: 100%; padding: 80px 60px; border-radius: 80px; background-color: var(--surface); align-items: center; }
 .overlay-title { font-size: 110px; color: var(--accent); }
 .solved-word { margin-top: 30px; font-size: 90px; letter-spacing: 12px; }
-.solved-reward { margin-top: 20px; font-size: 44px; color: var(--accent2); -unity-font-style: bold; }
+.solved-reward { margin-top: 20px; font-size: 44px; color: var(--accent2); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .solved-fact { margin-top: 30px; font-size: 40px; color: var(--muted); white-space: normal; -unity-text-align: middle-center; }
 .overlay-card .btn-primary { margin-top: 60px; width: 100%; }
 
 .toast { position: absolute; left: 140px; right: 140px; bottom: 560px; padding: 30px 40px; border-radius: 50px; background-color: var(--text); color: var(--bg);
-    -unity-text-align: middle-center; font-size: 42px; -unity-font-style: bold; }
+    -unity-text-align: middle-center; font-size: 42px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 
 /* Home */
 .home-title { font-size: 150px; -unity-text-align: middle-center; margin-top: 140px; }
 .home-title-accent { color: var(--accent); }
 .home-sub { -unity-text-align: middle-center; margin-top: 20px; }
 .lang-row { flex-direction: row; justify-content: center; margin-top: 70px; }
-.lang-btn { width: 200px; height: 130px; margin: 0 14px; border-radius: 40px; background-color: var(--surface); color: var(--text); font-size: 42px; -unity-font-style: bold; }
+.lang-btn { width: 200px; height: 130px; margin: 0 14px; border-radius: 40px; background-color: var(--surface); color: var(--text); font-size: 42px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .lang-btn.selected { background-color: var(--accent); color: var(--on-accent); }
 .lang-btn.km-font { font-size: 40px; }
 
 /* Hint badge */
 .action { overflow: visible; }
 .badge { position: absolute; top: -18px; right: -6px; min-width: 64px; height: 64px; padding: 0 14px; border-radius: 32px; background-color: var(--accent2); color: var(--bg);
-    font-size: 34px; -unity-font-style: bold; -unity-text-align: middle-center; }
+    font-size: 34px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); -unity-text-align: middle-center; }
 .badge.empty { background-color: var(--surface2); color: var(--muted); }
 
 /* Bottom sheet [07] */
@@ -105,15 +105,15 @@ Button { border-width: 0; margin: 0; padding: 0; -unity-text-align: middle-cente
 .sheet-head { flex-direction: row; justify-content: space-between; align-items: center; }
 .sheet-title { font-size: 76px; }
 .icon-btn.small { width: 100px; height: 100px; font-size: 40px; background-color: var(--surface2); }
-.sheet-free { margin-top: 20px; font-size: 46px; color: var(--accent2); -unity-font-style: bold; }
+.sheet-free { margin-top: 20px; font-size: 46px; color: var(--accent2); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .sheet-sub { font-size: 38px; margin-bottom: 30px; }
 .hint-row { flex-direction: row; align-items: center; height: 190px; margin: 14px 0; padding: 0 44px; border-radius: 50px; background-color: var(--surface2); }
 .hint-row:hover { background-color: #36427A; }
 .hint-row:disabled { opacity: 0.4; }
 .hint-row-text { flex-grow: 1; }
-.hint-row-title { font-size: 48px; color: var(--text); -unity-font-style: bold; -unity-text-align: middle-left; }
+.hint-row-title { font-size: 48px; color: var(--text); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); -unity-text-align: middle-left; }
 .hint-row-sub { font-size: 34px; color: var(--muted); -unity-text-align: middle-left; }
-.hint-price { min-width: 190px; height: 96px; border-radius: 48px; background-color: var(--accent); color: var(--on-accent); font-size: 40px; -unity-font-style: bold; -unity-text-align: middle-center; padding: 0 24px; }
+.hint-price { min-width: 190px; height: 96px; border-radius: 48px; background-color: var(--accent); color: var(--on-accent); font-size: 40px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); -unity-text-align: middle-center; padding: 0 24px; }
 .hint-price.sparks { background-color: var(--bg); color: var(--accent); }
 .btn-plain { margin-top: 24px; width: 100%; background-color: rgba(0,0,0,0); color: var(--muted); }
 .overlay-card .btn-primary:disabled { opacity: 0.4; }
@@ -165,19 +165,19 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .icon-btn.wide { width: auto; padding: 0 44px; font-size: 40px; }
 .screen-title { font-size: 70px; -unity-text-align: middle-center; flex-grow: 1; }
 .settings-scroll { flex-grow: 1; margin-top: 30px; }
-.section-label { margin-top: 50px; font-size: 34px; color: var(--accent2); -unity-font-style: bold; letter-spacing: 4px; }
+.section-label { margin-top: 50px; font-size: 34px; color: var(--accent2); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); letter-spacing: 4px; }
 .section-help { font-size: 34px; white-space: normal; margin: 10px 0 24px 0; }
 .settings-card { border-radius: 50px; background-color: var(--surface); padding: 12px; }
 .settings-row { flex-direction: row; align-items: center; justify-content: space-between; min-height: 160px; padding: 0 40px; margin: 6px 0;
     border-radius: 40px; background-color: rgba(0,0,0,0); }
 .settings-row:hover { background-color: var(--surface2); }
 .settings-row.selected { background-color: var(--surface2); border-width: 5px; border-color: var(--accent); }
-.settings-row-title { font-size: 50px; color: var(--text); -unity-font-style: bold; -unity-text-align: middle-left; }
+.settings-row-title { font-size: 50px; color: var(--text); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); -unity-text-align: middle-left; }
 .settings-row-sub { font-size: 34px; color: var(--muted); -unity-text-align: middle-right; }
 .settings-row .check { width: 70px; height: 70px; border-radius: 35px; background-color: var(--surface2); }
 .settings-row.selected .check { background-color: var(--accent); }
 .settings-row.danger .settings-row-title { color: #FF8A7A; }
-.km-font, .km-font Label { -unity-font: url("project://database/Assets/_Project/Fonts/NotoSansKhmer/NotoSansKhmer-Variable.ttf"); -unity-font-style: normal; }
+.km-font, .km-font Label { -unity-font: url("project://database/Assets/_Project/Fonts/NotoSansKhmer/NotoSansKhmer-SemiBold.ttf"); -unity-font-style: normal; }
 .badge.infinite { font-size: 54px; padding-bottom: 6px; }
 
 /* Rank up [09] */
@@ -193,9 +193,9 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .map-list .unity-scroll-view__content-container { padding-bottom: 60px; }
 .map-row { height: 250px; overflow: visible; }
 .unity-list-view__item { overflow: visible; background-color: rgba(0,0,0,0); }
-.map-banner { position: absolute; left: 0; right: 0; top: 0; -unity-text-align: middle-center; font-size: 32px; color: var(--accent2); -unity-font-style: bold; letter-spacing: 3px; }
-.map-node { position: absolute; top: 64px; width: 140px; height: 140px; border-radius: 70px; font-size: 48px; -unity-font-style: bold;
-    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-Variable.ttf"); }
+.map-banner { position: absolute; left: 0; right: 0; top: 0; -unity-text-align: middle-center; font-size: 32px; color: var(--accent2); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); letter-spacing: 3px; }
+.map-node { position: absolute; top: 64px; width: 140px; height: 140px; border-radius: 70px; font-size: 48px;
+    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-ExtraBold.ttf"); }
 .map-node.solved { background-color: var(--accent); color: var(--on-accent); }
 .map-node.current { background-color: var(--bg); color: var(--accent); border-width: 10px; border-color: var(--accent); scale: 1.12 1.12; }
 .map-node.locked { background-color: var(--surface); color: var(--muted); border-width: 4px; border-color: var(--surface2); }
@@ -229,12 +229,12 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .tutorial.open .tut-card { translate: 0 0; scale: 1 1; }
 .tut-owl { width: 130px; height: 130px; border-radius: 65px; background-color: #7A5A3A; margin-right: 34px; flex-direction: row; justify-content: center; align-items: center; flex-shrink: 0; }
 .tut-eye { width: 44px; height: 44px; border-radius: 22px; background-color: #FFF4D6; border-width: 10px; border-color: #FFB547; margin: 0 4px; }
-.tut-text { font-size: 44px; white-space: normal; color: var(--bg); -unity-font-style: bold; }
+.tut-text { font-size: 44px; white-space: normal; color: var(--bg); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .tut-foot { flex-direction: row; align-items: center; margin-top: 26px; }
 .tut-dots { flex-direction: row; flex-grow: 1; }
 .tut-dot { width: 22px; height: 22px; border-radius: 11px; margin-right: 12px; background-color: #C9C6BC; transition-property: background-color, scale; transition-duration: 0.2s; }
 .tut-dot.on { background-color: var(--accent-shadow); scale: 1.3 1.3; }
-.tut-btn { height: 104px; padding: 0 44px; border-radius: 52px; background-color: var(--accent); color: var(--on-accent); font-size: 40px; -unity-font-style: bold; margin-left: 14px; }
+.tut-btn { height: 104px; padding: 0 44px; border-radius: 52px; background-color: var(--accent); color: var(--on-accent); font-size: 40px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); margin-left: 14px; }
 .tut-btn.plain { background-color: rgba(0,0,0,0); color: #6B6F86; }
 .tut-dim { opacity: 0.25; transition-property: opacity; transition-duration: 0.25s; }
 .tile.tut-target { border-color: var(--accent); border-width: 6px; border-bottom-width: 12px; scale: 1.08 1.08; }
@@ -280,13 +280,13 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 /* Rank card */
 .hp-rank-card { padding: 50px; border-radius: 61px; background-color: var(--surface); }
 .hp-rank-head { flex-direction: row; justify-content: space-between; align-items: center; }
-.hp-rank-label { font-size: 36px; color: var(--muted); -unity-font-style: bold; letter-spacing: 3px; }
+.hp-rank-label { font-size: 36px; color: var(--muted); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); letter-spacing: 3px; }
 .hp-rank-count { letter-spacing: 0; }
 .hp-bar { height: 33px; margin: 33px 0; border-radius: 17px; background-color: var(--surface2); overflow: hidden; }
 .hp-bar-fill { height: 100%; width: 0; border-radius: 17px; background-color: var(--accent);
     transition-property: width; transition-duration: 0.9s; transition-timing-function: ease-out-cubic; }
 .hp-rank-next-row { flex-direction: row; flex-wrap: wrap; align-items: center; }
-.hp-rank-next { font-size: 39px; color: var(--muted); -unity-font-style: bold; white-space: normal; }
+.hp-rank-next { font-size: 39px; color: var(--muted); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); white-space: normal; }
 .hp-rank-next-name { color: var(--text); margin-left: 12px; }
 
 /* Play */
@@ -294,7 +294,7 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .hp-play:active { border-bottom-width: 4px; translate: 0 13px; }
 .hp-play-icon { width: 66px; height: 66px; margin-right: 26px; color: var(--on-accent); }
 .hp-play-label { font-size: 72px; color: var(--on-accent);
-    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-Variable.ttf"); -unity-font-style: bold; }
+    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-ExtraBold.ttf"); }
 
 /* Grid: Star map / Daily gift / Trophies / Shop */
 .hp-grid { flex-direction: row; flex-wrap: wrap; justify-content: space-between; }
@@ -304,7 +304,7 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .hp-tile:hover { background-color: var(--surface2); }
 .hp-tile:active { scale: 0.95 0.95; }
 .hp-tile-icon { width: 55px; height: 55px; margin-right: 22px; color: var(--accent2); }
-.hp-tile-label { font-size: 44px; color: var(--text); -unity-font-style: bold; }
+.hp-tile-label { font-size: 44px; color: var(--text); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .hp-dot { position: absolute; top: 24px; right: 34px; width: 28px; height: 28px; border-radius: 14px; background-color: #FF7A59; }
 
 /* Staggered entrance (UiUtil.Stagger adds hp-enter then removes it). Uses `top` so it never fights the
@@ -328,13 +328,13 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .hp-pause { padding: 66px; }
 .hp-pause-card { padding: 72px 61px 50px 61px; border-radius: 78px; background-color: var(--text); color: var(--bg); }
 .hp-pause-title { font-size: 90px; color: var(--bg); -unity-text-align: middle-center; }
-.hp-pause-note { margin: 16px 0 44px 0; font-size: 42px; color: var(--bg); opacity: 0.75; -unity-font-style: bold; white-space: normal; -unity-text-align: middle-center; }
+.hp-pause-note { margin: 16px 0 44px 0; font-size: 42px; color: var(--bg); opacity: 0.75; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); white-space: normal; -unity-text-align: middle-center; }
 .overlay-card .hp-pause-resume { width: 100%; margin-top: 0; height: 155px; border-radius: 50px; font-size: 54px; }
 .hp-pause-settings { width: 100%; height: 144px; margin-top: 33px; border-radius: 50px; background-color: var(--bg); color: var(--text);
     flex-direction: row; align-items: center; justify-content: center; }
 .hp-pause-settings:hover { background-color: var(--surface); }
 .hp-pause-btn-icon { width: 55px; height: 55px; margin-right: 22px; color: var(--accent2); }
-.hp-pause-btn-label { font-size: 44px; color: var(--text); -unity-font-style: bold; }
+.hp-pause-btn-label { font-size: 44px; color: var(--text); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .hp-pause-quit { width: 100%; height: 133px; margin-top: 16px; border-radius: 44px; background-color: rgba(0, 0, 0, 0); color: #D9472B; font-size: 44px; }
 .hp-pause-quit:hover { background-color: rgba(178, 58, 30, 0.08); }
 .hp-pause-toggles { width: 100%; flex-direction: row; justify-content: center; margin-top: 16px; padding-top: 33px;
@@ -344,7 +344,7 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .hp-pause-toggle:hover { background-color: #D4D7E4; }
 .hp-pause-toggle:active { scale: 0.94 0.94; }
 .hp-pause-toggle-icon { width: 60px; height: 60px; margin-right: 18px; color: var(--bg); }
-.hp-pause-toggle-label { font-size: 38px; color: var(--bg); -unity-font-style: bold; }
+.hp-pause-toggle-label { font-size: 38px; color: var(--bg); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .hp-pause-toggle.hp-off { background-color: rgba(226, 228, 238, 0.45); }
 .hp-pause-toggle.hp-off .hp-pause-toggle-label { color: var(--bg); opacity: 0.55; }
 .hp-pause-toggle.hp-off .hp-pause-toggle-icon { color: var(--bg); }
@@ -361,14 +361,14 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .tr-tab { flex-grow: 1; flex-basis: 0; flex-direction: row; justify-content: center; align-items: center; margin: 0; padding: 0;
     border-width: 0; border-radius: 38px; background-color: rgba(0, 0, 0, 0); }
 .tr-tab:hover { background-color: rgba(0, 0, 0, 0); }
-.tr-tab-label { font-size: 42px; -unity-font-style: bold; color: var(--muted); transition-property: color; transition-duration: 0.25s; }
+.tr-tab-label { font-size: 42px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); color: var(--muted); transition-property: color; transition-duration: 0.25s; }
 .tr-tab.selected .tr-tab-label { color: var(--on-accent); }
 .tr-tab:active .tr-tab-label { scale: 0.95 0.95; }
 .tr-tab-badge { min-width: 52px; height: 52px; margin-left: 14px; padding: 0 12px; border-radius: 26px; background-color: var(--accent2); color: var(--bg);
-    font-size: 30px; -unity-font-style: bold; -unity-text-align: middle-center; }
+    font-size: 30px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); -unity-text-align: middle-center; }
 .tr-tab.selected .tr-tab-badge { background-color: var(--bg); color: var(--accent); }
 
-.tr-summary { flex-shrink: 0; margin: 30px 0 18px 8px; font-size: 36px; color: var(--muted); -unity-font-style: bold; }
+.tr-summary { flex-shrink: 0; margin: 30px 0 18px 8px; font-size: 36px; color: var(--muted); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 
 /* two panes stacked; the hidden one is display:none, switching slides + fades */
 .tr-panes { flex-grow: 1; }
@@ -396,21 +396,21 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .tr-row.locked .tr-icon-art { color: var(--muted); }
 .tr-mid { flex-grow: 1; flex-shrink: 1; min-width: 0; }
 .tr-name { font-size: 46px; color: var(--text); white-space: normal; }
-.tr-desc { font-size: 33px; color: var(--muted); white-space: normal; -unity-font-style: bold; margin-top: -4px; }
+.tr-desc { font-size: 33px; color: var(--muted); white-space: normal; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); margin-top: -4px; }
 .tr-prog-row { flex-direction: row; align-items: center; margin-top: 14px; }
 .tr-bar { flex-grow: 1; margin-top: 0; height: 18px; border-radius: 9px; }
 .tr-bar-fill { border-radius: 9px; }
 .tr-row.tr-tone-b .tr-bar-fill { background-color: var(--accent2); }
-.tr-count { min-width: 96px; margin-left: 16px; font-size: 30px; color: var(--muted); -unity-font-style: bold; -unity-text-align: middle-right; }
+.tr-count { min-width: 96px; margin-left: 16px; font-size: 30px; color: var(--muted); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); -unity-text-align: middle-right; }
 .tr-row.claimed .tr-count { color: var(--accent); }
 .tr-right { flex-shrink: 0; width: 196px; margin-left: 22px; align-items: center; justify-content: center; }
 .tr-reward { flex-direction: row; align-items: center; justify-content: center; }
 .tr-coin { width: 38px; height: 38px; border-radius: 19px; margin-right: 10px; }
-.tr-reward-text { font-size: 38px; color: var(--accent); -unity-font-style: bold; }
+.tr-reward-text { font-size: 38px; color: var(--accent); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .tr-row.locked .tr-reward-text { color: var(--muted); }
 .tr-row.locked .tr-coin { background-color: var(--surface2); }
 .tr-claim { width: 196px; height: 104px; margin-top: 14px; border-radius: 36px; border-bottom-width: 10px; font-size: 38px; }
-.tr-done { padding: 12px 26px; border-radius: 30px; background-color: var(--surface2); color: var(--accent); font-size: 34px; -unity-font-style: bold;
+.tr-done { padding: 12px 26px; border-radius: 30px; background-color: var(--surface2); color: var(--accent); font-size: 34px; -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf");
     letter-spacing: 3px; -unity-text-align: middle-center; transition-property: scale; transition-duration: 0.16s; transition-timing-function: ease-out-back; }
 .tr-done.pop { scale: 1.2 1.2; }
 
@@ -429,7 +429,7 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .tr-card.wide { width: 100%; }
 .tr-card-num { font-size: 104px; color: var(--accent); margin-bottom: -14px; }
 .tr-card.wide .tr-card-num { font-size: 128px; }
-.tr-card-label { font-size: 40px; color: var(--text); -unity-font-style: bold; white-space: normal; }
+.tr-card-label { font-size: 40px; color: var(--text); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); white-space: normal; }
 .tr-card-sub { font-size: 30px; color: var(--muted); white-space: normal; margin-top: 4px; }
 .tr-section { margin: 30px 0 22px 8px; }
 
@@ -437,8 +437,8 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .tr-lang { margin-bottom: 22px; padding: 34px 40px 32px 40px; border-radius: 50px; background-color: var(--surface); border-width: 5px; border-color: rgba(0, 0, 0, 0); }
 .tr-lang.current { border-color: var(--accent2); }
 .tr-lang-head { flex-direction: row; justify-content: space-between; align-items: center; }
-.tr-lang-name { font-size: 48px; color: var(--text); -unity-font-style: bold; }
-.tr-lang-count { font-size: 38px; color: var(--accent); -unity-font-style: bold; }
+.tr-lang-name { font-size: 48px; color: var(--text); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
+.tr-lang-count { font-size: 38px; color: var(--accent); -unity-font: url("project://database/Assets/_Project/Fonts/Nunito/Nunito-ExtraBold.ttf"); }
 .tr-lang-bar { height: 24px; border-radius: 12px; margin-top: 18px; }
 .tr-lang-bar .bar-fill { border-radius: 12px; transition-duration: 0.8s; }
 .tr-lang-sub { font-size: 32px; color: var(--muted); margin-top: 12px; }
@@ -484,7 +484,7 @@ Button { transition-property: scale, translate, background-color, opacity, borde
    Two-class selectors so they also beat ".x Label"-style rules declared earlier. */
 .km-font Label, .km-font Button, .km-font TextElement,
 .km-font .display, .km-font .btn, .km-font .btn-primary, .km-font .action, .km-font .icon-btn {
-    -unity-font: url("project://database/Assets/_Project/Fonts/NotoSansKhmer/NotoSansKhmer-Variable.ttf");
+    -unity-font: url("project://database/Assets/_Project/Fonts/NotoSansKhmer/NotoSansKhmer-SemiBold.ttf");
     -unity-font-style: normal;
 }
 /* letter-spacing splits Khmer clusters apart: always 0 in Khmer */
