@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
+    <Style src="project://database/Assets/_Project/UI/Themes.uss" />
+    <ui:VisualElement name="root" class="lumi-root theme-night-sky">
+        <ui:VisualElement name="safe" class="safe">
+            <ui:VisualElement class="page splash">
+                <ui:VisualElement class="spacer" />
+                <ui:VisualElement name="splash-logo" class="splash-logo">
+                    <ui:VisualElement class="splash-moon" />
+                    <ui:Label text="Lumi" class="home-title display" style="margin-top: 40px;" />
+                    <ui:Label text="Words" class="home-title display home-title-accent" style="margin-top: -40px;" />
+                    <ui:Label text="Light up the night, one word at a time" class="home-sub muted" />
+                </ui:VisualElement>
+                <ui:VisualElement class="spacer" />
+                <ui:VisualElement class="bar splash-bar"><ui:VisualElement name="splash-fill" class="bar-fill" /></ui:VisualElement>
+                <ui:Label name="splash-status" text="Loading word packs…" class="muted splash-status" />
+                <ui:Button name="splash-retry" text="Try again" class="btn btn-primary" style="margin-top: 30px;" />
+                <ui:Label name="splash-version" text="v0.1.0" class="muted splash-version" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

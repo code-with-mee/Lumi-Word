@@ -2,6 +2,7 @@ using Lumi.Core;
 using Lumi.Data;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UIElements;
 
 namespace Lumi.UI
 {
@@ -16,10 +17,43 @@ namespace Lumi.UI
         public const string SettingsScene = "Settings";
         public const string StarMapScene = "StarMap";
 
+        /// <summary>Splash [01]: animated progress while services load, then a smooth transition to Home (D16: no language screen).</summary>
         void Start()
         {
+            var doc = GetComponent<UnityEngine.UIElements.UIDocument>();
+            if (doc == null) { EnsureBooted(); SceneManager.LoadScene(MainScene); return; }
+            var root = doc.rootVisualElement;
+            var lumiRoot = root.Q("root");
+            new SafeArea(root.Q("safe"));
             EnsureBooted();
-            SceneManager.LoadScene(MainScene);
+            ThemeService.Apply(lumiRoot);
+            LiveBackground.AttachTo(lumiRoot);
+            var fill = root.Q("splash-fill");
+            var status = root.Q<UnityEngine.UIElements.Label>("splash-status");
+            var retry = root.Q<UnityEngine.UIElements.Button>("splash-retry");
+            root.Q<UnityEngine.UIElements.Label>("splash-version").text = "v" + Application.version;
+            retry.Show(false);
+            UiUtil.Pop(root.Q("splash-logo"));
+            fill.style.width = UnityEngine.UIElements.Length.Percent(15);
+
+            void Boot()
+            {
+                retry.Show(false);
+                status.text = "Loading word packs…";
+                EnsureBooted();
+                var db = Services.Get<WordDatabase>();
+                if (db == null || db.packs.Count == 0)
+                {
+                    status.text = "Couldn't load the word packs.";
+                    retry.Show(true);
+                    return;
+                }
+                fill.style.width = UnityEngine.UIElements.Length.Percent(60);
+                root.schedule.Execute(() => { fill.style.width = UnityEngine.UIElements.Length.Percent(100); status.text = "Ready!"; }).StartingIn(350);
+                root.schedule.Execute(() => ScreenTransition.Go(lumiRoot, MainScene)).StartingIn(1000);
+            }
+            retry.clicked += () => { Services.Clear(); Boot(); };
+            root.schedule.Execute(Boot).StartingIn(250);
         }
 
         public static void EnsureBooted()

@@ -35,7 +35,7 @@ public static class BuildProject
         EditorUtility.SetDirty(ps);
         AssetDatabase.SaveAssets();
 
-        MakeScene("Boot", null, go => go.AddComponent<GameBootstrap>());
+        MakeScene("Boot", $"{Root}/UI/SplashScreen.uxml", go => go.AddComponent<GameBootstrap>(), ps);
         MakeScene("Main", $"{Root}/UI/HomeScreen.uxml", go => go.AddComponent<HomeScreen>(), ps);
         MakeScene("Game", $"{Root}/UI/GameScreen.uxml", go => go.AddComponent<GameScreen>(), ps);
         MakeScene("StarMap", $"{Root}/UI/StarMapScreen.uxml", go => go.AddComponent<StarMapScreen>(), ps);

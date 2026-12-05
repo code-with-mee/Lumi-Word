@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: WordPack_fr
   m_EditorClassIdentifier: Lumi.Data::Lumi.Data.WordPack
   language: fr
-  source: fr_test_rank1.csv
+  source: fr_rank2.csv, fr_rank3.csv, fr_rank4.csv, fr_rank5.csv, fr_rank6.csv, fr_rank7.csv, fr_rank8.csv, fr_test_rank1.csv
   words:
   - id: fr-0001
     lang: fr
@@ -760,4 +760,5968 @@ MonoBehaviour:
     - A
     - N
     - G
+    - E
+  - id: fr-0061
+    lang: fr
+    rank: 2
+    answer: AMI
+    clue: Personne que l'on aime bien et avec qui on partage tout
+    fact: 
+    tiles:
+    - A
+    - M
+    - I
+  - id: fr-0062
+    lang: fr
+    rank: 2
+    answer: BOUCHE
+    clue: "Partie du visage qui sert \xE0 manger, parler et sourire"
+    fact: 
+    tiles:
+    - B
+    - O
+    - U
+    - C
+    - H
+    - E
+  - id: fr-0063
+    lang: fr
+    rank: 2
+    answer: BRAS
+    clue: "Membre du corps qui va de l'\xE9paule jusqu'\xE0 la main"
+    fact: 
+    tiles:
+    - B
+    - R
+    - A
+    - S
+  - id: fr-0064
+    lang: fr
+    rank: 2
+    answer: CHOCOLAT
+    clue: "Douceur brune faite avec des f\xE8ves de cacao et du sucre"
+    fact: "Les f\xE8ves de cacao servaient autrefois de monnaie en Am\xE9rique centrale."
+    tiles:
+    - C
+    - H
+    - O
+    - C
+    - O
+    - L
+    - A
+    - T
+  - id: fr-0065
+    lang: fr
+    rank: 2
+    answer: CITRON
+    clue: "Fruit jaune tr\xE8s acide que l'on presse pour faire une boisson"
+    fact: 
+    tiles:
+    - C
+    - I
+    - T
+    - R
+    - O
+    - N
+  - id: fr-0066
+    lang: fr
+    rank: 2
+    answer: COUTEAU
+    clue: Ustensile avec une lame pour couper la viande ou le pain
+    fact: 
+    tiles:
+    - C
+    - O
+    - U
+    - T
+    - E
+    - A
+    - U
+  - id: fr-0067
+    lang: fr
+    rank: 2
+    answer: DENT
+    clue: "Petit os blanc dans la bouche qui sert \xE0 m\xE2cher"
+    fact: "L'\xE9mail qui la recouvre est la mati\xE8re la plus dure du corps humain."
+    tiles:
+    - D
+    - E
+    - N
+    - T
+  - id: fr-0068
+    lang: fr
+    rank: 2
+    answer: DOIGT
+    clue: Chacune des cinq parties mobiles au bout de la main
+    fact: 
+    tiles:
+    - D
+    - O
+    - I
+    - G
+    - T
+  - id: fr-0069
+    lang: fr
+    rank: 2
+    answer: DRAPEAU
+    clue: "Morceau de tissu color\xE9 qui flotte en haut d'un m\xE2t"
+    fact: 
+    tiles:
+    - D
+    - R
+    - A
+    - P
+    - E
+    - A
+    - U
+  - id: fr-0070
+    lang: fr
+    rank: 2
+    answer: ECHARPE
+    clue: Longue bande de laine qu'on enroule autour du cou en hiver
+    fact: 
+    tiles:
+    - E
+    - C
+    - H
+    - A
+    - R
+    - P
+    - E
+  - id: fr-0071
+    lang: fr
+    rank: 2
+    answer: ENFANT
+    clue: "Jeune gar\xE7on ou jeune fille qui n'est pas encore adulte"
+    fact: 
+    tiles:
+    - E
+    - N
+    - F
+    - A
+    - N
+    - T
+  - id: fr-0072
+    lang: fr
+    rank: 2
+    answer: FOURCHETTE
+    clue: "Ustensile \xE0 pointes qui sert \xE0 piquer les aliments"
+    fact: 
+    tiles:
+    - F
+    - O
+    - U
+    - R
+    - C
+    - H
+    - E
+    - T
+    - T
+    - E
+  - id: fr-0073
+    lang: fr
+    rank: 2
+    answer: FRAISE
+    clue: "Petit fruit rouge et sucr\xE9 couvert de minuscules graines"
+    fact: "Ses petits grains ext\xE9rieurs sont en r\xE9alit\xE9 les vrais fruits de la plante."
+    tiles:
+    - F
+    - R
+    - A
+    - I
+    - S
+    - E
+  - id: fr-0074
+    lang: fr
+    rank: 2
+    answer: FORET
+    clue: "Grand espace couvert d'arbres o\xF9 vivent de nombreux animaux"
+    fact: 
+    tiles:
+    - F
+    - O
+    - R
+    - E
+    - T
+  - id: fr-0075
+    lang: fr
+    rank: 2
+    answer: GARE
+    clue: "B\xE2timent o\xF9 l'on attend et prend le train"
+    fact: 
+    tiles:
+    - G
+    - A
+    - R
+    - E
+  - id: fr-0076
+    lang: fr
+    rank: 2
+    answer: GENOU
+    clue: Articulation au milieu de la jambe qui permet de la plier
+    fact: 
+    tiles:
+    - G
+    - E
+    - N
+    - O
+    - U
+  - id: fr-0077
+    lang: fr
+    rank: 2
+    answer: GLACE
+    clue: "Dessert froid et sucr\xE9 que l'on d\xE9guste en cornet l'\xE9t\xE9"
+    fact: 
+    tiles:
+    - G
+    - L
+    - A
+    - C
+    - E
+  - id: fr-0078
+    lang: fr
+    rank: 2
+    answer: GUITARE
+    clue: "Instrument de musique \xE0 cordes que l'on gratte avec les doigts"
+    fact: 
+    tiles:
+    - G
+    - U
+    - I
+    - T
+    - A
+    - R
+    - E
+  - id: fr-0079
+    lang: fr
+    rank: 2
+    answer: HERBE
+    clue: "Plante verte et fine qui pousse dans les pr\xE9s et les pelouses"
+    fact: 
+    tiles:
+    - H
+    - E
+    - R
+    - B
+    - E
+  - id: fr-0080
+    lang: fr
+    rank: 2
+    answer: HORLOGE
+    clue: "Grand appareil fix\xE9 au mur qui indique l'heure"
+    fact: 
+    tiles:
+    - H
+    - O
+    - R
+    - L
+    - O
+    - G
+    - E
+  - id: fr-0081
+    lang: fr
+    rank: 2
+    answer: ILE
+    clue: "Terre entour\xE9e d'eau de tous les c\xF4t\xE9s"
+    fact: 
+    tiles:
+    - I
+    - L
+    - E
+  - id: fr-0082
+    lang: fr
+    rank: 2
+    answer: JAMBE
+    clue: Membre du corps qui nous permet de marcher et de courir
+    fact: 
+    tiles:
+    - J
+    - A
+    - M
+    - B
+    - E
+  - id: fr-0083
+    lang: fr
+    rank: 2
+    answer: JOUET
+    clue: Objet avec lequel les enfants s'amusent
+    fact: 
+    tiles:
+    - J
+    - O
+    - U
+    - E
+    - T
+  - id: fr-0084
+    lang: fr
+    rank: 2
+    answer: JUPE
+    clue: "V\xEAtement qui part de la taille et couvre une partie des jambes"
+    fact: 
+    tiles:
+    - J
+    - U
+    - P
+    - E
+  - id: fr-0085
+    lang: fr
+    rank: 2
+    answer: LAMPE
+    clue: "Objet qui produit de la lumi\xE8re pour \xE9clairer une pi\xE8ce"
+    fact: 
+    tiles:
+    - L
+    - A
+    - M
+    - P
+    - E
+  - id: fr-0086
+    lang: fr
+    rank: 2
+    answer: LEGUME
+    clue: Plante du potager que l'on mange, comme le poireau ou le chou
+    fact: 
+    tiles:
+    - L
+    - E
+    - G
+    - U
+    - M
+    - E
+  - id: fr-0087
+    lang: fr
+    rank: 2
+    answer: LION
+    clue: "Grand f\xE9lin \xE0 crini\xE8re surnomm\xE9 le roi des animaux"
+    fact: "Son rugissement peut s'entendre \xE0 plusieurs kilom\xE8tres de distance."
+    tiles:
+    - L
+    - I
+    - O
+    - N
+  - id: fr-0088
+    lang: fr
+    rank: 2
+    answer: LOUP
+    clue: Animal sauvage proche du chien qui hurle et vit en meute
+    fact: 
+    tiles:
+    - L
+    - O
+    - U
+    - P
+  - id: fr-0089
+    lang: fr
+    rank: 2
+    answer: BEURRE
+    clue: "Mati\xE8re grasse jaune faite avec la cr\xE8me du lait"
+    fact: 
+    tiles:
+    - B
+    - E
+    - U
+    - R
+    - R
+    - E
+  - id: fr-0090
+    lang: fr
+    rank: 2
+    answer: BOUTEILLE
+    clue: "R\xE9cipient en verre ou en plastique avec un goulot \xE9troit"
+    fact: 
+    tiles:
+    - B
+    - O
+    - U
+    - T
+    - E
+    - I
+    - L
+    - L
+    - E
+  - id: fr-0091
+    lang: fr
+    rank: 2
+    answer: CANARD
+    clue: "Oiseau aux pattes palm\xE9es qui nage sur les mares et fait coin-coin"
+    fact: 
+    tiles:
+    - C
+    - A
+    - N
+    - A
+    - R
+    - D
+  - id: fr-0092
+    lang: fr
+    rank: 2
+    answer: CIEL
+    clue: "Espace bleu au-dessus de nos t\xEAtes o\xF9 passent les nuages"
+    fact: 
+    tiles:
+    - C
+    - I
+    - E
+    - L
+  - id: fr-0093
+    lang: fr
+    rank: 2
+    answer: COCHON
+    clue: Animal rose de la ferme avec un groin et une queue en tire-bouchon
+    fact: 
+    tiles:
+    - C
+    - O
+    - C
+    - H
+    - O
+    - N
+  - id: fr-0094
+    lang: fr
+    rank: 2
+    answer: CERISE
+    clue: Petit fruit rouge et rond qui pend par deux sur l'arbre
+    fact: 
+    tiles:
+    - C
+    - E
+    - R
+    - I
+    - S
+    - E
+  - id: fr-0095
+    lang: fr
+    rank: 2
+    answer: CAMION
+    clue: "Gros v\xE9hicule qui transporte des marchandises sur la route"
+    fact: 
+    tiles:
+    - C
+    - A
+    - M
+    - I
+    - O
+    - N
+  - id: fr-0096
+    lang: fr
+    rank: 2
+    answer: BOL
+    clue: "R\xE9cipient rond et creux pour boire le caf\xE9 ou manger la soupe"
+    fact: 
+    tiles:
+    - B
+    - O
+    - L
+  - id: fr-0097
+    lang: fr
+    rank: 2
+    answer: ASSIETTE
+    clue: "Plat rond dans lequel on sert le repas \xE0 chacun"
+    fact: 
+    tiles:
+    - A
+    - S
+    - S
+    - I
+    - E
+    - T
+    - T
+    - E
+  - id: fr-0098
+    lang: fr
+    rank: 2
+    answer: ANANAS
+    clue: "Fruit tropical \xE0 la peau rugueuse et coiff\xE9 de feuilles piquantes"
+    fact: Il faut environ deux ans pour qu'une plante produise un seul fruit.
+    tiles:
+    - A
+    - N
+    - A
+    - N
+    - A
+    - S
+  - id: fr-0099
+    lang: fr
+    rank: 2
+    answer: BALEINE
+    clue: "\xC9norme mammif\xE8re marin qui respire par un trou sur la t\xEAte"
+    fact: 
+    tiles:
+    - B
+    - A
+    - L
+    - E
+    - I
+    - N
+    - E
+  - id: fr-0100
+    lang: fr
+    rank: 2
+    answer: BOTTE
+    clue: "Chaussure haute qui prot\xE8ge le pied et le mollet de la pluie"
+    fact: 
+    tiles:
+    - B
+    - O
+    - T
+    - T
+    - E
+  - id: fr-0101
+    lang: fr
+    rank: 2
+    answer: CHEMISE
+    clue: "V\xEAtement \xE0 boutons et \xE0 col que l'on porte sur le torse"
+    fact: 
+    tiles:
+    - C
+    - H
+    - E
+    - M
+    - I
+    - S
+    - E
+  - id: fr-0102
+    lang: fr
+    rank: 2
+    answer: COEUR
+    clue: Organe qui bat dans la poitrine et fait circuler le sang
+    fact: Il bat environ cent mille fois par jour.
+    tiles:
+    - C
+    - O
+    - E
+    - U
+    - R
+  - id: fr-0103
+    lang: fr
+    rank: 2
+    answer: DOUCHE
+    clue: Jet d'eau sous lequel on se lave debout
+    fact: 
+    tiles:
+    - D
+    - O
+    - U
+    - C
+    - H
+    - E
+  - id: fr-0104
+    lang: fr
+    rank: 2
+    answer: DINDE
+    clue: "Grosse volaille que l'on mange souvent pour les f\xEAtes"
+    fact: 
+    tiles:
+    - D
+    - I
+    - N
+    - D
+    - E
+  - id: fr-0105
+    lang: fr
+    rank: 2
+    answer: ECUREUIL
+    clue: "Petit animal roux \xE0 queue touffue qui grignote des noisettes"
+    fact: Il enterre des provisions pour l'hiver et en oublie une partie, ce qui fait pousser des arbres.
+    tiles:
+    - E
+    - C
+    - U
+    - R
+    - E
+    - U
+    - I
+    - L
+  - id: fr-0106
+    lang: fr
+    rank: 2
+    answer: EPONGE
+    clue: "Objet mou et trou\xE9 qui absorbe l'eau pour nettoyer"
+    fact: 
+    tiles:
+    - E
+    - P
+    - O
+    - N
+    - G
+    - E
+  - id: fr-0107
+    lang: fr
+    rank: 2
+    answer: FERME
+    clue: "Exploitation \xE0 la campagne o\xF9 l'on \xE9l\xE8ve des animaux"
+    fact: 
+    tiles:
+    - F
+    - E
+    - R
+    - M
+    - E
+  - id: fr-0108
+    lang: fr
+    rank: 2
+    answer: FOUR
+    clue: "Appareil de cuisine chaud qui sert \xE0 cuire les g\xE2teaux"
+    fact: 
+    tiles:
+    - F
+    - O
+    - U
+    - R
+  - id: fr-0109
+    lang: fr
+    rank: 2
+    answer: GIRAFE
+    clue: "Animal d'Afrique au tr\xE8s long cou et aux taches brunes"
+    fact: "Sa langue, de couleur sombre, peut mesurer pr\xE8s d'un demi-m\xE8tre."
+    tiles:
+    - G
+    - I
+    - R
+    - A
+    - F
+    - E
+  - id: fr-0110
+    lang: fr
+    rank: 2
+    answer: GRENOUILLE
+    clue: "Petit animal vert qui saute et coasse pr\xE8s des mares"
+    fact: 
+    tiles:
+    - G
+    - R
+    - E
+    - N
+    - O
+    - U
+    - I
+    - L
+    - L
+    - E
+  - id: fr-0111
+    lang: fr
+    rank: 2
+    answer: HERISSON
+    clue: Petit animal couvert de piquants qui se roule en boule
+    fact: 
+    tiles:
+    - H
+    - E
+    - R
+    - I
+    - S
+    - S
+    - O
+    - N
+  - id: fr-0112
+    lang: fr
+    rank: 2
+    answer: JOURNAL
+    clue: Publication quotidienne qui raconte les nouvelles du monde
+    fact: 
+    tiles:
+    - J
+    - O
+    - U
+    - R
+    - N
+    - A
+    - L
+  - id: fr-0113
+    lang: fr
+    rank: 2
+    answer: LAVABO
+    clue: "\xC9vier de la salle de bains o\xF9 l'on se lave les mains"
+    fact: 
+    tiles:
+    - L
+    - A
+    - V
+    - A
+    - B
+    - O
+  - id: fr-0114
+    lang: fr
+    rank: 2
+    answer: LUNETTES
+    clue: "Verres pos\xE9s sur le nez qui aident \xE0 mieux voir"
+    fact: 
+    tiles:
+    - L
+    - U
+    - N
+    - E
+    - T
+    - T
+    - E
+    - S
+  - id: fr-0115
+    lang: fr
+    rank: 2
+    answer: AUTOBUS
+    clue: "Grand v\xE9hicule qui transporte beaucoup de passagers en ville"
+    fact: 
+    tiles:
+    - A
+    - U
+    - T
+    - O
+    - B
+    - U
+    - S
+  - id: fr-0116
+    lang: fr
+    rank: 2
+    answer: BISCUIT
+    clue: "Petit g\xE2teau sec et croustillant que l'on grignote au go\xFBter"
+    fact: 
+    tiles:
+    - B
+    - I
+    - S
+    - C
+    - U
+    - I
+    - T
+  - id: fr-0117
+    lang: fr
+    rank: 2
+    answer: CADEAU
+    clue: "Objet que l'on offre \xE0 quelqu'un pour lui faire plaisir"
+    fact: 
+    tiles:
+    - C
+    - A
+    - D
+    - E
+    - A
+    - U
+  - id: fr-0118
+    lang: fr
+    rank: 2
+    answer: ELEPHANT
+    clue: "Tr\xE8s gros animal gris avec une trompe et de grandes oreilles"
+    fact: C'est le plus grand animal terrestre vivant aujourd'hui.
+    tiles:
+    - E
+    - L
+    - E
+    - P
+    - H
+    - A
+    - N
+    - T
+  - id: fr-0119
+    lang: fr
+    rank: 2
+    answer: FUSEE
+    clue: "Engin tr\xE8s puissant qui s'envole vers l'espace"
+    fact: 
+    tiles:
+    - F
+    - U
+    - S
+    - E
+    - E
+  - id: fr-0120
+    lang: fr
+    rank: 2
+    answer: KIWI
+    clue: "Fruit brun et poilu \xE0 la chair verte et acidul\xE9e"
+    fact: 
+    tiles:
+    - K
+    - I
+    - W
+    - I
+  - id: fr-0121
+    lang: fr
+    rank: 3
+    answer: ABRICOT
+    clue: "Petit fruit orang\xE9 et velout\xE9 avec un gros noyau"
+    fact: 
+    tiles:
+    - A
+    - B
+    - R
+    - I
+    - C
+    - O
+    - T
+  - id: fr-0122
+    lang: fr
+    rank: 3
+    answer: AIGLE
+    clue: "Grand rapace aux serres puissantes qui vole tr\xE8s haut"
+    fact: "Sa vue est plusieurs fois plus per\xE7ante que celle de l'\xEAtre humain."
+    tiles:
+    - A
+    - I
+    - G
+    - L
+    - E
+  - id: fr-0123
+    lang: fr
+    rank: 3
+    answer: AMPOULE
+    clue: Petit globe de verre qui s'allume quand on appuie sur l'interrupteur
+    fact: 
+    tiles:
+    - A
+    - M
+    - P
+    - O
+    - U
+    - L
+    - E
+  - id: fr-0124
+    lang: fr
+    rank: 3
+    answer: ANCRE
+    clue: "Lourd crochet de m\xE9tal qui retient un bateau au fond"
+    fact: 
+    tiles:
+    - A
+    - N
+    - C
+    - R
+    - E
+  - id: fr-0125
+    lang: fr
+    rank: 3
+    answer: ARAIGNEE
+    clue: "Petite b\xEAte \xE0 huit pattes qui tisse une toile"
+    fact: "Sa soie est, \xE0 poids \xE9gal, plus r\xE9sistante que l'acier."
+    tiles:
+    - A
+    - R
+    - A
+    - I
+    - G
+    - N
+    - E
+    - E
+  - id: fr-0126
+    lang: fr
+    rank: 3
+    answer: ASPIRATEUR
+    clue: "Appareil \xE9lectrique qui avale la poussi\xE8re du sol"
+    fact: 
+    tiles:
+    - A
+    - S
+    - P
+    - I
+    - R
+    - A
+    - T
+    - E
+    - U
+    - R
+  - id: fr-0127
+    lang: fr
+    rank: 3
+    answer: AVOCAT
+    clue: "Fruit vert \xE0 la chair cr\xE9meuse et au gros noyau rond"
+    fact: 
+    tiles:
+    - A
+    - V
+    - O
+    - C
+    - A
+    - T
+  - id: fr-0128
+    lang: fr
+    rank: 3
+    answer: BAGUE
+    clue: "Petit anneau pr\xE9cieux que l'on porte au doigt"
+    fact: 
+    tiles:
+    - B
+    - A
+    - G
+    - U
+    - E
+  - id: fr-0129
+    lang: fr
+    rank: 3
+    answer: BALAI
+    clue: Long manche muni de poils pour nettoyer le sol
+    fact: 
+    tiles:
+    - B
+    - A
+    - L
+    - A
+    - I
+  - id: fr-0130
+    lang: fr
+    rank: 3
+    answer: BANC
+    clue: "Long si\xE8ge o\xF9 plusieurs personnes peuvent s'asseoir dans un parc"
+    fact: 
+    tiles:
+    - B
+    - A
+    - N
+    - C
+  - id: fr-0131
+    lang: fr
+    rank: 3
+    answer: BIJOU
+    clue: "Petit objet pr\xE9cieux port\xE9 pour se faire beau, comme un collier"
+    fact: 
+    tiles:
+    - B
+    - I
+    - J
+    - O
+    - U
+  - id: fr-0132
+    lang: fr
+    rank: 3
+    answer: BOUGIE
+    clue: "B\xE2ton de cire avec une m\xE8che que l'on allume"
+    fact: 
+    tiles:
+    - B
+    - O
+    - U
+    - G
+    - I
+    - E
+  - id: fr-0133
+    lang: fr
+    rank: 3
+    answer: BROSSE
+    clue: Objet garni de poils pour coiffer ou frotter
+    fact: 
+    tiles:
+    - B
+    - R
+    - O
+    - S
+    - S
+    - E
+  - id: fr-0134
+    lang: fr
+    rank: 3
+    answer: CAHIER
+    clue: "Ensemble de feuilles reli\xE9es sur lesquelles on \xE9crit en classe"
+    fact: 
+    tiles:
+    - C
+    - A
+    - H
+    - I
+    - E
+    - R
+  - id: fr-0135
+    lang: fr
+    rank: 3
+    answer: CASQUE
+    clue: "Protection rigide que l'on porte sur la t\xEAte \xE0 v\xE9lo"
+    fact: 
+    tiles:
+    - C
+    - A
+    - S
+    - Q
+    - U
+    - E
+  - id: fr-0136
+    lang: fr
+    rank: 3
+    answer: CEINTURE
+    clue: "Bande de cuir qui tient le pantalon \xE0 la taille"
+    fact: 
+    tiles:
+    - C
+    - E
+    - I
+    - N
+    - T
+    - U
+    - R
+    - E
+  - id: fr-0137
+    lang: fr
+    rank: 3
+    answer: CERF
+    clue: "Grand animal des bois dont la t\xEAte porte des bois ramifi\xE9s"
+    fact: "Ses bois tombent et repoussent chaque ann\xE9e."
+    tiles:
+    - C
+    - E
+    - R
+    - F
+  - id: fr-0138
+    lang: fr
+    rank: 3
+    answer: CHATEAU
+    clue: "Grande demeure fortifi\xE9e avec des tours o\xF9 vivaient les seigneurs"
+    fact: 
+    tiles:
+    - C
+    - H
+    - A
+    - T
+    - E
+    - A
+    - U
+  - id: fr-0139
+    lang: fr
+    rank: 3
+    answer: CHEMINEE
+    clue: "Foyer dans la maison o\xF9 l'on fait br\xFBler des b\xFBches"
+    fact: 
+    tiles:
+    - C
+    - H
+    - E
+    - M
+    - I
+    - N
+    - E
+    - E
+  - id: fr-0140
+    lang: fr
+    rank: 3
+    answer: CIRQUE
+    clue: Spectacle sous un chapiteau avec clowns, jongleurs et acrobates
+    fact: 
+    tiles:
+    - C
+    - I
+    - R
+    - Q
+    - U
+    - E
+  - id: fr-0141
+    lang: fr
+    rank: 3
+    answer: COLLINE
+    clue: "Petite \xE9l\xE9vation de terrain aux pentes douces"
+    fact: 
+    tiles:
+    - C
+    - O
+    - L
+    - L
+    - I
+    - N
+    - E
+  - id: fr-0142
+    lang: fr
+    rank: 3
+    answer: CONCOMBRE
+    clue: "Long l\xE9gume vert et frais que l'on mange en salade"
+    fact: 
+    tiles:
+    - C
+    - O
+    - N
+    - C
+    - O
+    - M
+    - B
+    - R
+    - E
+  - id: fr-0143
+    lang: fr
+    rank: 3
+    answer: COQUILLE
+    clue: "Enveloppe dure qui prot\xE8ge un \u0153uf ou un escargot"
+    fact: 
+    tiles:
+    - C
+    - O
+    - Q
+    - U
+    - I
+    - L
+    - L
+    - E
+  - id: fr-0144
+    lang: fr
+    rank: 3
+    answer: CRABE
+    clue: "Animal marin qui marche de c\xF4t\xE9 avec deux pinces"
+    fact: 
+    tiles:
+    - C
+    - R
+    - A
+    - B
+    - E
+  - id: fr-0145
+    lang: fr
+    rank: 3
+    answer: CRAVATE
+    clue: "Bande de tissu nou\xE9e autour du cou sous le col de chemise"
+    fact: 
+    tiles:
+    - C
+    - R
+    - A
+    - V
+    - A
+    - T
+    - E
+  - id: fr-0146
+    lang: fr
+    rank: 3
+    answer: DAUPHIN
+    clue: "Mammif\xE8re marin tr\xE8s intelligent qui saute hors de l'eau"
+    fact: "Il dort avec une seule moiti\xE9 du cerveau \xE0 la fois."
+    tiles:
+    - D
+    - A
+    - U
+    - P
+    - H
+    - I
+    - N
+  - id: fr-0147
+    lang: fr
+    rank: 3
+    answer: DESSERT
+    clue: "Plat sucr\xE9 servi \xE0 la fin du repas"
+    fact: 
+    tiles:
+    - D
+    - E
+    - S
+    - S
+    - E
+    - R
+    - T
+  - id: fr-0148
+    lang: fr
+    rank: 3
+    answer: DRAGON
+    clue: "Cr\xE9ature imaginaire ail\xE9e qui crache du feu"
+    fact: 
+    tiles:
+    - D
+    - R
+    - A
+    - G
+    - O
+    - N
+  - id: fr-0149
+    lang: fr
+    rank: 3
+    answer: ECHELLE
+    clue: "Objet \xE0 barreaux qui permet de monter en hauteur"
+    fact: 
+    tiles:
+    - E
+    - C
+    - H
+    - E
+    - L
+    - L
+    - E
+  - id: fr-0150
+    lang: fr
+    rank: 3
+    answer: ENVELOPPE
+    clue: Pochette en papier dans laquelle on glisse une lettre
+    fact: 
+    tiles:
+    - E
+    - N
+    - V
+    - E
+    - L
+    - O
+    - P
+    - P
+    - E
+  - id: fr-0151
+    lang: fr
+    rank: 3
+    answer: EPINARD
+    clue: "L\xE9gume \xE0 feuilles vertes que l'on mange souvent en pur\xE9e"
+    fact: 
+    tiles:
+    - E
+    - P
+    - I
+    - N
+    - A
+    - R
+    - D
+  - id: fr-0152
+    lang: fr
+    rank: 3
+    answer: ESCALIER
+    clue: "Suite de marches pour passer d'un \xE9tage \xE0 l'autre"
+    fact: 
+    tiles:
+    - E
+    - S
+    - C
+    - A
+    - L
+    - I
+    - E
+    - R
+  - id: fr-0153
+    lang: fr
+    rank: 3
+    answer: FANTOME
+    clue: "Esprit imaginaire drap\xE9 de blanc qui hante les vieilles maisons"
+    fact: 
+    tiles:
+    - F
+    - A
+    - N
+    - T
+    - O
+    - M
+    - E
+  - id: fr-0154
+    lang: fr
+    rank: 3
+    answer: FARINE
+    clue: "Poudre blanche tir\xE9e du bl\xE9 pour faire le pain"
+    fact: 
+    tiles:
+    - F
+    - A
+    - R
+    - I
+    - N
+    - E
+  - id: fr-0155
+    lang: fr
+    rank: 3
+    answer: FLAQUE
+    clue: "Petite \xE9tendue d'eau sur le sol apr\xE8s la pluie"
+    fact: 
+    tiles:
+    - F
+    - L
+    - A
+    - Q
+    - U
+    - E
+  - id: fr-0156
+    lang: fr
+    rank: 3
+    answer: FOURMI
+    clue: Minuscule insecte travailleur qui vit en colonie
+    fact: Certaines peuvent porter plusieurs fois leur propre poids.
+    tiles:
+    - F
+    - O
+    - U
+    - R
+    - M
+    - I
+  - id: fr-0157
+    lang: fr
+    rank: 3
+    answer: GAUFRE
+    clue: "P\xE2tisserie quadrill\xE9e cuite entre deux plaques chaudes"
+    fact: 
+    tiles:
+    - G
+    - A
+    - U
+    - F
+    - R
+    - E
+  - id: fr-0158
+    lang: fr
+    rank: 3
+    answer: GOMME
+    clue: Petit bloc souple qui efface les traits de crayon
+    fact: 
+    tiles:
+    - G
+    - O
+    - M
+    - M
+    - E
+  - id: fr-0159
+    lang: fr
+    rank: 3
+    answer: GRENIER
+    clue: "Pi\xE8ce sous le toit o\xF9 l'on range les vieilles affaires"
+    fact: 
+    tiles:
+    - G
+    - R
+    - E
+    - N
+    - I
+    - E
+    - R
+  - id: fr-0160
+    lang: fr
+    rank: 3
+    answer: GUEPE
+    clue: "Insecte ray\xE9 jaune et noir dont la piq\xFBre fait mal"
+    fact: 
+    tiles:
+    - G
+    - U
+    - E
+    - P
+    - E
+  - id: fr-0161
+    lang: fr
+    rank: 3
+    answer: HAMAC
+    clue: Toile suspendue entre deux arbres pour se reposer
+    fact: 
+    tiles:
+    - H
+    - A
+    - M
+    - A
+    - C
+  - id: fr-0162
+    lang: fr
+    rank: 3
+    answer: HARICOT
+    clue: "L\xE9gume en forme de longue gousse, vert ou blanc"
+    fact: 
+    tiles:
+    - H
+    - A
+    - R
+    - I
+    - C
+    - O
+    - T
+  - id: fr-0163
+    lang: fr
+    rank: 3
+    answer: IGLOO
+    clue: Abri arrondi construit avec des blocs de neige
+    fact: 
+    tiles:
+    - I
+    - G
+    - L
+    - O
+    - O
+  - id: fr-0164
+    lang: fr
+    rank: 3
+    answer: INSECTE
+    clue: "Petite b\xEAte \xE0 six pattes, comme la mouche ou le scarab\xE9e"
+    fact: 
+    tiles:
+    - I
+    - N
+    - S
+    - E
+    - C
+    - T
+    - E
+  - id: fr-0165
+    lang: fr
+    rank: 3
+    answer: JUMELLES
+    clue: "Instrument \xE0 deux lentilles pour voir de loin"
+    fact: 
+    tiles:
+    - J
+    - U
+    - M
+    - E
+    - L
+    - L
+    - E
+    - S
+  - id: fr-0166
+    lang: fr
+    rank: 3
+    answer: KANGOUROU
+    clue: Animal sauteur qui porte son petit dans une poche
+    fact: "Il ne peut pas reculer facilement \xE0 cause de sa grosse queue."
+    tiles:
+    - K
+    - A
+    - N
+    - G
+    - O
+    - U
+    - R
+    - O
+    - U
+  - id: fr-0167
+    lang: fr
+    rank: 3
+    answer: LEZARD
+    clue: Petit reptile qui aime se chauffer au soleil sur les murs
+    fact: 
+    tiles:
+    - L
+    - E
+    - Z
+    - A
+    - R
+    - D
+  - id: fr-0168
+    lang: fr
+    rank: 3
+    answer: LIMONADE
+    clue: "Boisson sucr\xE9e et p\xE9tillante au go\xFBt de citron"
+    fact: 
+    tiles:
+    - L
+    - I
+    - M
+    - O
+    - N
+    - A
+    - D
+    - E
+  - id: fr-0169
+    lang: fr
+    rank: 3
+    answer: LOUPE
+    clue: "Verre grossissant qui permet de voir les petits d\xE9tails"
+    fact: 
+    tiles:
+    - L
+    - O
+    - U
+    - P
+    - E
+  - id: fr-0170
+    lang: fr
+    rank: 3
+    answer: ARROSOIR
+    clue: "R\xE9cipient \xE0 bec qui sert \xE0 mouiller les plantes"
+    fact: 
+    tiles:
+    - A
+    - R
+    - R
+    - O
+    - S
+    - O
+    - I
+    - R
+  - id: fr-0171
+    lang: fr
+    rank: 3
+    answer: BALCON
+    clue: "Petite plateforme avec garde-corps \xE0 l'ext\xE9rieur d'un appartement"
+    fact: 
+    tiles:
+    - B
+    - A
+    - L
+    - C
+    - O
+    - N
+  - id: fr-0172
+    lang: fr
+    rank: 3
+    answer: CRAPAUD
+    clue: "Animal \xE0 la peau pustuleuse qui ressemble \xE0 une grenouille"
+    fact: 
+    tiles:
+    - C
+    - R
+    - A
+    - P
+    - A
+    - U
+    - D
+  - id: fr-0173
+    lang: fr
+    rank: 3
+    answer: DIAMANT
+    clue: "Pierre pr\xE9cieuse tr\xE8s dure et brillante"
+    fact: "C'est la mati\xE8re naturelle la plus dure connue."
+    tiles:
+    - D
+    - I
+    - A
+    - M
+    - A
+    - N
+    - T
+  - id: fr-0174
+    lang: fr
+    rank: 3
+    answer: EPEE
+    clue: "Arme \xE0 longue lame utilis\xE9e par les chevaliers"
+    fact: 
+    tiles:
+    - E
+    - P
+    - E
+    - E
+  - id: fr-0175
+    lang: fr
+    rank: 3
+    answer: FAUTEUIL
+    clue: "Si\xE8ge rembourr\xE9 et confortable avec deux accoudoirs"
+    fact: 
+    tiles:
+    - F
+    - A
+    - U
+    - T
+    - E
+    - U
+    - I
+    - L
+  - id: fr-0176
+    lang: fr
+    rank: 3
+    answer: HELICE
+    clue: "Pi\xE8ce \xE0 pales qui tourne pour faire avancer un bateau ou un avion"
+    fact: 
+    tiles:
+    - H
+    - E
+    - L
+    - I
+    - C
+    - E
+  - id: fr-0177
+    lang: fr
+    rank: 3
+    answer: HOMARD
+    clue: "Grand crustac\xE9 marin aux grosses pinces qui devient rouge \xE0 la cuisson"
+    fact: 
+    tiles:
+    - H
+    - O
+    - M
+    - A
+    - R
+    - D
+  - id: fr-0178
+    lang: fr
+    rank: 3
+    answer: ALBUM
+    clue: "Livre aux pages vierges o\xF9 l'on colle des photos"
+    fact: 
+    tiles:
+    - A
+    - L
+    - B
+    - U
+    - M
+  - id: fr-0179
+    lang: fr
+    rank: 3
+    answer: COUSSIN
+    clue: "Petit sac moelleux que l'on pose sur un canap\xE9"
+    fact: 
+    tiles:
+    - C
+    - O
+    - U
+    - S
+    - S
+    - I
+    - N
+  - id: fr-0180
+    lang: fr
+    rank: 3
+    answer: BOUSSOLE
+    clue: Instrument dont l'aiguille indique toujours le nord
+    fact: 
+    tiles:
+    - B
+    - O
+    - U
+    - S
+    - S
+    - O
+    - L
+    - E
+  - id: fr-0181
+    lang: fr
+    rank: 4
+    answer: ACROBATE
+    clue: "Artiste qui fait des sauts et des \xE9quilibres p\xE9rilleux"
+    fact: 
+    tiles:
+    - A
+    - C
+    - R
+    - O
+    - B
+    - A
+    - T
+    - E
+  - id: fr-0182
+    lang: fr
+    rank: 4
+    answer: AIGUILLE
+    clue: "Fine tige de m\xE9tal perc\xE9e d'un trou pour coudre"
+    fact: 
+    tiles:
+    - A
+    - I
+    - G
+    - U
+    - I
+    - L
+    - L
+    - E
+  - id: fr-0183
+    lang: fr
+    rank: 4
+    answer: ALLUMETTE
+    clue: "Petit b\xE2ton de bois qui s'enflamme quand on le frotte"
+    fact: 
+    tiles:
+    - A
+    - L
+    - L
+    - U
+    - M
+    - E
+    - T
+    - T
+    - E
+  - id: fr-0184
+    lang: fr
+    rank: 4
+    answer: AMANDE
+    clue: Graine ovale et douce que l'on trouve dans un noyau
+    fact: 
+    tiles:
+    - A
+    - M
+    - A
+    - N
+    - D
+    - E
+  - id: fr-0185
+    lang: fr
+    rank: 4
+    answer: ANTENNE
+    clue: "Tige qui capte les ondes, ou organe sur la t\xEAte d'un insecte"
+    fact: 
+    tiles:
+    - A
+    - N
+    - T
+    - E
+    - N
+    - N
+    - E
+  - id: fr-0186
+    lang: fr
+    rank: 4
+    answer: ARMOIRE
+    clue: "Grand meuble haut \xE0 portes o\xF9 l'on range le linge"
+    fact: 
+    tiles:
+    - A
+    - R
+    - M
+    - O
+    - I
+    - R
+    - E
+  - id: fr-0187
+    lang: fr
+    rank: 4
+    answer: ARTICHAUT
+    clue: "L\xE9gume dont on mange le c\u0153ur et la base des feuilles"
+    fact: "C'est en r\xE9alit\xE9 un bouton de fleur cueilli avant l'\xE9closion."
+    tiles:
+    - A
+    - R
+    - T
+    - I
+    - C
+    - H
+    - A
+    - U
+    - T
+  - id: fr-0188
+    lang: fr
+    rank: 4
+    answer: AUBERGINE
+    clue: "L\xE9gume allong\xE9 \xE0 la peau violette et brillante"
+    fact: 
+    tiles:
+    - A
+    - U
+    - B
+    - E
+    - R
+    - G
+    - I
+    - N
+    - E
+  - id: fr-0189
+    lang: fr
+    rank: 4
+    answer: AVALANCHE
+    clue: "Masse de neige qui d\xE9vale brusquement une pente de montagne"
+    fact: 
+    tiles:
+    - A
+    - V
+    - A
+    - L
+    - A
+    - N
+    - C
+    - H
+    - E
+  - id: fr-0190
+    lang: fr
+    rank: 4
+    answer: BALANCE
+    clue: "Appareil qui sert \xE0 mesurer le poids"
+    fact: 
+    tiles:
+    - B
+    - A
+    - L
+    - A
+    - N
+    - C
+    - E
+  - id: fr-0191
+    lang: fr
+    rank: 4
+    answer: BROUILLARD
+    clue: "Nuage tr\xE8s bas qui emp\xEAche de voir loin"
+    fact: 
+    tiles:
+    - B
+    - R
+    - O
+    - U
+    - I
+    - L
+    - L
+    - A
+    - R
+    - D
+  - id: fr-0192
+    lang: fr
+    rank: 4
+    answer: BRINDILLE
+    clue: "Petite branche fine et s\xE8che tomb\xE9e au sol"
+    fact: 
+    tiles:
+    - B
+    - R
+    - I
+    - N
+    - D
+    - I
+    - L
+    - L
+    - E
+  - id: fr-0193
+    lang: fr
+    rank: 4
+    answer: CACTUS
+    clue: "Plante piquante des d\xE9serts qui stocke de l'eau"
+    fact: 
+    tiles:
+    - C
+    - A
+    - C
+    - T
+    - U
+    - S
+  - id: fr-0194
+    lang: fr
+    rank: 4
+    answer: CANICULE
+    clue: "P\xE9riode de chaleur tr\xE8s forte et prolong\xE9e en \xE9t\xE9"
+    fact: 
+    tiles:
+    - C
+    - A
+    - N
+    - I
+    - C
+    - U
+    - L
+    - E
+  - id: fr-0195
+    lang: fr
+    rank: 4
+    answer: CARAVANE
+    clue: "Petite maison roulante tir\xE9e par une voiture"
+    fact: 
+    tiles:
+    - C
+    - A
+    - R
+    - A
+    - V
+    - A
+    - N
+    - E
+  - id: fr-0196
+    lang: fr
+    rank: 4
+    answer: CASCADE
+    clue: Chute d'eau qui tombe d'une paroi rocheuse
+    fact: 
+    tiles:
+    - C
+    - A
+    - S
+    - C
+    - A
+    - D
+    - E
+  - id: fr-0197
+    lang: fr
+    rank: 4
+    answer: CITROUILLE
+    clue: "Grosse courge orange que l'on creuse pour la f\xEAte d'Halloween"
+    fact: 
+    tiles:
+    - C
+    - I
+    - T
+    - R
+    - O
+    - U
+    - I
+    - L
+    - L
+    - E
+  - id: fr-0198
+    lang: fr
+    rank: 4
+    answer: COMETE
+    clue: "Astre glac\xE9 qui traverse le ciel avec une longue queue"
+    fact: 
+    tiles:
+    - C
+    - O
+    - M
+    - E
+    - T
+    - E
+  - id: fr-0199
+    lang: fr
+    rank: 4
+    answer: CORBEAU
+    clue: Grand oiseau tout noir au cri rauque
+    fact: 
+    tiles:
+    - C
+    - O
+    - R
+    - B
+    - E
+    - A
+    - U
+  - id: fr-0200
+    lang: fr
+    rank: 4
+    answer: CRATERE
+    clue: Large ouverture en forme de cuvette au sommet d'un volcan
+    fact: 
+    tiles:
+    - C
+    - R
+    - A
+    - T
+    - E
+    - R
+    - E
+  - id: fr-0201
+    lang: fr
+    rank: 4
+    answer: DOUANE
+    clue: "Service qui contr\xF4le les marchandises \xE0 la fronti\xE8re"
+    fact: 
+    tiles:
+    - D
+    - O
+    - U
+    - A
+    - N
+    - E
+  - id: fr-0202
+    lang: fr
+    rank: 4
+    answer: ECLAIR
+    clue: "Lumi\xE8re vive qui z\xE8bre le ciel pendant l'orage"
+    fact: 
+    tiles:
+    - E
+    - C
+    - L
+    - A
+    - I
+    - R
+  - id: fr-0203
+    lang: fr
+    rank: 4
+    answer: ECLIPSE
+    clue: "Moment o\xF9 un astre en cache un autre dans le ciel"
+    fact: 
+    tiles:
+    - E
+    - C
+    - L
+    - I
+    - P
+    - S
+    - E
+  - id: fr-0204
+    lang: fr
+    rank: 4
+    answer: ESCARGOT
+    clue: Mollusque lent qui porte sa coquille sur le dos
+    fact: Certains peuvent dormir plusieurs mois quand il fait trop sec.
+    tiles:
+    - E
+    - S
+    - C
+    - A
+    - R
+    - G
+    - O
+    - T
+  - id: fr-0205
+    lang: fr
+    rank: 4
+    answer: FALAISE
+    clue: "Haute paroi rocheuse qui tombe \xE0 pic dans la mer"
+    fact: 
+    tiles:
+    - F
+    - A
+    - L
+    - A
+    - I
+    - S
+    - E
+  - id: fr-0206
+    lang: fr
+    rank: 4
+    answer: FLAMANT
+    clue: "\xC9chassier rose qui se tient souvent sur une seule patte"
+    fact: Sa couleur rose vient des crevettes et des algues qu'il mange.
+    tiles:
+    - F
+    - L
+    - A
+    - M
+    - A
+    - N
+    - T
+  - id: fr-0207
+    lang: fr
+    rank: 4
+    answer: GALAXIE
+    clue: "Immense ensemble d'\xE9toiles, de gaz et de poussi\xE8res"
+    fact: 
+    tiles:
+    - G
+    - A
+    - L
+    - A
+    - X
+    - I
+    - E
+  - id: fr-0208
+    lang: fr
+    rank: 4
+    answer: GIROUETTE
+    clue: Plaque mobile sur un toit qui montre la direction du vent
+    fact: 
+    tiles:
+    - G
+    - I
+    - R
+    - O
+    - U
+    - E
+    - T
+    - T
+    - E
+  - id: fr-0209
+    lang: fr
+    rank: 4
+    answer: GLACIER
+    clue: "\xC9norme masse de glace qui avance lentement en montagne"
+    fact: 
+    tiles:
+    - G
+    - L
+    - A
+    - C
+    - I
+    - E
+    - R
+  - id: fr-0210
+    lang: fr
+    rank: 4
+    answer: GOELAND
+    clue: "Grand oiseau marin blanc et gris au cri per\xE7ant"
+    fact: 
+    tiles:
+    - G
+    - O
+    - E
+    - L
+    - A
+    - N
+    - D
+  - id: fr-0211
+    lang: fr
+    rank: 4
+    answer: GRELON
+    clue: Bille de glace qui tombe du ciel pendant un orage
+    fact: 
+    tiles:
+    - G
+    - R
+    - E
+    - L
+    - O
+    - N
+  - id: fr-0212
+    lang: fr
+    rank: 4
+    answer: HAMEAU
+    clue: "Petit groupe de maisons isol\xE9es \xE0 la campagne"
+    fact: 
+    tiles:
+    - H
+    - A
+    - M
+    - E
+    - A
+    - U
+  - id: fr-0213
+    lang: fr
+    rank: 4
+    answer: HORIZON
+    clue: "Ligne lointaine o\xF9 le ciel semble toucher la terre"
+    fact: 
+    tiles:
+    - H
+    - O
+    - R
+    - I
+    - Z
+    - O
+    - N
+  - id: fr-0214
+    lang: fr
+    rank: 4
+    answer: IMPRIMANTE
+    clue: Appareil qui reproduit sur papier les documents d'un ordinateur
+    fact: 
+    tiles:
+    - I
+    - M
+    - P
+    - R
+    - I
+    - M
+    - A
+    - N
+    - T
+    - E
+  - id: fr-0215
+    lang: fr
+    rank: 4
+    answer: JONQUILLE
+    clue: Fleur jaune de printemps en forme de trompette
+    fact: 
+    tiles:
+    - J
+    - O
+    - N
+    - Q
+    - U
+    - I
+    - L
+    - L
+    - E
+  - id: fr-0216
+    lang: fr
+    rank: 4
+    answer: LABYRINTHE
+    clue: "R\xE9seau compliqu\xE9 de chemins o\xF9 l'on se perd facilement"
+    fact: 
+    tiles:
+    - L
+    - A
+    - B
+    - Y
+    - R
+    - I
+    - N
+    - T
+    - H
+    - E
+  - id: fr-0217
+    lang: fr
+    rank: 4
+    answer: LAGUNE
+    clue: "\xC9tendue d'eau sal\xE9e s\xE9par\xE9e de la mer par une bande de sable"
+    fact: 
+    tiles:
+    - L
+    - A
+    - G
+    - U
+    - N
+    - E
+  - id: fr-0218
+    lang: fr
+    rank: 4
+    answer: LUCIOLE
+    clue: "Insecte qui brille dans la nuit d'\xE9t\xE9"
+    fact: "Sa lumi\xE8re ne produit presque pas de chaleur."
+    tiles:
+    - L
+    - U
+    - C
+    - I
+    - O
+    - L
+    - E
+  - id: fr-0219
+    lang: fr
+    rank: 4
+    answer: CHAMPIGNON
+    clue: "V\xE9g\xE9tal sans feuilles qui pousse dans les bois humides"
+    fact: 
+    tiles:
+    - C
+    - H
+    - A
+    - M
+    - P
+    - I
+    - G
+    - N
+    - O
+    - N
+  - id: fr-0220
+    lang: fr
+    rank: 4
+    answer: COQUELICOT
+    clue: "Fleur rouge vif aux p\xE9tales fragiles qui pousse dans les bl\xE9s"
+    fact: 
+    tiles:
+    - C
+    - O
+    - Q
+    - U
+    - E
+    - L
+    - I
+    - C
+    - O
+    - T
+  - id: fr-0221
+    lang: fr
+    rank: 4
+    answer: DUVET
+    clue: "Petites plumes tr\xE8s douces qui couvrent les oisillons"
+    fact: 
+    tiles:
+    - D
+    - U
+    - V
+    - E
+    - T
+  - id: fr-0222
+    lang: fr
+    rank: 4
+    answer: ENIGME
+    clue: "Question myst\xE9rieuse dont il faut deviner la r\xE9ponse"
+    fact: 
+    tiles:
+    - E
+    - N
+    - I
+    - G
+    - M
+    - E
+  - id: fr-0223
+    lang: fr
+    rank: 4
+    answer: ETINCELLE
+    clue: Minuscule parcelle de feu qui jaillit et brille un instant
+    fact: 
+    tiles:
+    - E
+    - T
+    - I
+    - N
+    - C
+    - E
+    - L
+    - L
+    - E
+  - id: fr-0224
+    lang: fr
+    rank: 4
+    answer: FENOUIL
+    clue: "L\xE9gume blanc bomb\xE9 au l\xE9ger go\xFBt d'anis"
+    fact: 
+    tiles:
+    - F
+    - E
+    - N
+    - O
+    - U
+    - I
+    - L
+  - id: fr-0225
+    lang: fr
+    rank: 4
+    answer: GRILLON
+    clue: Petit insecte qui chante la nuit en frottant ses ailes
+    fact: 
+    tiles:
+    - G
+    - R
+    - I
+    - L
+    - L
+    - O
+    - N
+  - id: fr-0226
+    lang: fr
+    rank: 4
+    answer: HERMINE
+    clue: Petit animal dont le pelage devient blanc en hiver
+    fact: 
+    tiles:
+    - H
+    - E
+    - R
+    - M
+    - I
+    - N
+    - E
+  - id: fr-0227
+    lang: fr
+    rank: 4
+    answer: JACINTHE
+    clue: "Fleur de printemps parfum\xE9e formant un \xE9pi de clochettes"
+    fact: 
+    tiles:
+    - J
+    - A
+    - C
+    - I
+    - N
+    - T
+    - H
+    - E
+  - id: fr-0228
+    lang: fr
+    rank: 4
+    answer: KAYAK
+    clue: "Petite embarcation \xE9troite que l'on fait avancer avec une pagaie double"
+    fact: 
+    tiles:
+    - K
+    - A
+    - Y
+    - A
+    - K
+  - id: fr-0229
+    lang: fr
+    rank: 4
+    answer: LAVANDE
+    clue: "Plante violette tr\xE8s parfum\xE9e des r\xE9gions ensoleill\xE9es"
+    fact: 
+    tiles:
+    - L
+    - A
+    - V
+    - A
+    - N
+    - D
+    - E
+  - id: fr-0230
+    lang: fr
+    rank: 4
+    answer: LOUTRE
+    clue: "Mammif\xE8re aquatique joueur qui se nourrit de poissons"
+    fact: "Certaines esp\xE8ces se tiennent par la patte en dormant sur l'eau."
+    tiles:
+    - L
+    - O
+    - U
+    - T
+    - R
+    - E
+  - id: fr-0231
+    lang: fr
+    rank: 4
+    answer: BOUILLOIRE
+    clue: "Appareil qui fait chauffer l'eau pour le th\xE9"
+    fact: 
+    tiles:
+    - B
+    - O
+    - U
+    - I
+    - L
+    - L
+    - O
+    - I
+    - R
+    - E
+  - id: fr-0232
+    lang: fr
+    rank: 4
+    answer: CERCEAU
+    clue: "Grand anneau l\xE9ger que l'on fait tourner autour de la taille"
+    fact: 
+    tiles:
+    - C
+    - E
+    - R
+    - C
+    - E
+    - A
+    - U
+  - id: fr-0233
+    lang: fr
+    rank: 4
+    answer: BLAIREAU
+    clue: "Animal nocturne au museau ray\xE9 de noir et blanc"
+    fact: 
+    tiles:
+    - B
+    - L
+    - A
+    - I
+    - R
+    - E
+    - A
+    - U
+  - id: fr-0234
+    lang: fr
+    rank: 4
+    answer: CIGOGNE
+    clue: Grand oiseau blanc au long bec rouge qui niche sur les toits
+    fact: 
+    tiles:
+    - C
+    - I
+    - G
+    - O
+    - G
+    - N
+    - E
+  - id: fr-0235
+    lang: fr
+    rank: 4
+    answer: ECLUSE
+    clue: "Bassin \xE0 portes qui permet aux bateaux de changer de niveau"
+    fact: 
+    tiles:
+    - E
+    - C
+    - L
+    - U
+    - S
+    - E
+  - id: fr-0236
+    lang: fr
+    rank: 4
+    answer: FAUCON
+    clue: "Rapace rapide qui fond sur ses proies en piqu\xE9"
+    fact: "Le p\xE8lerin est l'animal le plus rapide du monde en piqu\xE9."
+    tiles:
+    - F
+    - A
+    - U
+    - C
+    - O
+    - N
+  - id: fr-0237
+    lang: fr
+    rank: 4
+    answer: AQUARIUM
+    clue: "Bac en verre rempli d'eau o\xF9 nagent des poissons"
+    fact: 
+    tiles:
+    - A
+    - Q
+    - U
+    - A
+    - R
+    - I
+    - U
+    - M
+  - id: fr-0238
+    lang: fr
+    rank: 4
+    answer: BOUCLIER
+    clue: "Plaque que tenait le guerrier pour se prot\xE9ger des coups"
+    fact: 
+    tiles:
+    - B
+    - O
+    - U
+    - C
+    - L
+    - I
+    - E
+    - R
+  - id: fr-0239
+    lang: fr
+    rank: 4
+    answer: CHANDELIER
+    clue: "Support d\xE9coratif qui porte plusieurs bougies"
+    fact: 
+    tiles:
+    - C
+    - H
+    - A
+    - N
+    - D
+    - E
+    - L
+    - I
+    - E
+    - R
+  - id: fr-0240
+    lang: fr
+    rank: 4
+    answer: GRIMACE
+    clue: "Contorsion du visage que l'on fait pour amuser ou par d\xE9go\xFBt"
+    fact: 
+    tiles:
+    - G
+    - R
+    - I
+    - M
+    - A
+    - C
+    - E
+  - id: fr-0241
+    lang: fr
+    rank: 5
+    answer: MIROIR
+    clue: Surface de verre qui renvoie votre image quand vous la regardez
+    fact: 
+    tiles:
+    - M
+    - I
+    - R
+    - O
+    - I
+    - R
+  - id: fr-0242
+    lang: fr
+    rank: 5
+    answer: NAVIRE
+    clue: "Grand bateau destin\xE9 \xE0 transporter des passagers ou des marchandises"
+    fact: 
+    tiles:
+    - N
+    - A
+    - V
+    - I
+    - R
+    - E
+  - id: fr-0243
+    lang: fr
+    rank: 5
+    answer: ORAGE
+    clue: "Mauvais temps avec \xE9clairs, tonnerre et fortes pluies soudaines"
+    fact: 
+    tiles:
+    - O
+    - R
+    - A
+    - G
+    - E
+  - id: fr-0244
+    lang: fr
+    rank: 5
+    answer: PINCEAU
+    clue: "Outil \xE0 poils fins utilis\xE9 pour \xE9taler la peinture"
+    fact: 
+    tiles:
+    - P
+    - I
+    - N
+    - C
+    - E
+    - A
+    - U
+  - id: fr-0245
+    lang: fr
+    rank: 5
+    answer: RUCHE
+    clue: "Abri o\xF9 les abeilles fabriquent et stockent leur miel"
+    fact: 
+    tiles:
+    - R
+    - U
+    - C
+    - H
+    - E
+  - id: fr-0246
+    lang: fr
+    rank: 5
+    answer: SABLIER
+    clue: "Instrument \xE0 deux ampoules de verre qui mesure un temps court"
+    fact: 
+    tiles:
+    - S
+    - A
+    - B
+    - L
+    - I
+    - E
+    - R
+  - id: fr-0247
+    lang: fr
+    rank: 5
+    answer: TAMBOUR
+    clue: "Instrument \xE0 percussion sur lequel on frappe avec des baguettes"
+    fact: 
+    tiles:
+    - T
+    - A
+    - M
+    - B
+    - O
+    - U
+    - R
+  - id: fr-0248
+    lang: fr
+    rank: 5
+    answer: VOLCAN
+    clue: "Montagne qui peut cracher de la lave br\xFBlante et des cendres"
+    fact: Il existe environ 1 500 volcans potentiellement actifs sur Terre.
+    tiles:
+    - V
+    - O
+    - L
+    - C
+    - A
+    - N
+  - id: fr-0249
+    lang: fr
+    rank: 5
+    answer: MOULIN
+    clue: "B\xE2timent \xE0 grandes ailes tourn\xE9es par le vent pour \xE9craser le grain"
+    fact: 
+    tiles:
+    - M
+    - O
+    - U
+    - L
+    - I
+    - N
+  - id: fr-0250
+    lang: fr
+    rank: 5
+    answer: NID
+    clue: "Abri fait de brindilles o\xF9 l'oiseau pond ses \u0153ufs"
+    fact: 
+    tiles:
+    - N
+    - I
+    - D
+  - id: fr-0251
+    lang: fr
+    rank: 5
+    answer: OMBRE
+    clue: "Forme obscure projet\xE9e au sol par un objet qui bloque la lumi\xE8re"
+    fact: 
+    tiles:
+    - O
+    - M
+    - B
+    - R
+    - E
+  - id: fr-0252
+    lang: fr
+    rank: 5
+    answer: PHARE
+    clue: Haute tour lumineuse qui guide les bateaux pendant la nuit
+    fact: 
+    tiles:
+    - P
+    - H
+    - A
+    - R
+    - E
+  - id: fr-0253
+    lang: fr
+    rank: 5
+    answer: REQUIN
+    clue: "Grand poisson marin aux dents tranchantes, redout\xE9 des nageurs"
+    fact: Ses dents se renouvellent tout au long de sa vie.
+    tiles:
+    - R
+    - E
+    - Q
+    - U
+    - I
+    - N
+  - id: fr-0254
+    lang: fr
+    rank: 5
+    answer: SERPENT
+    clue: "Reptile sans pattes qui se d\xE9place en rampant sur le sol"
+    fact: "Il sent les odeurs gr\xE2ce \xE0 sa langue fourchue."
+    tiles:
+    - S
+    - E
+    - R
+    - P
+    - E
+    - N
+    - T
+  - id: fr-0255
+    lang: fr
+    rank: 5
+    answer: TORTUE
+    clue: "Reptile lent prot\xE9g\xE9 par une carapace dure sur le dos"
+    fact: "Certaines tortues g\xE9antes peuvent vivre plus de cent cinquante ans."
+    tiles:
+    - T
+    - O
+    - R
+    - T
+    - U
+    - E
+  - id: fr-0256
+    lang: fr
+    rank: 5
+    answer: VALISE
+    clue: Bagage rigide qu'on emporte en voyage pour ranger ses affaires
+    fact: 
+    tiles:
+    - V
+    - A
+    - L
+    - I
+    - S
+    - E
+  - id: fr-0257
+    lang: fr
+    rank: 5
+    answer: MARTEAU
+    clue: "Outil \xE0 t\xEAte de m\xE9tal qui sert \xE0 enfoncer des clous"
+    fact: 
+    tiles:
+    - M
+    - A
+    - R
+    - T
+    - E
+    - A
+    - U
+  - id: fr-0258
+    lang: fr
+    rank: 5
+    answer: NOYAU
+    clue: "Partie dure au centre d'une cerise ou d'une p\xEAche"
+    fact: 
+    tiles:
+    - N
+    - O
+    - Y
+    - A
+    - U
+  - id: fr-0259
+    lang: fr
+    rank: 5
+    answer: OURAGAN
+    clue: "Temp\xEAte tropicale tr\xE8s violente aux vents tourbillonnants"
+    fact: 
+    tiles:
+    - O
+    - U
+    - R
+    - A
+    - G
+    - A
+    - N
+  - id: fr-0260
+    lang: fr
+    rank: 5
+    answer: PARAPLUIE
+    clue: "Objet pliable qu'on ouvre au-dessus de sa t\xEAte par mauvais temps"
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - A
+    - P
+    - L
+    - U
+    - I
+    - E
+  - id: fr-0261
+    lang: fr
+    rank: 5
+    answer: RIVIERE
+    clue: Cours d'eau naturel qui va se jeter dans un fleuve
+    fact: 
+    tiles:
+    - R
+    - I
+    - V
+    - I
+    - E
+    - R
+    - E
+  - id: fr-0262
+    lang: fr
+    rank: 5
+    answer: SQUELETTE
+    clue: "Ensemble des os qui soutient et prot\xE8ge le corps"
+    fact: Le corps d'un adulte compte 206 os.
+    tiles:
+    - S
+    - Q
+    - U
+    - E
+    - L
+    - E
+    - T
+    - T
+    - E
+  - id: fr-0263
+    lang: fr
+    rank: 5
+    answer: TRESOR
+    clue: "Coffre rempli d'or et de bijoux cach\xE9 par des pirates"
+    fact: 
+    tiles:
+    - T
+    - R
+    - E
+    - S
+    - O
+    - R
+  - id: fr-0264
+    lang: fr
+    rank: 5
+    answer: VIOLON
+    clue: "Instrument \xE0 cordes qu'on joue avec un archet sous le menton"
+    fact: 
+    tiles:
+    - V
+    - I
+    - O
+    - L
+    - O
+    - N
+  - id: fr-0265
+    lang: fr
+    rank: 5
+    answer: MOUSTIQUE
+    clue: "Petit insecte volant dont la piq\xFBre provoque des d\xE9mangeaisons"
+    fact: "Seules les femelles piquent, car elles ont besoin de sang pour leurs \u0153ufs."
+    tiles:
+    - M
+    - O
+    - U
+    - S
+    - T
+    - I
+    - Q
+    - U
+    - E
+  - id: fr-0266
+    lang: fr
+    rank: 5
+    answer: NAGEOIRE
+    clue: Membre plat qui permet au poisson de se diriger dans l'eau
+    fact: 
+    tiles:
+    - N
+    - A
+    - G
+    - E
+    - O
+    - I
+    - R
+    - E
+  - id: fr-0267
+    lang: fr
+    rank: 5
+    answer: OREILLER
+    clue: "Coussin moelleux sur lequel on pose la t\xEAte pour dormir"
+    fact: 
+    tiles:
+    - O
+    - R
+    - E
+    - I
+    - L
+    - L
+    - E
+    - R
+  - id: fr-0268
+    lang: fr
+    rank: 5
+    answer: PLUME
+    clue: "Chacun des \xE9l\xE9ments l\xE9gers qui recouvrent le corps des oiseaux"
+    fact: 
+    tiles:
+    - P
+    - L
+    - U
+    - M
+    - E
+  - id: fr-0269
+    lang: fr
+    rank: 5
+    answer: RENARD
+    clue: "Animal roux \xE0 queue touffue, r\xE9put\xE9 rus\xE9 dans les fables"
+    fact: 
+    tiles:
+    - R
+    - E
+    - N
+    - A
+    - R
+    - D
+  - id: fr-0270
+    lang: fr
+    rank: 5
+    answer: SORCIERE
+    clue: "Personnage de conte \xE0 chapeau pointu qui vole sur un balai"
+    fact: 
+    tiles:
+    - S
+    - O
+    - R
+    - C
+    - I
+    - E
+    - R
+    - E
+  - id: fr-0271
+    lang: fr
+    rank: 5
+    answer: TONNERRE
+    clue: "Grondement puissant qu'on entend apr\xE8s un \xE9clair"
+    fact: "Compter les secondes entre l'\xE9clair et le grondement permet d'estimer la distance de l'orage."
+    tiles:
+    - T
+    - O
+    - N
+    - N
+    - E
+    - R
+    - R
+    - E
+  - id: fr-0272
+    lang: fr
+    rank: 5
+    answer: VAPEUR
+    clue: "Gaz qui s'\xE9chappe de l'eau quand elle bout"
+    fact: 
+    tiles:
+    - V
+    - A
+    - P
+    - E
+    - U
+    - R
+  - id: fr-0273
+    lang: fr
+    rank: 5
+    answer: MASQUE
+    clue: "Objet qui cache le visage pour se d\xE9guiser"
+    fact: 
+    tiles:
+    - M
+    - A
+    - S
+    - Q
+    - U
+    - E
+  - id: fr-0274
+    lang: fr
+    rank: 5
+    answer: NOUILLE
+    clue: "P\xE2te alimentaire longue et fine qu'on mange souvent dans un bouillon"
+    fact: 
+    tiles:
+    - N
+    - O
+    - U
+    - I
+    - L
+    - L
+    - E
+  - id: fr-0275
+    lang: fr
+    rank: 5
+    answer: OLIVE
+    clue: "Petit fruit \xE0 noyau dont on tire une huile r\xE9put\xE9e"
+    fact: "Un olivier peut vivre plusieurs si\xE8cles."
+    tiles:
+    - O
+    - L
+    - I
+    - V
+    - E
+  - id: fr-0276
+    lang: fr
+    rank: 5
+    answer: PIRATE
+    clue: Bandit des mers qui attaque et pille les bateaux
+    fact: 
+    tiles:
+    - P
+    - I
+    - R
+    - A
+    - T
+    - E
+  - id: fr-0277
+    lang: fr
+    rank: 5
+    answer: RADEAU
+    clue: "Embarcation simple faite de troncs attach\xE9s ensemble"
+    fact: 
+    tiles:
+    - R
+    - A
+    - D
+    - E
+    - A
+    - U
+  - id: fr-0278
+    lang: fr
+    rank: 5
+    answer: SAUTERELLE
+    clue: "Insecte vert aux longues pattes arri\xE8re qui bondit dans l'herbe"
+    fact: 
+    tiles:
+    - S
+    - A
+    - U
+    - T
+    - E
+    - R
+    - E
+    - L
+    - L
+    - E
+  - id: fr-0279
+    lang: fr
+    rank: 5
+    answer: TIROIR
+    clue: "Compartiment coulissant d'un meuble o\xF9 l'on range des objets"
+    fact: 
+    tiles:
+    - T
+    - I
+    - R
+    - O
+    - I
+    - R
+  - id: fr-0280
+    lang: fr
+    rank: 5
+    answer: VITRAIL
+    clue: "Panneau de morceaux de verre color\xE9 qui orne une \xE9glise"
+    fact: 
+    tiles:
+    - V
+    - I
+    - T
+    - R
+    - A
+    - I
+    - L
+  - id: fr-0281
+    lang: fr
+    rank: 5
+    answer: MOUFLE
+    clue: "Gant sans s\xE9paration entre les doigts, sauf pour le pouce"
+    fact: 
+    tiles:
+    - M
+    - O
+    - U
+    - F
+    - L
+    - E
+  - id: fr-0282
+    lang: fr
+    rank: 5
+    answer: NAPPE
+    clue: "Grand tissu qu'on \xE9tend sur la table pour le repas"
+    fact: 
+    tiles:
+    - N
+    - A
+    - P
+    - P
+    - E
+  - id: fr-0283
+    lang: fr
+    rank: 5
+    answer: ORTIE
+    clue: Plante sauvage dont les feuilles piquent la peau quand on la touche
+    fact: 
+    tiles:
+    - O
+    - R
+    - T
+    - I
+    - E
+  - id: fr-0284
+    lang: fr
+    rank: 5
+    answer: POUBELLE
+    clue: "R\xE9cipient o\xF9 l'on jette les d\xE9chets de la maison"
+    fact: 
+    tiles:
+    - P
+    - O
+    - U
+    - B
+    - E
+    - L
+    - L
+    - E
+  - id: fr-0285
+    lang: fr
+    rank: 5
+    answer: RATEAU
+    clue: "Outil de jardin \xE0 dents pour ramasser les feuilles mortes"
+    fact: 
+    tiles:
+    - R
+    - A
+    - T
+    - E
+    - A
+    - U
+  - id: fr-0286
+    lang: fr
+    rank: 5
+    answer: SIFFLET
+    clue: "Petit instrument dont l'arbitre se sert pour arr\xEAter le jeu"
+    fact: 
+    tiles:
+    - S
+    - I
+    - F
+    - F
+    - L
+    - E
+    - T
+  - id: fr-0287
+    lang: fr
+    rank: 5
+    answer: TOBOGGAN
+    clue: Pente lisse sur laquelle les enfants glissent au parc
+    fact: 
+    tiles:
+    - T
+    - O
+    - B
+    - O
+    - G
+    - G
+    - A
+    - N
+  - id: fr-0288
+    lang: fr
+    rank: 5
+    answer: VERGER
+    clue: "Terrain plant\xE9 d'arbres fruitiers comme des pommiers et des poiriers"
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - G
+    - E
+    - R
+  - id: fr-0289
+    lang: fr
+    rank: 5
+    answer: MENTON
+    clue: "Partie du visage situ\xE9e juste sous la bouche"
+    fact: 
+    tiles:
+    - M
+    - E
+    - N
+    - T
+    - O
+    - N
+  - id: fr-0290
+    lang: fr
+    rank: 5
+    answer: NUQUE
+    clue: "Arri\xE8re du cou, juste sous les cheveux"
+    fact: 
+    tiles:
+    - N
+    - U
+    - Q
+    - U
+    - E
+  - id: fr-0291
+    lang: fr
+    rank: 5
+    answer: OCEAN
+    clue: "Immense \xE9tendue d'eau sal\xE9e qui couvre une grande partie du globe"
+    fact: "Les oc\xE9ans couvrent environ 71 % de la surface de la Terre."
+    tiles:
+    - O
+    - C
+    - E
+    - A
+    - N
+  - id: fr-0292
+    lang: fr
+    rank: 5
+    answer: POUMON
+    clue: Organe qui permet de respirer en se remplissant d'air
+    fact: "Le gauche est un peu plus petit que le droit pour laisser de la place au c\u0153ur."
+    tiles:
+    - P
+    - O
+    - U
+    - M
+    - O
+    - N
+  - id: fr-0293
+    lang: fr
+    rank: 5
+    answer: ROSEAU
+    clue: "Plante \xE0 longue tige creuse qui pousse au bord de l'eau"
+    fact: 
+    tiles:
+    - R
+    - O
+    - S
+    - E
+    - A
+    - U
+  - id: fr-0294
+    lang: fr
+    rank: 5
+    answer: SANGLIER
+    clue: "Cochon sauvage au pelage sombre qui vit en for\xEAt"
+    fact: 
+    tiles:
+    - S
+    - A
+    - N
+    - G
+    - L
+    - I
+    - E
+    - R
+  - id: fr-0295
+    lang: fr
+    rank: 5
+    answer: TULIPE
+    clue: Fleur en forme de coupe qui s'ouvre au printemps
+    fact: 
+    tiles:
+    - T
+    - U
+    - L
+    - I
+    - P
+    - E
+  - id: fr-0296
+    lang: fr
+    rank: 5
+    answer: VIRGULE
+    clue: Signe de ponctuation qui marque une courte pause dans la phrase
+    fact: 
+    tiles:
+    - V
+    - I
+    - R
+    - G
+    - U
+    - L
+    - E
+  - id: fr-0297
+    lang: fr
+    rank: 5
+    answer: MURAILLE
+    clue: "Haute enceinte \xE9paisse qui entoure et prot\xE8ge une ville fortifi\xE9e"
+    fact: 
+    tiles:
+    - M
+    - U
+    - R
+    - A
+    - I
+    - L
+    - L
+    - E
+  - id: fr-0298
+    lang: fr
+    rank: 5
+    answer: PERROQUET
+    clue: "Oiseau color\xE9 capable d'imiter la voix humaine"
+    fact: Certains peuvent vivre plus de soixante ans.
+    tiles:
+    - P
+    - E
+    - R
+    - R
+    - O
+    - Q
+    - U
+    - E
+    - T
+  - id: fr-0299
+    lang: fr
+    rank: 5
+    answer: SAPIN
+    clue: "Conif\xE8re qu'on d\xE9core de boules et de guirlandes en d\xE9cembre"
+    fact: 
+    tiles:
+    - S
+    - A
+    - P
+    - I
+    - N
+  - id: fr-0300
+    lang: fr
+    rank: 5
+    answer: YAOURT
+    clue: "Produit laitier ferment\xE9 qu'on mange souvent au dessert"
+    fact: 
+    tiles:
+    - Y
+    - A
+    - O
+    - U
+    - R
+    - T
+  - id: fr-0301
+    lang: fr
+    rank: 6
+    answer: MAGICIEN
+    clue: "Artiste qui fait appara\xEEtre un lapin dans un chapeau"
+    fact: 
+    tiles:
+    - M
+    - A
+    - G
+    - I
+    - C
+    - I
+    - E
+    - N
+  - id: fr-0302
+    lang: fr
+    rank: 6
+    answer: NAUFRAGE
+    clue: Perte d'un bateau qui sombre en mer
+    fact: 
+    tiles:
+    - N
+    - A
+    - U
+    - F
+    - R
+    - A
+    - G
+    - E
+  - id: fr-0303
+    lang: fr
+    rank: 6
+    answer: ORCHESTRE
+    clue: Groupe de musiciens jouant ensemble sous la direction d'un chef
+    fact: 
+    tiles:
+    - O
+    - R
+    - C
+    - H
+    - E
+    - S
+    - T
+    - R
+    - E
+  - id: fr-0304
+    lang: fr
+    rank: 6
+    answer: PELICAN
+    clue: "Grand oiseau aquatique dot\xE9 d'une poche sous le bec"
+    fact: Sa poche peut contenir plusieurs litres d'eau.
+    tiles:
+    - P
+    - E
+    - L
+    - I
+    - C
+    - A
+    - N
+  - id: fr-0305
+    lang: fr
+    rank: 6
+    answer: RECOLTE
+    clue: "Action de cueillir les produits m\xFBrs des champs"
+    fact: 
+    tiles:
+    - R
+    - E
+    - C
+    - O
+    - L
+    - T
+    - E
+  - id: fr-0306
+    lang: fr
+    rank: 6
+    answer: SCORPION
+    clue: "Animal \xE0 pinces dont la queue porte un dard venimeux"
+    fact: "Il brille sous la lumi\xE8re ultraviolette."
+    tiles:
+    - S
+    - C
+    - O
+    - R
+    - P
+    - I
+    - O
+    - N
+  - id: fr-0307
+    lang: fr
+    rank: 6
+    answer: TEMPETE
+    clue: "Vent extr\xEAmement violent souvent accompagn\xE9 de pluie"
+    fact: 
+    tiles:
+    - T
+    - E
+    - M
+    - P
+    - E
+    - T
+    - E
+  - id: fr-0308
+    lang: fr
+    rank: 6
+    answer: VAISSEAU
+    clue: Engin spatial ou grand navire d'autrefois
+    fact: 
+    tiles:
+    - V
+    - A
+    - I
+    - S
+    - S
+    - E
+    - A
+    - U
+  - id: fr-0309
+    lang: fr
+    rank: 6
+    answer: MOSAIQUE
+    clue: "Image form\xE9e de petits morceaux de pierre ou de verre color\xE9s"
+    fact: 
+    tiles:
+    - M
+    - O
+    - S
+    - A
+    - I
+    - Q
+    - U
+    - E
+  - id: fr-0310
+    lang: fr
+    rank: 6
+    answer: NENUPHAR
+    clue: "Plante aquatique aux grandes feuilles rondes flottant sur l'\xE9tang"
+    fact: 
+    tiles:
+    - N
+    - E
+    - N
+    - U
+    - P
+    - H
+    - A
+    - R
+  - id: fr-0311
+    lang: fr
+    rank: 6
+    answer: OBSCURITE
+    clue: "\xC9tat d'un lieu plong\xE9 dans le noir, sans aucune lumi\xE8re"
+    fact: 
+    tiles:
+    - O
+    - B
+    - S
+    - C
+    - U
+    - R
+    - I
+    - T
+    - E
+  - id: fr-0312
+    lang: fr
+    rank: 6
+    answer: PAGAIE
+    clue: "Rame courte qu'on tient \xE0 deux mains dans un cano\xEB"
+    fact: 
+    tiles:
+    - P
+    - A
+    - G
+    - A
+    - I
+    - E
+  - id: fr-0313
+    lang: fr
+    rank: 6
+    answer: RHINOCEROS
+    clue: "Gros mammif\xE8re \xE0 peau \xE9paisse portant une ou deux cornes sur le nez"
+    fact: "Sa corne est faite de k\xE9ratine, comme nos ongles."
+    tiles:
+    - R
+    - H
+    - I
+    - N
+    - O
+    - C
+    - E
+    - R
+    - O
+    - S
+  - id: fr-0314
+    lang: fr
+    rank: 6
+    answer: SCAPHANDRE
+    clue: "Combinaison \xE9tanche pour explorer les fonds marins"
+    fact: 
+    tiles:
+    - S
+    - C
+    - A
+    - P
+    - H
+    - A
+    - N
+    - D
+    - R
+    - E
+  - id: fr-0315
+    lang: fr
+    rank: 6
+    answer: TROMPETTE
+    clue: "Instrument \xE0 vent en cuivre muni de trois pistons"
+    fact: 
+    tiles:
+    - T
+    - R
+    - O
+    - M
+    - P
+    - E
+    - T
+    - T
+    - E
+  - id: fr-0316
+    lang: fr
+    rank: 6
+    answer: VERTIGE
+    clue: Sensation de tourner ou de tomber quand on regarde en bas
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - T
+    - I
+    - G
+    - E
+  - id: fr-0317
+    lang: fr
+    rank: 6
+    answer: MARMOTTE
+    clue: Rongeur des montagnes qui hiberne et siffle en cas de danger
+    fact: "Pendant son hibernation, son c\u0153ur ne bat que quelques fois par minute."
+    tiles:
+    - M
+    - A
+    - R
+    - M
+    - O
+    - T
+    - T
+    - E
+  - id: fr-0318
+    lang: fr
+    rank: 6
+    answer: NOSTALGIE
+    clue: "Regret m\xE9lancolique d'une \xE9poque pass\xE9e ou d'un lieu quitt\xE9"
+    fact: 
+    tiles:
+    - N
+    - O
+    - S
+    - T
+    - A
+    - L
+    - G
+    - I
+    - E
+  - id: fr-0319
+    lang: fr
+    rank: 6
+    answer: OASIS
+    clue: "Lieu o\xF9 l'on trouve de l'eau et de la verdure au milieu du d\xE9sert"
+    fact: 
+    tiles:
+    - O
+    - A
+    - S
+    - I
+    - S
+  - id: fr-0320
+    lang: fr
+    rank: 6
+    answer: PANTHERE
+    clue: "Grand f\xE9lin au pelage tachet\xE9 ou noir, excellent grimpeur"
+    fact: 
+    tiles:
+    - P
+    - A
+    - N
+    - T
+    - H
+    - E
+    - R
+    - E
+  - id: fr-0321
+    lang: fr
+    rank: 6
+    answer: RICOCHET
+    clue: "Rebond d'un caillou plat lanc\xE9 \xE0 la surface de l'eau"
+    fact: 
+    tiles:
+    - R
+    - I
+    - C
+    - O
+    - C
+    - H
+    - E
+    - T
+  - id: fr-0322
+    lang: fr
+    rank: 6
+    answer: SEISME
+    clue: "Secousse brutale du sol caus\xE9e par un mouvement profond"
+    fact: 
+    tiles:
+    - S
+    - E
+    - I
+    - S
+    - M
+    - E
+  - id: fr-0323
+    lang: fr
+    rank: 6
+    answer: TELESCOPE
+    clue: Instrument qui permet d'observer les astres lointains
+    fact: 
+    tiles:
+    - T
+    - E
+    - L
+    - E
+    - S
+    - C
+    - O
+    - P
+    - E
+  - id: fr-0324
+    lang: fr
+    rank: 6
+    answer: VAUTOUR
+    clue: Grand rapace qui se nourrit de cadavres d'animaux
+    fact: "Son estomac tr\xE8s acide lui permet de dig\xE9rer des carcasses avari\xE9es."
+    tiles:
+    - V
+    - A
+    - U
+    - T
+    - O
+    - U
+    - R
+  - id: fr-0325
+    lang: fr
+    rank: 6
+    answer: MIGRATION
+    clue: "Long voyage saisonnier des oiseaux vers des r\xE9gions plus chaudes"
+    fact: "La sterne arctique parcourt chaque ann\xE9e plus de 70 000 kilom\xE8tres."
+    tiles:
+    - M
+    - I
+    - G
+    - R
+    - A
+    - T
+    - I
+    - O
+    - N
+  - id: fr-0326
+    lang: fr
+    rank: 6
+    answer: NATATION
+    clue: "Sport qui consiste \xE0 se d\xE9placer dans l'eau \xE0 la force des bras"
+    fact: 
+    tiles:
+    - N
+    - A
+    - T
+    - A
+    - T
+    - I
+    - O
+    - N
+  - id: fr-0327
+    lang: fr
+    rank: 6
+    answer: OTARIE
+    clue: "Mammif\xE8re marin proche du phoque, avec de petites oreilles visibles"
+    fact: "Contrairement au phoque, elle peut marcher en repliant ses nageoires arri\xE8re."
+    tiles:
+    - O
+    - T
+    - A
+    - R
+    - I
+    - E
+  - id: fr-0328
+    lang: fr
+    rank: 6
+    answer: PAPYRUS
+    clue: "Roseau dont l'Antiquit\xE9 tirait un support pour \xE9crire"
+    fact: 
+    tiles:
+    - P
+    - A
+    - P
+    - Y
+    - R
+    - U
+    - S
+  - id: fr-0329
+    lang: fr
+    rank: 6
+    answer: REFUGE
+    clue: "Abri en montagne o\xF9 les randonneurs passent la nuit"
+    fact: 
+    tiles:
+    - R
+    - E
+    - F
+    - U
+    - G
+    - E
+  - id: fr-0330
+    lang: fr
+    rank: 6
+    answer: SATELLITE
+    clue: "Objet qui tourne en orbite autour d'une plan\xE8te"
+    fact: 
+    tiles:
+    - S
+    - A
+    - T
+    - E
+    - L
+    - L
+    - I
+    - T
+    - E
+  - id: fr-0331
+    lang: fr
+    rank: 6
+    answer: TOURNESOL
+    clue: Grande fleur jaune dont les graines donnent une huile de cuisine
+    fact: "Les jeunes plantes suivent la course du soleil, mais les fleurs adultes restent tourn\xE9es vers l'est."
+    tiles:
+    - T
+    - O
+    - U
+    - R
+    - N
+    - E
+    - S
+    - O
+    - L
+  - id: fr-0332
+    lang: fr
+    rank: 6
+    answer: VACCIN
+    clue: "Produit inject\xE9 qui prot\xE8ge contre une maladie"
+    fact: 
+    tiles:
+    - V
+    - A
+    - C
+    - C
+    - I
+    - N
+  - id: fr-0333
+    lang: fr
+    rank: 6
+    answer: MOLLUSQUE
+    clue: "Animal invert\xE9br\xE9 comme l'escargot ou la moule"
+    fact: 
+    tiles:
+    - M
+    - O
+    - L
+    - L
+    - U
+    - S
+    - Q
+    - U
+    - E
+  - id: fr-0334
+    lang: fr
+    rank: 6
+    answer: NEBULEUSE
+    clue: "Nuage de gaz et de poussi\xE8res dans l'espace"
+    fact: 
+    tiles:
+    - N
+    - E
+    - B
+    - U
+    - L
+    - E
+    - U
+    - S
+    - E
+  - id: fr-0335
+    lang: fr
+    rank: 6
+    answer: OURSIN
+    clue: Petit animal marin rond couvert de piquants
+    fact: 
+    tiles:
+    - O
+    - U
+    - R
+    - S
+    - I
+    - N
+  - id: fr-0336
+    lang: fr
+    rank: 6
+    answer: PENDULE
+    clue: "Horloge murale ou de chemin\xE9e \xE0 balancier"
+    fact: 
+    tiles:
+    - P
+    - E
+    - N
+    - D
+    - U
+    - L
+    - E
+  - id: fr-0337
+    lang: fr
+    rank: 6
+    answer: REMPART
+    clue: "Muraille \xE9paisse qui entoure un ch\xE2teau fort"
+    fact: 
+    tiles:
+    - R
+    - E
+    - M
+    - P
+    - A
+    - R
+    - T
+  - id: fr-0338
+    lang: fr
+    rank: 6
+    answer: SILHOUETTE
+    clue: "Contour sombre d'une personne vue \xE0 contre-jour"
+    fact: 
+    tiles:
+    - S
+    - I
+    - L
+    - H
+    - O
+    - U
+    - E
+    - T
+    - T
+    - E
+  - id: fr-0339
+    lang: fr
+    rank: 6
+    answer: TRAINEAU
+    clue: "V\xE9hicule \xE0 patins tir\xE9 par des chiens sur la neige"
+    fact: 
+    tiles:
+    - T
+    - R
+    - A
+    - I
+    - N
+    - E
+    - A
+    - U
+  - id: fr-0340
+    lang: fr
+    rank: 6
+    answer: VELOURS
+    clue: "Tissu doux au toucher, \xE0 poils courts et serr\xE9s"
+    fact: 
+    tiles:
+    - V
+    - E
+    - L
+    - O
+    - U
+    - R
+    - S
+  - id: fr-0341
+    lang: fr
+    rank: 6
+    answer: MARECAGE
+    clue: Terrain humide et boueux couvert de plantes aquatiques
+    fact: 
+    tiles:
+    - M
+    - A
+    - R
+    - E
+    - C
+    - A
+    - G
+    - E
+  - id: fr-0342
+    lang: fr
+    rank: 6
+    answer: NOMADE
+    clue: "Personne qui se d\xE9place sans cesse, sans habitation fixe"
+    fact: 
+    tiles:
+    - N
+    - O
+    - M
+    - A
+    - D
+    - E
+  - id: fr-0343
+    lang: fr
+    rank: 6
+    answer: OPTICIEN
+    clue: "Commer\xE7ant qui vend et ajuste les lunettes"
+    fact: 
+    tiles:
+    - O
+    - P
+    - T
+    - I
+    - C
+    - I
+    - E
+    - N
+  - id: fr-0344
+    lang: fr
+    rank: 6
+    answer: PARCHEMIN
+    clue: "Peau d'animal pr\xE9par\xE9e sur laquelle on \xE9crivait autrefois"
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - C
+    - H
+    - E
+    - M
+    - I
+    - N
+  - id: fr-0345
+    lang: fr
+    rank: 6
+    answer: ROSSIGNOL
+    clue: "Petit oiseau brun r\xE9put\xE9 pour son chant nocturne m\xE9lodieux"
+    fact: 
+    tiles:
+    - R
+    - O
+    - S
+    - S
+    - I
+    - G
+    - N
+    - O
+    - L
+  - id: fr-0346
+    lang: fr
+    rank: 6
+    answer: SYMPHONIE
+    clue: "Longue \u0153uvre musicale en plusieurs mouvements pour grand ensemble"
+    fact: 
+    tiles:
+    - S
+    - Y
+    - M
+    - P
+    - H
+    - O
+    - N
+    - I
+    - E
+  - id: fr-0347
+    lang: fr
+    rank: 6
+    answer: TANIERE
+    clue: "Abri cach\xE9 o\xF9 se r\xE9fugie une b\xEAte sauvage"
+    fact: 
+    tiles:
+    - T
+    - A
+    - N
+    - I
+    - E
+    - R
+    - E
+  - id: fr-0348
+    lang: fr
+    rank: 6
+    answer: VENDANGE
+    clue: "R\xE9colte du raisin destin\xE9 \xE0 faire du vin"
+    fact: 
+    tiles:
+    - V
+    - E
+    - N
+    - D
+    - A
+    - N
+    - G
+    - E
+  - id: fr-0349
+    lang: fr
+    rank: 6
+    answer: MAQUETTE
+    clue: "Mod\xE8le r\xE9duit d'un b\xE2timent ou d'un objet"
+    fact: 
+    tiles:
+    - M
+    - A
+    - Q
+    - U
+    - E
+    - T
+    - T
+    - E
+  - id: fr-0350
+    lang: fr
+    rank: 6
+    answer: NAVETTE
+    clue: "V\xE9hicule qui fait des allers-retours r\xE9guliers entre deux lieux"
+    fact: 
+    tiles:
+    - N
+    - A
+    - V
+    - E
+    - T
+    - T
+    - E
+  - id: fr-0351
+    lang: fr
+    rank: 6
+    answer: ORIGAMI
+    clue: Art japonais de plier le papier pour former des figures
+    fact: Dans sa forme traditionnelle, on plie une seule feuille, sans colle ni ciseaux.
+    tiles:
+    - O
+    - R
+    - I
+    - G
+    - A
+    - M
+    - I
+  - id: fr-0352
+    lang: fr
+    rank: 6
+    answer: PIEUVRE
+    clue: "Animal marin \xE0 huit bras munis de ventouses"
+    fact: "Elle poss\xE8de trois c\u0153urs et un sang bleu."
+    tiles:
+    - P
+    - I
+    - E
+    - U
+    - V
+    - R
+    - E
+  - id: fr-0353
+    lang: fr
+    rank: 6
+    answer: RAQUETTE
+    clue: "Instrument \xE0 cordage pour frapper la balle au tennis"
+    fact: 
+    tiles:
+    - R
+    - A
+    - Q
+    - U
+    - E
+    - T
+    - T
+    - E
+  - id: fr-0354
+    lang: fr
+    rank: 6
+    answer: SOMMET
+    clue: Point le plus haut d'une montagne
+    fact: 
+    tiles:
+    - S
+    - O
+    - M
+    - M
+    - E
+    - T
+  - id: fr-0355
+    lang: fr
+    rank: 6
+    answer: TOURBILLON
+    clue: "Masse d'eau ou d'air qui tourne rapidement sur elle-m\xEAme"
+    fact: 
+    tiles:
+    - T
+    - O
+    - U
+    - R
+    - B
+    - I
+    - L
+    - L
+    - O
+    - N
+  - id: fr-0356
+    lang: fr
+    rank: 6
+    answer: VOLIERE
+    clue: "Grande cage o\xF9 l'on garde des oiseaux"
+    fact: 
+    tiles:
+    - V
+    - O
+    - L
+    - I
+    - E
+    - R
+    - E
+  - id: fr-0357
+    lang: fr
+    rank: 6
+    answer: MEDAILLE
+    clue: "Pi\xE8ce de m\xE9tal remise au vainqueur d'une comp\xE9tition"
+    fact: 
+    tiles:
+    - M
+    - E
+    - D
+    - A
+    - I
+    - L
+    - L
+    - E
+  - id: fr-0358
+    lang: fr
+    rank: 6
+    answer: PATINOIRE
+    clue: "Piste de glace o\xF9 l'on glisse avec des lames aux pieds"
+    fact: 
+    tiles:
+    - P
+    - A
+    - T
+    - I
+    - N
+    - O
+    - I
+    - R
+    - E
+  - id: fr-0359
+    lang: fr
+    rank: 6
+    answer: SALAMANDRE
+    clue: Petit amphibien noir et jaune qui vit dans les sous-bois humides
+    fact: 
+    tiles:
+    - S
+    - A
+    - L
+    - A
+    - M
+    - A
+    - N
+    - D
+    - R
+    - E
+  - id: fr-0360
+    lang: fr
+    rank: 6
+    answer: USINE
+    clue: "Grand \xE9tablissement o\xF9 l'on fabrique des produits en s\xE9rie"
+    fact: 
+    tiles:
+    - U
+    - S
+    - I
+    - N
+    - E
+  - id: fr-0361
+    lang: fr
+    rank: 7
+    answer: MANDOLINE
+    clue: "Petit instrument \xE0 cordes pinc\xE9es au dos bomb\xE9"
+    fact: 
+    tiles:
+    - M
+    - A
+    - N
+    - D
+    - O
+    - L
+    - I
+    - N
+    - E
+  - id: fr-0362
+    lang: fr
+    rank: 7
+    answer: NARCISSE
+    clue: "Fleur printani\xE8re blanche ou jaune au parfum doux"
+    fact: 
+    tiles:
+    - N
+    - A
+    - R
+    - C
+    - I
+    - S
+    - S
+    - E
+  - id: fr-0363
+    lang: fr
+    rank: 7
+    answer: OBELISQUE
+    clue: "Haut monument de pierre en forme d'aiguille \xE0 quatre faces"
+    fact: 
+    tiles:
+    - O
+    - B
+    - E
+    - L
+    - I
+    - S
+    - Q
+    - U
+    - E
+  - id: fr-0364
+    lang: fr
+    rank: 7
+    answer: PALISSADE
+    clue: "Cl\xF4ture faite de planches ou de pieux plant\xE9s c\xF4te \xE0 c\xF4te"
+    fact: 
+    tiles:
+    - P
+    - A
+    - L
+    - I
+    - S
+    - S
+    - A
+    - D
+    - E
+  - id: fr-0365
+    lang: fr
+    rank: 7
+    answer: RELIQUAIRE
+    clue: "Coffret pr\xE9cieux renfermant des restes d'un saint"
+    fact: 
+    tiles:
+    - R
+    - E
+    - L
+    - I
+    - Q
+    - U
+    - A
+    - I
+    - R
+    - E
+  - id: fr-0366
+    lang: fr
+    rank: 7
+    answer: SARCOPHAGE
+    clue: "Cercueil de pierre souvent d\xE9cor\xE9, utilis\xE9 dans l'Antiquit\xE9"
+    fact: 
+    tiles:
+    - S
+    - A
+    - R
+    - C
+    - O
+    - P
+    - H
+    - A
+    - G
+    - E
+  - id: fr-0367
+    lang: fr
+    rank: 7
+    answer: TAPISSERIE
+    clue: "Grande pi\xE8ce de tissu d\xE9cor\xE9e qu'on accroche au mur"
+    fact: 
+    tiles:
+    - T
+    - A
+    - P
+    - I
+    - S
+    - S
+    - E
+    - R
+    - I
+    - E
+  - id: fr-0368
+    lang: fr
+    rank: 7
+    answer: VIRTUOSE
+    clue: "Musicien dont le talent technique est tout \xE0 fait exceptionnel"
+    fact: 
+    tiles:
+    - V
+    - I
+    - R
+    - T
+    - U
+    - O
+    - S
+    - E
+  - id: fr-0369
+    lang: fr
+    rank: 7
+    answer: MIRAGE
+    clue: "Illusion d'optique qui fait voir de l'eau dans le d\xE9sert"
+    fact: "Il est d\xFB \xE0 la courbure des rayons lumineux dans l'air chaud."
+    tiles:
+    - M
+    - I
+    - R
+    - A
+    - G
+    - E
+  - id: fr-0370
+    lang: fr
+    rank: 7
+    answer: NUANCE
+    clue: "Diff\xE9rence l\xE9g\xE8re entre deux couleurs ou deux id\xE9es"
+    fact: 
+    tiles:
+    - N
+    - U
+    - A
+    - N
+    - C
+    - E
+  - id: fr-0371
+    lang: fr
+    rank: 7
+    answer: OPULENCE
+    clue: "Grande richesse qui s'\xE9tale dans le luxe"
+    fact: 
+    tiles:
+    - O
+    - P
+    - U
+    - L
+    - E
+    - N
+    - C
+    - E
+  - id: fr-0372
+    lang: fr
+    rank: 7
+    answer: PELERIN
+    clue: "Personne qui fait un long voyage vers un lieu sacr\xE9"
+    fact: 
+    tiles:
+    - P
+    - E
+    - L
+    - E
+    - R
+    - I
+    - N
+  - id: fr-0373
+    lang: fr
+    rank: 7
+    answer: RUMINANT
+    clue: "Animal qui m\xE2che une seconde fois l'herbe d\xE9j\xE0 aval\xE9e"
+    fact: L'estomac de la vache comporte quatre compartiments.
+    tiles:
+    - R
+    - U
+    - M
+    - I
+    - N
+    - A
+    - N
+    - T
+  - id: fr-0374
+    lang: fr
+    rank: 7
+    answer: SCRUPULE
+    clue: "H\xE9sitation morale qui retient d'agir par crainte de mal faire"
+    fact: 
+    tiles:
+    - S
+    - C
+    - R
+    - U
+    - P
+    - U
+    - L
+    - E
+  - id: fr-0375
+    lang: fr
+    rank: 7
+    answer: TREMPLIN
+    clue: "Planche \xE9lastique qui aide \xE0 sauter plus haut"
+    fact: 
+    tiles:
+    - T
+    - R
+    - E
+    - M
+    - P
+    - L
+    - I
+    - N
+  - id: fr-0376
+    lang: fr
+    rank: 7
+    answer: VERTEBRE
+    clue: Chacun des petits os qui forment la colonne du dos
+    fact: 'La girafe a autant d''os dans le cou que l''humain : sept.'
+    tiles:
+    - V
+    - E
+    - R
+    - T
+    - E
+    - B
+    - R
+    - E
+  - id: fr-0377
+    lang: fr
+    rank: 7
+    answer: METEORE
+    clue: "Tra\xEEn\xE9e lumineuse d'un objet c\xE9leste traversant l'atmosph\xE8re"
+    fact: "On l'appelle souvent \xE9toile filante, m\xEAme si ce n'est pas une \xE9toile."
+    tiles:
+    - M
+    - E
+    - T
+    - E
+    - O
+    - R
+    - E
+  - id: fr-0378
+    lang: fr
+    rank: 7
+    answer: NOMBRIL
+    clue: Petite cicatrice au milieu du ventre
+    fact: 
+    tiles:
+    - N
+    - O
+    - M
+    - B
+    - R
+    - I
+    - L
+  - id: fr-0379
+    lang: fr
+    rank: 7
+    answer: ORNIERE
+    clue: "Trace profonde laiss\xE9e par les roues dans un chemin boueux"
+    fact: 
+    tiles:
+    - O
+    - R
+    - N
+    - I
+    - E
+    - R
+    - E
+  - id: fr-0380
+    lang: fr
+    rank: 7
+    answer: PENOMBRE
+    clue: "Lumi\xE8re faible, entre le plein jour et l'obscurit\xE9"
+    fact: 
+    tiles:
+    - P
+    - E
+    - N
+    - O
+    - M
+    - B
+    - R
+    - E
+  - id: fr-0381
+    lang: fr
+    rank: 7
+    answer: REPTILE
+    clue: "Animal \xE0 sang froid couvert d'\xE9cailles, comme le l\xE9zard"
+    fact: 
+    tiles:
+    - R
+    - E
+    - P
+    - T
+    - I
+    - L
+    - E
+  - id: fr-0382
+    lang: fr
+    rank: 7
+    answer: STALACTITE
+    clue: "Concr\xE9tion calcaire qui pend du plafond d'une grotte"
+    fact: 
+    tiles:
+    - S
+    - T
+    - A
+    - L
+    - A
+    - C
+    - T
+    - I
+    - T
+    - E
+  - id: fr-0383
+    lang: fr
+    rank: 7
+    answer: TRAPEZE
+    clue: "Barre suspendue \xE0 deux cordes, utilis\xE9e par les acrobates de cirque"
+    fact: 
+    tiles:
+    - T
+    - R
+    - A
+    - P
+    - E
+    - Z
+    - E
+  - id: fr-0384
+    lang: fr
+    rank: 7
+    answer: VIADUC
+    clue: "Long pont qui franchit une vall\xE9e \xE0 grande hauteur"
+    fact: 
+    tiles:
+    - V
+    - I
+    - A
+    - D
+    - U
+    - C
+  - id: fr-0385
+    lang: fr
+    rank: 7
+    answer: MAUSOLEE
+    clue: "Monument fun\xE9raire grandiose \xE9lev\xE9 pour honorer un d\xE9funt illustre"
+    fact: 
+    tiles:
+    - M
+    - A
+    - U
+    - S
+    - O
+    - L
+    - E
+    - E
+  - id: fr-0386
+    lang: fr
+    rank: 7
+    answer: NACELLE
+    clue: "Panier suspendu sous un ballon o\xF9 se tiennent les passagers"
+    fact: 
+    tiles:
+    - N
+    - A
+    - C
+    - E
+    - L
+    - L
+    - E
+  - id: fr-0387
+    lang: fr
+    rank: 7
+    answer: OUBLIETTE
+    clue: "Cachot souterrain o\xF9 l'on enfermait autrefois les prisonniers"
+    fact: 
+    tiles:
+    - O
+    - U
+    - B
+    - L
+    - I
+    - E
+    - T
+    - T
+    - E
+  - id: fr-0388
+    lang: fr
+    rank: 7
+    answer: PROVERBE
+    clue: Courte phrase populaire exprimant une sagesse
+    fact: 
+    tiles:
+    - P
+    - R
+    - O
+    - V
+    - E
+    - R
+    - B
+    - E
+  - id: fr-0389
+    lang: fr
+    rank: 7
+    answer: RAMONEUR
+    clue: "Personne qui nettoie l'int\xE9rieur des chemin\xE9es"
+    fact: 
+    tiles:
+    - R
+    - A
+    - M
+    - O
+    - N
+    - E
+    - U
+    - R
+  - id: fr-0390
+    lang: fr
+    rank: 7
+    answer: SEXTANT
+    clue: Instrument de marine qui mesure la hauteur des astres
+    fact: 
+    tiles:
+    - S
+    - E
+    - X
+    - T
+    - A
+    - N
+    - T
+  - id: fr-0391
+    lang: fr
+    rank: 7
+    answer: TOURMENTE
+    clue: "Temp\xEAte violente, ou p\xE9riode de grands troubles"
+    fact: 
+    tiles:
+    - T
+    - O
+    - U
+    - R
+    - M
+    - E
+    - N
+    - T
+    - E
+  - id: fr-0392
+    lang: fr
+    rank: 7
+    answer: VERMINE
+    clue: Ensemble d'insectes et de petits animaux nuisibles
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - M
+    - I
+    - N
+    - E
+  - id: fr-0393
+    lang: fr
+    rank: 7
+    answer: MANSARDE
+    clue: "Pi\xE8ce am\xE9nag\xE9e sous le toit, aux murs inclin\xE9s"
+    fact: 
+    tiles:
+    - M
+    - A
+    - N
+    - S
+    - A
+    - R
+    - D
+    - E
+  - id: fr-0394
+    lang: fr
+    rank: 7
+    answer: NOCTURNE
+    clue: Qui se passe ou vit pendant la nuit
+    fact: 
+    tiles:
+    - N
+    - O
+    - C
+    - T
+    - U
+    - R
+    - N
+    - E
+  - id: fr-0395
+    lang: fr
+    rank: 7
+    answer: ORFEVRE
+    clue: "Artisan qui fa\xE7onne des bijoux et de la vaisselle en m\xE9tal pr\xE9cieux"
+    fact: 
+    tiles:
+    - O
+    - R
+    - F
+    - E
+    - V
+    - R
+    - E
+  - id: fr-0396
+    lang: fr
+    rank: 7
+    answer: PIROGUE
+    clue: "Longue barque \xE9troite creus\xE9e dans un tronc d'arbre"
+    fact: 
+    tiles:
+    - P
+    - I
+    - R
+    - O
+    - G
+    - U
+    - E
+  - id: fr-0397
+    lang: fr
+    rank: 7
+    answer: RIVAGE
+    clue: Bande de terre qui borde la mer ou un lac
+    fact: 
+    tiles:
+    - R
+    - I
+    - V
+    - A
+    - G
+    - E
+  - id: fr-0398
+    lang: fr
+    rank: 7
+    answer: SOUFFLET
+    clue: Instrument qui envoie de l'air pour attiser le feu
+    fact: 
+    tiles:
+    - S
+    - O
+    - U
+    - F
+    - F
+    - L
+    - E
+    - T
+  - id: fr-0399
+    lang: fr
+    rank: 7
+    answer: TISANE
+    clue: "Boisson chaude faite de plantes infus\xE9es"
+    fact: 
+    tiles:
+    - T
+    - I
+    - S
+    - A
+    - N
+    - E
+  - id: fr-0400
+    lang: fr
+    rank: 7
+    answer: VAGABOND
+    clue: Personne qui erre sans domicile fixe
+    fact: 
+    tiles:
+    - V
+    - A
+    - G
+    - A
+    - B
+    - O
+    - N
+    - D
+  - id: fr-0401
+    lang: fr
+    rank: 7
+    answer: MONASTERE
+    clue: "Lieu o\xF9 vivent des moines retir\xE9s du monde"
+    fact: 
+    tiles:
+    - M
+    - O
+    - N
+    - A
+    - S
+    - T
+    - E
+    - R
+    - E
+  - id: fr-0402
+    lang: fr
+    rank: 7
+    answer: NEOPHYTE
+    clue: "Personne qui d\xE9bute dans un domaine"
+    fact: 
+    tiles:
+    - N
+    - E
+    - O
+    - P
+    - H
+    - Y
+    - T
+    - E
+  - id: fr-0403
+    lang: fr
+    rank: 7
+    answer: OSSATURE
+    clue: "Charpente qui soutient un corps ou un b\xE2timent"
+    fact: 
+    tiles:
+    - O
+    - S
+    - S
+    - A
+    - T
+    - U
+    - R
+    - E
+  - id: fr-0404
+    lang: fr
+    rank: 7
+    answer: PRISME
+    clue: "Bloc de verre qui d\xE9compose la lumi\xE8re en couleurs"
+    fact: "Il r\xE9v\xE8le les couleurs de l'arc-en-ciel cach\xE9es dans la lumi\xE8re blanche."
+    tiles:
+    - P
+    - R
+    - I
+    - S
+    - M
+    - E
+  - id: fr-0405
+    lang: fr
+    rank: 7
+    answer: RESCAPE
+    clue: "Personne qui a surv\xE9cu \xE0 une catastrophe"
+    fact: 
+    tiles:
+    - R
+    - E
+    - S
+    - C
+    - A
+    - P
+    - E
+  - id: fr-0406
+    lang: fr
+    rank: 7
+    answer: SOLSTICE
+    clue: "Jour le plus long ou le plus court de l'ann\xE9e"
+    fact: "Il a lieu deux fois par an, en juin et en d\xE9cembre."
+    tiles:
+    - S
+    - O
+    - L
+    - S
+    - T
+    - I
+    - C
+    - E
+  - id: fr-0407
+    lang: fr
+    rank: 7
+    answer: TABOURET
+    clue: "Petit si\xE8ge sans dossier ni bras pour une seule personne"
+    fact: 
+    tiles:
+    - T
+    - A
+    - B
+    - O
+    - U
+    - R
+    - E
+    - T
+  - id: fr-0408
+    lang: fr
+    rank: 7
+    answer: VOLTIGE
+    clue: "Exercice d'acrobatie a\xE9rienne ou \xE0 cheval"
+    fact: 
+    tiles:
+    - V
+    - O
+    - L
+    - T
+    - I
+    - G
+    - E
+  - id: fr-0409
+    lang: fr
+    rank: 7
+    answer: MIGRAINE
+    clue: "Violent mal de t\xEAte qui revient par crises"
+    fact: 
+    tiles:
+    - M
+    - I
+    - G
+    - R
+    - A
+    - I
+    - N
+    - E
+  - id: fr-0410
+    lang: fr
+    rank: 7
+    answer: NOTAIRE
+    clue: "Officier public qui r\xE9dige les contrats et les testaments"
+    fact: 
+    tiles:
+    - N
+    - O
+    - T
+    - A
+    - I
+    - R
+    - E
+  - id: fr-0411
+    lang: fr
+    rank: 7
+    answer: OPALE
+    clue: "Pierre fine aux reflets iris\xE9s changeants"
+    fact: "Elle contient de l'eau emprisonn\xE9e dans sa structure."
+    tiles:
+    - O
+    - P
+    - A
+    - L
+    - E
+  - id: fr-0412
+    lang: fr
+    rank: 7
+    answer: PAPILLOTE
+    clue: Papier qui enveloppe un bonbon ou un aliment cuit au four
+    fact: 
+    tiles:
+    - P
+    - A
+    - P
+    - I
+    - L
+    - L
+    - O
+    - T
+    - E
+  - id: fr-0413
+    lang: fr
+    rank: 7
+    answer: ROUAGE
+    clue: "Pi\xE8ce dent\xE9e qui fait partie d'un m\xE9canisme d'horlogerie"
+    fact: 
+    tiles:
+    - R
+    - O
+    - U
+    - A
+    - G
+    - E
+  - id: fr-0414
+    lang: fr
+    rank: 7
+    answer: SAGESSE
+    clue: "Qualit\xE9 de celui qui agit avec prudence et raison"
+    fact: 
+    tiles:
+    - S
+    - A
+    - G
+    - E
+    - S
+    - S
+    - E
+  - id: fr-0415
+    lang: fr
+    rank: 7
+    answer: TRUELLE
+    clue: "Outil plat du ma\xE7on pour \xE9taler le mortier"
+    fact: 
+    tiles:
+    - T
+    - R
+    - U
+    - E
+    - L
+    - L
+    - E
+  - id: fr-0416
+    lang: fr
+    rank: 7
+    answer: MERIDIEN
+    clue: "Ligne imaginaire reliant les deux p\xF4les terrestres"
+    fact: 
+    tiles:
+    - M
+    - E
+    - R
+    - I
+    - D
+    - I
+    - E
+    - N
+  - id: fr-0417
+    lang: fr
+    rank: 7
+    answer: PRESQUILE
+    clue: "Terre entour\xE9e d'eau sauf d'un c\xF4t\xE9 \xE9troit"
+    fact: 
+    tiles:
+    - P
+    - R
+    - E
+    - S
+    - Q
+    - U
+    - I
+    - L
+    - E
+  - id: fr-0418
+    lang: fr
+    rank: 7
+    answer: SCARABEE
+    clue: "Insecte \xE0 carapace dure et brillante, sacr\xE9 pour les anciens \xC9gyptiens"
+    fact: 
+    tiles:
+    - S
+    - C
+    - A
+    - R
+    - A
+    - B
+    - E
+    - E
+  - id: fr-0419
+    lang: fr
+    rank: 7
+    answer: TRIBUNAL
+    clue: "Lieu o\xF9 des juges rendent la justice"
+    fact: 
+    tiles:
+    - T
+    - R
+    - I
+    - B
+    - U
+    - N
+    - A
+    - L
+  - id: fr-0420
+    lang: fr
+    rank: 7
+    answer: VOLUPTE
+    clue: Plaisir intense des sens ou de l'esprit
+    fact: 
+    tiles:
+    - V
+    - O
+    - L
+    - U
+    - P
+    - T
+    - E
+  - id: fr-0421
+    lang: fr
+    rank: 8
+    answer: MANSUETUDE
+    clue: "Grande douceur d'\xE2me qui pousse \xE0 pardonner"
+    fact: 
+    tiles:
+    - M
+    - A
+    - N
+    - S
+    - U
+    - E
+    - T
+    - U
+    - D
+    - E
+  - id: fr-0422
+    lang: fr
+    rank: 8
+    answer: NARQUOIS
+    clue: Qui se moque avec une ironie malicieuse
+    fact: 
+    tiles:
+    - N
+    - A
+    - R
+    - Q
+    - U
+    - O
+    - I
+    - S
+  - id: fr-0423
+    lang: fr
+    rank: 8
+    answer: OBSEQUIEUX
+    clue: "Poli jusqu'\xE0 la flatterie excessive et servile"
+    fact: 
+    tiles:
+    - O
+    - B
+    - S
+    - E
+    - Q
+    - U
+    - I
+    - E
+    - U
+    - X
+  - id: fr-0424
+    lang: fr
+    rank: 8
+    answer: PANACHE
+    clue: Bouquet de plumes sur un casque, ou allure brillante
+    fact: 
+    tiles:
+    - P
+    - A
+    - N
+    - A
+    - C
+    - H
+    - E
+  - id: fr-0425
+    lang: fr
+    rank: 8
+    answer: QUIPROQUO
+    clue: "Malentendu o\xF9 l'on prend une chose ou une personne pour une autre"
+    fact: "Ce mot vient du latin et signifie \xAB quelque chose pour quelque chose \xBB."
+    tiles:
+    - Q
+    - U
+    - I
+    - P
+    - R
+    - O
+    - Q
+    - U
+    - O
+  - id: fr-0426
+    lang: fr
+    rank: 8
+    answer: RHETORIQUE
+    clue: Art de bien parler pour convaincre un auditoire
+    fact: 
+    tiles:
+    - R
+    - H
+    - E
+    - T
+    - O
+    - R
+    - I
+    - Q
+    - U
+    - E
+  - id: fr-0427
+    lang: fr
+    rank: 8
+    answer: SAGACITE
+    clue: "Finesse d'esprit qui permet de comprendre tr\xE8s vite"
+    fact: 
+    tiles:
+    - S
+    - A
+    - G
+    - A
+    - C
+    - I
+    - T
+    - E
+  - id: fr-0428
+    lang: fr
+    rank: 8
+    answer: TACITURNE
+    clue: Qui parle peu et reste volontiers silencieux
+    fact: 
+    tiles:
+    - T
+    - A
+    - C
+    - I
+    - T
+    - U
+    - R
+    - N
+    - E
+  - id: fr-0429
+    lang: fr
+    rank: 8
+    answer: UBIQUITE
+    clue: "Facult\xE9 d'\xEAtre pr\xE9sent en plusieurs lieux \xE0 la fois"
+    fact: 
+    tiles:
+    - U
+    - B
+    - I
+    - Q
+    - U
+    - I
+    - T
+    - E
+  - id: fr-0430
+    lang: fr
+    rank: 8
+    answer: VELLEITE
+    clue: "Volont\xE9 faible qui ne se concr\xE9tise jamais"
+    fact: 
+    tiles:
+    - V
+    - E
+    - L
+    - L
+    - E
+    - I
+    - T
+    - E
+  - id: fr-0431
+    lang: fr
+    rank: 8
+    answer: ZENITH
+    clue: "Point du ciel situ\xE9 \xE0 la verticale de l'observateur"
+    fact: "Son oppos\xE9, sous les pieds de l'observateur, s'appelle le nadir."
+    tiles:
+    - Z
+    - E
+    - N
+    - I
+    - T
+    - H
+  - id: fr-0432
+    lang: fr
+    rank: 8
+    answer: MELANCOLIE
+    clue: "Tristesse vague et r\xEAveuse sans cause pr\xE9cise"
+    fact: 
+    tiles:
+    - M
+    - E
+    - L
+    - A
+    - N
+    - C
+    - O
+    - L
+    - I
+    - E
+  - id: fr-0433
+    lang: fr
+    rank: 8
+    answer: NEGLIGENCE
+    clue: Manque de soin ou d'attention dans ce qu'on fait
+    fact: 
+    tiles:
+    - N
+    - E
+    - G
+    - L
+    - I
+    - G
+    - E
+    - N
+    - C
+    - E
+  - id: fr-0434
+    lang: fr
+    rank: 8
+    answer: OPPORTUN
+    clue: "Qui arrive au bon moment, tout \xE0 fait \xE0 propos"
+    fact: 
+    tiles:
+    - O
+    - P
+    - P
+    - O
+    - R
+    - T
+    - U
+    - N
+  - id: fr-0435
+    lang: fr
+    rank: 8
+    answer: PERSPICACE
+    clue: "Qui voit clair et devine ce qui \xE9chappe aux autres"
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - S
+    - P
+    - I
+    - C
+    - A
+    - C
+    - E
+  - id: fr-0436
+    lang: fr
+    rank: 8
+    answer: QUOLIBET
+    clue: "Plaisanterie moqueuse et un peu blessante lanc\xE9e contre quelqu'un"
+    fact: 
+    tiles:
+    - Q
+    - U
+    - O
+    - L
+    - I
+    - B
+    - E
+    - T
+  - id: fr-0437
+    lang: fr
+    rank: 8
+    answer: RANCUNE
+    clue: "Ressentiment tenace envers quelqu'un qui nous a bless\xE9"
+    fact: 
+    tiles:
+    - R
+    - A
+    - N
+    - C
+    - U
+    - N
+    - E
+  - id: fr-0438
+    lang: fr
+    rank: 8
+    answer: SCEPTIQUE
+    clue: Qui doute et demande des preuves avant de croire
+    fact: 
+    tiles:
+    - S
+    - C
+    - E
+    - P
+    - T
+    - I
+    - Q
+    - U
+    - E
+  - id: fr-0439
+    lang: fr
+    rank: 8
+    answer: TINTAMARRE
+    clue: "Grand bruit confus et assourdissant fait de sons m\xEAl\xE9s"
+    fact: 
+    tiles:
+    - T
+    - I
+    - N
+    - T
+    - A
+    - M
+    - A
+    - R
+    - R
+    - E
+  - id: fr-0440
+    lang: fr
+    rank: 8
+    answer: UTOPIE
+    clue: "Id\xE9al de soci\xE9t\xE9 parfaite, impossible \xE0 r\xE9aliser"
+    fact: "Ce mot, forg\xE9 \xE0 partir du grec, signifie \xAB en aucun lieu \xBB."
+    tiles:
+    - U
+    - T
+    - O
+    - P
+    - I
+    - E
+  - id: fr-0441
+    lang: fr
+    rank: 8
+    answer: VESTIBULE
+    clue: "Pi\xE8ce d'entr\xE9e d'une maison ou d'un grand \xE9difice"
+    fact: 
+    tiles:
+    - V
+    - E
+    - S
+    - T
+    - I
+    - B
+    - U
+    - L
+    - E
+  - id: fr-0442
+    lang: fr
+    rank: 8
+    answer: ZEPHYR
+    clue: "Vent doux et l\xE9ger qui souffle agr\xE9ablement"
+    fact: "Dans la mythologie grecque, c'\xE9tait le dieu du vent d'ouest."
+    tiles:
+    - Z
+    - E
+    - P
+    - H
+    - Y
+    - R
+  - id: fr-0443
+    lang: fr
+    rank: 8
+    answer: MEANDRE
+    clue: "Courbe sinueuse d\xE9crite par un cours d'eau"
+    fact: 
+    tiles:
+    - M
+    - E
+    - A
+    - N
+    - D
+    - R
+    - E
+  - id: fr-0444
+    lang: fr
+    rank: 8
+    answer: NEFASTE
+    clue: "Qui a des cons\xE9quences funestes, nuisible"
+    fact: 
+    tiles:
+    - N
+    - E
+    - F
+    - A
+    - S
+    - T
+    - E
+  - id: fr-0445
+    lang: fr
+    rank: 8
+    answer: OBSOLETE
+    clue: "Tomb\xE9 en d\xE9su\xE9tude, d\xE9pass\xE9 par le progr\xE8s technique"
+    fact: 
+    tiles:
+    - O
+    - B
+    - S
+    - O
+    - L
+    - E
+    - T
+    - E
+  - id: fr-0446
+    lang: fr
+    rank: 8
+    answer: PARCIMONIE
+    clue: "\xC9conomie extr\xEAme dans l'usage de quelque chose"
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - C
+    - I
+    - M
+    - O
+    - N
+    - I
+    - E
+  - id: fr-0447
+    lang: fr
+    rank: 8
+    answer: PROLIXE
+    clue: Qui s'exprime trop longuement, avec beaucoup trop de mots
+    fact: 
+    tiles:
+    - P
+    - R
+    - O
+    - L
+    - I
+    - X
+    - E
+  - id: fr-0448
+    lang: fr
+    rank: 8
+    answer: RESILIENCE
+    clue: "Capacit\xE9 \xE0 surmonter les chocs et \xE0 se reconstruire"
+    fact: 
+    tiles:
+    - R
+    - E
+    - S
+    - I
+    - L
+    - I
+    - E
+    - N
+    - C
+    - E
+  - id: fr-0449
+    lang: fr
+    rank: 8
+    answer: SPORADIQUE
+    clue: "Qui se produit de fa\xE7on irr\xE9guli\xE8re et isol\xE9e"
+    fact: 
+    tiles:
+    - S
+    - P
+    - O
+    - R
+    - A
+    - D
+    - I
+    - Q
+    - U
+    - E
+  - id: fr-0450
+    lang: fr
+    rank: 8
+    answer: TRUCULENT
+    clue: Haut en couleur, d'un pittoresque savoureux
+    fact: 
+    tiles:
+    - T
+    - R
+    - U
+    - C
+    - U
+    - L
+    - E
+    - N
+    - T
+  - id: fr-0451
+    lang: fr
+    rank: 8
+    answer: UNANIME
+    clue: Qui exprime l'accord de tous, sans aucune exception
+    fact: 
+    tiles:
+    - U
+    - N
+    - A
+    - N
+    - I
+    - M
+    - E
+  - id: fr-0452
+    lang: fr
+    rank: 8
+    answer: VOLUBILE
+    clue: Qui parle beaucoup, vite et avec aisance
+    fact: 
+    tiles:
+    - V
+    - O
+    - L
+    - U
+    - B
+    - I
+    - L
+    - E
+  - id: fr-0453
+    lang: fr
+    rank: 8
+    answer: MARASME
+    clue: "P\xE9riode de stagnation et d'abattement, surtout \xE9conomique"
+    fact: 
+    tiles:
+    - M
+    - A
+    - R
+    - A
+    - S
+    - M
+    - E
+  - id: fr-0454
+    lang: fr
+    rank: 8
+    answer: NONOBSTANT
+    clue: "Vieux mot de liaison signifiant malgr\xE9 ou en d\xE9pit de"
+    fact: 
+    tiles:
+    - N
+    - O
+    - N
+    - O
+    - B
+    - S
+    - T
+    - A
+    - N
+    - T
+  - id: fr-0455
+    lang: fr
+    rank: 8
+    answer: ONIRIQUE
+    clue: "Qui \xE9voque l'univers \xE9trange des songes et des r\xEAves"
+    fact: 
+    tiles:
+    - O
+    - N
+    - I
+    - R
+    - I
+    - Q
+    - U
+    - E
+  - id: fr-0456
+    lang: fr
+    rank: 8
+    answer: PANACEE
+    clue: "Rem\xE8de suppos\xE9 gu\xE9rir tous les maux"
+    fact: "Son nom vient d'une d\xE9esse grecque de la gu\xE9rison."
+    tiles:
+    - P
+    - A
+    - N
+    - A
+    - C
+    - E
+    - E
+  - id: fr-0457
+    lang: fr
+    rank: 8
+    answer: PERFIDIE
+    clue: Trahison sournoise de la confiance d'autrui
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - F
+    - I
+    - D
+    - I
+    - E
+  - id: fr-0458
+    lang: fr
+    rank: 8
+    answer: REDONDANT
+    clue: "Qui r\xE9p\xE8te inutilement la m\xEAme chose"
+    fact: 
+    tiles:
+    - R
+    - E
+    - D
+    - O
+    - N
+    - D
+    - A
+    - N
+    - T
+  - id: fr-0459
+    lang: fr
+    rank: 8
+    answer: SUBTERFUGE
+    clue: "Moyen d\xE9tourn\xE9 pour se tirer d'embarras"
+    fact: 
+    tiles:
+    - S
+    - U
+    - B
+    - T
+    - E
+    - R
+    - F
+    - U
+    - G
+    - E
+  - id: fr-0460
+    lang: fr
+    rank: 8
+    answer: TRUCHEMENT
+    clue: "Interm\xE9diaire par lequel on fait passer quelque chose"
+    fact: 
+    tiles:
+    - T
+    - R
+    - U
+    - C
+    - H
+    - E
+    - M
+    - E
+    - N
+    - T
+  - id: fr-0461
+    lang: fr
+    rank: 8
+    answer: URBANITE
+    clue: "Politesse raffin\xE9e et courtoise dans les mani\xE8res"
+    fact: 
+    tiles:
+    - U
+    - R
+    - B
+    - A
+    - N
+    - I
+    - T
+    - E
+  - id: fr-0462
+    lang: fr
+    rank: 8
+    answer: VINDICATIF
+    clue: "Qui cherche \xE0 se venger des offenses re\xE7ues"
+    fact: 
+    tiles:
+    - V
+    - I
+    - N
+    - D
+    - I
+    - C
+    - A
+    - T
+    - I
+    - F
+  - id: fr-0463
+    lang: fr
+    rank: 8
+    answer: MIRIFIQUE
+    clue: "Merveilleux au point d'en para\xEEtre exag\xE9r\xE9"
+    fact: 
+    tiles:
+    - M
+    - I
+    - R
+    - I
+    - F
+    - I
+    - Q
+    - U
+    - E
+  - id: fr-0464
+    lang: fr
+    rank: 8
+    answer: NEOLOGISME
+    clue: "Mot nouvellement cr\xE9\xE9 dans une langue"
+    fact: 
+    tiles:
+    - N
+    - E
+    - O
+    - L
+    - O
+    - G
+    - I
+    - S
+    - M
+    - E
+  - id: fr-0465
+    lang: fr
+    rank: 8
+    answer: OSTRACISME
+    clue: Exclusion d'une personne par le groupe auquel elle appartient
+    fact: "Dans l'Antiquit\xE9, on votait l'exil en gravant un nom sur un tesson de poterie."
+    tiles:
+    - O
+    - S
+    - T
+    - R
+    - A
+    - C
+    - I
+    - S
+    - M
+    - E
+  - id: fr-0466
+    lang: fr
+    rank: 8
+    answer: PLETHORE
+    clue: "Abondance excessive, quantit\xE9 bien plus grande que n\xE9cessaire"
+    fact: 
+    tiles:
+    - P
+    - L
+    - E
+    - T
+    - H
+    - O
+    - R
+    - E
+  - id: fr-0467
+    lang: fr
+    rank: 8
+    answer: RUTILANT
+    clue: "Qui brille d'un \xE9clat vif et rougeoyant"
+    fact: 
+    tiles:
+    - R
+    - U
+    - T
+    - I
+    - L
+    - A
+    - N
+    - T
+  - id: fr-0468
+    lang: fr
+    rank: 8
+    answer: SOPHISME
+    clue: Raisonnement trompeur qui a l'apparence de la logique
+    fact: 
+    tiles:
+    - S
+    - O
+    - P
+    - H
+    - I
+    - S
+    - M
+    - E
+  - id: fr-0469
+    lang: fr
+    rank: 8
+    answer: TROGLODYTE
+    clue: "Personne qui habite une demeure creus\xE9e dans la roche"
+    fact: 
+    tiles:
+    - T
+    - R
+    - O
+    - G
+    - L
+    - O
+    - D
+    - Y
+    - T
+    - E
+  - id: fr-0470
+    lang: fr
+    rank: 8
+    answer: USURPATEUR
+    clue: Personne qui s'empare d'un pouvoir qui ne lui revient pas
+    fact: 
+    tiles:
+    - U
+    - S
+    - U
+    - R
+    - P
+    - A
+    - T
+    - E
+    - U
+    - R
+  - id: fr-0471
+    lang: fr
+    rank: 8
+    answer: VACUITE
+    clue: "\xC9tat de ce qui est vide, absence de contenu"
+    fact: 
+    tiles:
+    - V
+    - A
+    - C
+    - U
+    - I
+    - T
+    - E
+  - id: fr-0472
+    lang: fr
+    rank: 8
+    answer: MECENAT
+    clue: "Soutien financier apport\xE9 aux arts et \xE0 la culture"
+    fact: 
+    tiles:
+    - M
+    - E
+    - C
+    - E
+    - N
+    - A
+    - T
+  - id: fr-0473
+    lang: fr
+    rank: 8
+    answer: NAVRANT
+    clue: "Qui cause une vive d\xE9ception ou une profonde peine"
+    fact: 
+    tiles:
+    - N
+    - A
+    - V
+    - R
+    - A
+    - N
+    - T
+  - id: fr-0474
+    lang: fr
+    rank: 8
+    answer: OPINIATRE
+    clue: "Obstin\xE9 et tenace dans ses efforts"
+    fact: 
+    tiles:
+    - O
+    - P
+    - I
+    - N
+    - I
+    - A
+    - T
+    - R
+    - E
+  - id: fr-0475
+    lang: fr
+    rank: 8
+    answer: PENITENCE
+    clue: Peine qu'on s'impose pour racheter une faute
+    fact: 
+    tiles:
+    - P
+    - E
+    - N
+    - I
+    - T
+    - E
+    - N
+    - C
+    - E
+  - id: fr-0476
+    lang: fr
+    rank: 8
+    answer: PARADOXE
+    clue: "Affirmation qui semble contraire \xE0 la logique ou au bon sens"
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - A
+    - D
+    - O
+    - X
+    - E
+  - id: fr-0477
+    lang: fr
+    rank: 8
+    answer: SAUGRENU
+    clue: "Bizarre au point d'en para\xEEtre absurde"
+    fact: 
+    tiles:
+    - S
+    - A
+    - U
+    - G
+    - R
+    - E
+    - N
+    - U
+  - id: fr-0478
+    lang: fr
+    rank: 8
+    answer: TAUTOLOGIE
+    clue: "R\xE9p\xE9tition inutile d'une m\xEAme id\xE9e en termes diff\xE9rents"
+    fact: 
+    tiles:
+    - T
+    - A
+    - U
+    - T
+    - O
+    - L
+    - O
+    - G
+    - I
+    - E
+  - id: fr-0479
+    lang: fr
+    rank: 8
+    answer: ZIZANIE
+    clue: "Discorde sem\xE9e entre des personnes qui s'entendaient"
+    fact: 
+    tiles:
+    - Z
+    - I
+    - Z
+    - A
+    - N
+    - I
+    - E
+  - id: fr-0480
+    lang: fr
+    rank: 8
+    answer: QUIETUDE
+    clue: "Tranquillit\xE9 paisible de l'esprit et du corps"
+    fact: 
+    tiles:
+    - Q
+    - U
+    - I
+    - E
+    - T
+    - U
+    - D
     - E

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: WordPack_es
   m_EditorClassIdentifier: Lumi.Data::Lumi.Data.WordPack
   language: es
-  source: es_test_rank1.csv
+  source: es_rank2.csv, es_rank3.csv, es_rank4.csv, es_rank5.csv, es_rank6.csv, es_rank7.csv, es_rank8.csv, es_test_rank1.csv
   words:
   - id: es-0001
     lang: es
@@ -747,3 +747,5885 @@ MonoBehaviour:
     - Z
     - O
     - N
+  - id: es-0061
+    lang: es
+    rank: 2
+    answer: ABEJA
+    clue: Insecto volador que fabrica miel y vive en colmenas
+    fact: Para producir un kilo de miel visitan millones de flores.
+    tiles:
+    - A
+    - B
+    - E
+    - J
+    - A
+  - id: es-0062
+    lang: es
+    rank: 2
+    answer: ABUELO
+    clue: Padre de tu padre o de tu madre
+    fact: 
+    tiles:
+    - A
+    - B
+    - U
+    - E
+    - L
+    - O
+  - id: es-0063
+    lang: es
+    rank: 2
+    answer: ACEITE
+    clue: "L\xEDquido graso que se usa para fre\xEDr y ali\xF1ar ensaladas"
+    fact: 
+    tiles:
+    - A
+    - C
+    - E
+    - I
+    - T
+    - E
+  - id: es-0064
+    lang: es
+    rank: 2
+    answer: AJO
+    clue: Bulbo de olor fuerte formado por dientes blancos
+    fact: 
+    tiles:
+    - A
+    - J
+    - O
+  - id: es-0065
+    lang: es
+    rank: 2
+    answer: ALMOHADA
+    clue: "Coj\xEDn blando donde apoyamos la cabeza para dormir"
+    fact: 
+    tiles:
+    - A
+    - L
+    - M
+    - O
+    - H
+    - A
+    - D
+    - A
+  - id: es-0066
+    lang: es
+    rank: 2
+    answer: AMIGO
+    clue: "Persona con la que compartes cari\xF1o, juegos y confianza"
+    fact: 
+    tiles:
+    - A
+    - M
+    - I
+    - G
+    - O
+  - id: es-0067
+    lang: es
+    rank: 2
+    answer: ANILLO
+    clue: "Aro peque\xF1o que se lleva en un dedo como adorno"
+    fact: 
+    tiles:
+    - A
+    - N
+    - I
+    - L
+    - L
+    - O
+  - id: es-0068
+    lang: es
+    rank: 2
+    answer: ARENA
+    clue: Granos diminutos que cubren la playa y el desierto
+    fact: 
+    tiles:
+    - A
+    - R
+    - E
+    - N
+    - A
+  - id: es-0069
+    lang: es
+    rank: 2
+    answer: AZUCAR
+    clue: "Polvo blanco y dulce que se a\xF1ade al caf\xE9"
+    fact: 
+    tiles:
+    - A
+    - Z
+    - U
+    - C
+    - A
+    - R
+  - id: es-0070
+    lang: es
+    rank: 2
+    answer: "BA\xD1O"
+    clue: "Habitaci\xF3n de la casa con lavabo, ducha e inodoro"
+    fact: 
+    tiles:
+    - B
+    - A
+    - "\xD1"
+    - O
+  - id: es-0071
+    lang: es
+    rank: 2
+    answer: BESO
+    clue: "Gesto de cari\xF1o que se da apoyando los labios"
+    fact: 
+    tiles:
+    - B
+    - E
+    - S
+    - O
+  - id: es-0072
+    lang: es
+    rank: 2
+    answer: BOCA
+    clue: Parte de la cara por donde comemos y hablamos
+    fact: 
+    tiles:
+    - B
+    - O
+    - C
+    - A
+  - id: es-0073
+    lang: es
+    rank: 2
+    answer: BOLSA
+    clue: "Saco de pl\xE1stico o tela para llevar la compra"
+    fact: 
+    tiles:
+    - B
+    - O
+    - L
+    - S
+    - A
+  - id: es-0074
+    lang: es
+    rank: 2
+    answer: BOTELLA
+    clue: "Recipiente de cuello estrecho para guardar agua u otros l\xEDquidos"
+    fact: 
+    tiles:
+    - B
+    - O
+    - T
+    - E
+    - L
+    - L
+    - A
+  - id: es-0075
+    lang: es
+    rank: 2
+    answer: BRAZO
+    clue: Extremidad que va del hombro hasta la mano
+    fact: 
+    tiles:
+    - B
+    - R
+    - A
+    - Z
+    - O
+  - id: es-0076
+    lang: es
+    rank: 2
+    answer: BURRO
+    clue: "Animal parecido al caballo, m\xE1s peque\xF1o y de orejas largas"
+    fact: "Su rebuzno puede o\xEDrse a varios kil\xF3metros de distancia."
+    tiles:
+    - B
+    - U
+    - R
+    - R
+    - O
+  - id: es-0077
+    lang: es
+    rank: 2
+    answer: CAFE
+    clue: "Bebida oscura y caliente que muchos toman por la ma\xF1ana"
+    fact: 
+    tiles:
+    - C
+    - A
+    - F
+    - E
+  - id: es-0078
+    lang: es
+    rank: 2
+    answer: CALLE
+    clue: "V\xEDa de una ciudad con casas y aceras a los lados"
+    fact: 
+    tiles:
+    - C
+    - A
+    - L
+    - L
+    - E
+  - id: es-0079
+    lang: es
+    rank: 2
+    answer: CAMION
+    clue: "Veh\xEDculo grande que transporta mercanc\xEDas por carretera"
+    fact: 
+    tiles:
+    - C
+    - A
+    - M
+    - I
+    - O
+    - N
+  - id: es-0080
+    lang: es
+    rank: 2
+    answer: CARTA
+    clue: "Mensaje escrito en papel que se env\xEDa dentro de un sobre"
+    fact: 
+    tiles:
+    - C
+    - A
+    - R
+    - T
+    - A
+  - id: es-0081
+    lang: es
+    rank: 2
+    answer: CEBOLLA
+    clue: Hortaliza de capas que hace llorar al cortarla
+    fact: 
+    tiles:
+    - C
+    - E
+    - B
+    - O
+    - L
+    - L
+    - A
+  - id: es-0082
+    lang: es
+    rank: 2
+    answer: CERDO
+    clue: Animal de granja rosado con hocico y cola rizada
+    fact: Aunque tienen fama de sucios, se revuelcan en el barro para refrescarse.
+    tiles:
+    - C
+    - E
+    - R
+    - D
+    - O
+  - id: es-0083
+    lang: es
+    rank: 2
+    answer: COCHE
+    clue: "Veh\xEDculo de cuatro ruedas para viajar por carretera"
+    fact: 
+    tiles:
+    - C
+    - O
+    - C
+    - H
+    - E
+  - id: es-0084
+    lang: es
+    rank: 2
+    answer: COCINA
+    clue: Lugar de la casa donde se preparan las comidas
+    fact: 
+    tiles:
+    - C
+    - O
+    - C
+    - I
+    - N
+    - A
+  - id: es-0085
+    lang: es
+    rank: 2
+    answer: CUCHILLO
+    clue: Utensilio con hoja afilada para cortar alimentos
+    fact: 
+    tiles:
+    - C
+    - U
+    - C
+    - H
+    - I
+    - L
+    - L
+    - O
+  - id: es-0086
+    lang: es
+    rank: 2
+    answer: DEDO
+    clue: Cada una de las cinco partes en que termina la mano
+    fact: 
+    tiles:
+    - D
+    - E
+    - D
+    - O
+  - id: es-0087
+    lang: es
+    rank: 2
+    answer: DIENTE
+    clue: Pieza dura y blanca de la boca que sirve para morder
+    fact: 
+    tiles:
+    - D
+    - I
+    - E
+    - N
+    - T
+    - E
+  - id: es-0088
+    lang: es
+    rank: 2
+    answer: DINERO
+    clue: Monedas y billetes con los que se compran cosas
+    fact: 
+    tiles:
+    - D
+    - I
+    - N
+    - E
+    - R
+    - O
+  - id: es-0089
+    lang: es
+    rank: 2
+    answer: DUCHA
+    clue: Chorro de agua que cae desde arriba para lavarse el cuerpo
+    fact: 
+    tiles:
+    - D
+    - U
+    - C
+    - H
+    - A
+  - id: es-0090
+    lang: es
+    rank: 2
+    answer: ELEFANTE
+    clue: Animal enorme y gris con trompa y grandes orejas
+    fact: "Es el animal terrestre m\xE1s grande del planeta."
+    tiles:
+    - E
+    - L
+    - E
+    - F
+    - A
+    - N
+    - T
+    - E
+  - id: es-0091
+    lang: es
+    rank: 2
+    answer: ESPEJO
+    clue: Superficie brillante que refleja tu imagen
+    fact: 
+    tiles:
+    - E
+    - S
+    - P
+    - E
+    - J
+    - O
+  - id: es-0092
+    lang: es
+    rank: 2
+    answer: FUEGO
+    clue: Llamas que dan luz y calor al quemar algo
+    fact: 
+    tiles:
+    - F
+    - U
+    - E
+    - G
+    - O
+  - id: es-0093
+    lang: es
+    rank: 2
+    answer: FOCA
+    clue: "Mam\xEDfero marino de piel lisa que se arrastra por el hielo"
+    fact: 
+    tiles:
+    - F
+    - O
+    - C
+    - A
+  - id: es-0094
+    lang: es
+    rank: 2
+    answer: GALLETA
+    clue: "Dulce peque\xF1o, plano y crujiente hecho al horno"
+    fact: 
+    tiles:
+    - G
+    - A
+    - L
+    - L
+    - E
+    - T
+    - A
+  - id: es-0095
+    lang: es
+    rank: 2
+    answer: GALLINA
+    clue: Ave de corral que pone huevos y cacarea
+    fact: 
+    tiles:
+    - G
+    - A
+    - L
+    - L
+    - I
+    - N
+    - A
+  - id: es-0096
+    lang: es
+    rank: 2
+    answer: GORRO
+    clue: "Prenda que cubre la cabeza para protegerla del fr\xEDo"
+    fact: 
+    tiles:
+    - G
+    - O
+    - R
+    - R
+    - O
+  - id: es-0097
+    lang: es
+    rank: 2
+    answer: GUITARRA
+    clue: Instrumento de seis cuerdas que se toca con los dedos
+    fact: 
+    tiles:
+    - G
+    - U
+    - I
+    - T
+    - A
+    - R
+    - R
+    - A
+  - id: es-0098
+    lang: es
+    rank: 2
+    answer: HIELO
+    clue: "Agua que se ha vuelto s\xF3lida por el fr\xEDo"
+    fact: "El agua s\xF3lida flota porque es menos densa que la l\xEDquida."
+    tiles:
+    - H
+    - I
+    - E
+    - L
+    - O
+  - id: es-0099
+    lang: es
+    rank: 2
+    answer: HORMIGA
+    clue: "Insecto peque\xF1o que vive en colonias muy organizadas"
+    fact: Algunas especies pueden cargar decenas de veces su propio peso.
+    tiles:
+    - H
+    - O
+    - R
+    - M
+    - I
+    - G
+    - A
+  - id: es-0100
+    lang: es
+    rank: 2
+    answer: HOJA
+    clue: Parte verde y plana que crece en las ramas
+    fact: 
+    tiles:
+    - H
+    - O
+    - J
+    - A
+  - id: es-0101
+    lang: es
+    rank: 2
+    answer: HUESO
+    clue: Pieza dura que forma el esqueleto del cuerpo
+    fact: Un adulto tiene 206 piezas en su esqueleto.
+    tiles:
+    - H
+    - U
+    - E
+    - S
+    - O
+  - id: es-0102
+    lang: es
+    rank: 2
+    answer: HELADO
+    clue: "Postre fr\xEDo y cremoso que se come en verano"
+    fact: 
+    tiles:
+    - H
+    - E
+    - L
+    - A
+    - D
+    - O
+  - id: es-0103
+    lang: es
+    rank: 2
+    answer: ISLA
+    clue: "Porci\xF3n de tierra rodeada de agua por todas partes"
+    fact: 
+    tiles:
+    - I
+    - S
+    - L
+    - A
+  - id: es-0104
+    lang: es
+    rank: 2
+    answer: JABON
+    clue: Producto que hace espuma y sirve para lavarse las manos
+    fact: 
+    tiles:
+    - J
+    - A
+    - B
+    - O
+    - N
+  - id: es-0105
+    lang: es
+    rank: 2
+    answer: JIRAFA
+    clue: "Animal africano con el cuello m\xE1s largo de todos"
+    fact: "Tiene en el cuello las mismas siete v\xE9rtebras que una persona."
+    tiles:
+    - J
+    - I
+    - R
+    - A
+    - F
+    - A
+  - id: es-0106
+    lang: es
+    rank: 2
+    answer: JUGUETE
+    clue: "Objeto con el que los ni\xF1os se divierten"
+    fact: 
+    tiles:
+    - J
+    - U
+    - G
+    - U
+    - E
+    - T
+    - E
+  - id: es-0107
+    lang: es
+    rank: 2
+    answer: LAPIZ
+    clue: Barra de madera con mina para escribir o dibujar
+    fact: 
+    tiles:
+    - L
+    - A
+    - P
+    - I
+    - Z
+  - id: es-0108
+    lang: es
+    rank: 2
+    answer: LECHUGA
+    clue: Verdura de hojas verdes que se usa en ensaladas
+    fact: 
+    tiles:
+    - L
+    - E
+    - C
+    - H
+    - U
+    - G
+    - A
+  - id: es-0109
+    lang: es
+    rank: 2
+    answer: LEON
+    clue: Gran felino de melena conocido como rey de la selva
+    fact: 
+    tiles:
+    - L
+    - E
+    - O
+    - N
+  - id: es-0110
+    lang: es
+    rank: 2
+    answer: LIMON
+    clue: "Fruta amarilla de sabor muy \xE1cido"
+    fact: 
+    tiles:
+    - L
+    - I
+    - M
+    - O
+    - N
+  - id: es-0111
+    lang: es
+    rank: 2
+    answer: LOBO
+    clue: "Animal salvaje parecido a un perro que a\xFAlla de noche"
+    fact: 
+    tiles:
+    - L
+    - O
+    - B
+    - O
+  - id: es-0112
+    lang: es
+    rank: 2
+    answer: LAGO
+    clue: Gran masa de agua dulce rodeada de tierra
+    fact: 
+    tiles:
+    - L
+    - A
+    - G
+    - O
+  - id: es-0113
+    lang: es
+    rank: 2
+    answer: LENGUA
+    clue: "\xD3rgano de la boca que nos permite saborear"
+    fact: 
+    tiles:
+    - L
+    - E
+    - N
+    - G
+    - U
+    - A
+  - id: es-0114
+    lang: es
+    rank: 2
+    answer: FALDA
+    clue: Prenda que cuelga desde la cintura y cubre las piernas
+    fact: 
+    tiles:
+    - F
+    - A
+    - L
+    - D
+    - A
+  - id: es-0115
+    lang: es
+    rank: 2
+    answer: BOTA
+    clue: Calzado que cubre el pie y parte de la pierna
+    fact: 
+    tiles:
+    - B
+    - O
+    - T
+    - A
+  - id: es-0116
+    lang: es
+    rank: 2
+    answer: FRUTA
+    clue: "Alimento dulce que dan los \xE1rboles, como la pera"
+    fact: 
+    tiles:
+    - F
+    - R
+    - U
+    - T
+    - A
+  - id: es-0117
+    lang: es
+    rank: 2
+    answer: GORDO
+    clue: Que tiene mucho peso o volumen, lo contrario de flaco
+    fact: 
+    tiles:
+    - G
+    - O
+    - R
+    - D
+    - O
+  - id: es-0118
+    lang: es
+    rank: 2
+    answer: ALTO
+    clue: De gran estatura, lo contrario de bajo
+    fact: 
+    tiles:
+    - A
+    - L
+    - T
+    - O
+  - id: es-0119
+    lang: es
+    rank: 2
+    answer: CIRCO
+    clue: "Espect\xE1culo en una carpa con payasos y acr\xF3batas"
+    fact: 
+    tiles:
+    - C
+    - I
+    - R
+    - C
+    - O
+  - id: es-0120
+    lang: es
+    rank: 2
+    answer: DULCE
+    clue: "Sabor que tienen el az\xFAcar y la miel"
+    fact: 
+    tiles:
+    - D
+    - U
+    - L
+    - C
+    - E
+  - id: es-0121
+    lang: es
+    rank: 3
+    answer: ALFOMBRA
+    clue: "Tejido grueso que cubre el suelo de una habitaci\xF3n"
+    fact: 
+    tiles:
+    - A
+    - L
+    - F
+    - O
+    - M
+    - B
+    - R
+    - A
+  - id: es-0122
+    lang: es
+    rank: 3
+    answer: ARDILLA
+    clue: "Roedor de cola peluda que trepa \xE1rboles y guarda nueces"
+    fact: "Olvida d\xF3nde enterr\xF3 muchas semillas, y as\xED ayuda a plantar \xE1rboles."
+    tiles:
+    - A
+    - R
+    - D
+    - I
+    - L
+    - L
+    - A
+  - id: es-0123
+    lang: es
+    rank: 3
+    answer: ALMUERZO
+    clue: "Comida que se toma a mediod\xEDa"
+    fact: 
+    tiles:
+    - A
+    - L
+    - M
+    - U
+    - E
+    - R
+    - Z
+    - O
+  - id: es-0124
+    lang: es
+    rank: 3
+    answer: AUTOBUS
+    clue: "Veh\xEDculo largo que lleva a muchos pasajeros por la ciudad"
+    fact: 
+    tiles:
+    - A
+    - U
+    - T
+    - O
+    - B
+    - U
+    - S
+  - id: es-0125
+    lang: es
+    rank: 3
+    answer: BALLENA
+    clue: "Enorme mam\xEDfero marino que expulsa agua por un orificio"
+    fact: "La azul es el animal m\xE1s grande que ha existido jam\xE1s."
+    tiles:
+    - B
+    - A
+    - L
+    - L
+    - E
+    - N
+    - A
+  - id: es-0126
+    lang: es
+    rank: 3
+    answer: BANDERA
+    clue: "Tela de colores que representa a un pa\xEDs"
+    fact: 
+    tiles:
+    - B
+    - A
+    - N
+    - D
+    - E
+    - R
+    - A
+  - id: es-0127
+    lang: es
+    rank: 3
+    answer: BOLIGRAFO
+    clue: "Utensilio con tinta y una peque\xF1a esfera en la punta para escribir"
+    fact: 
+    tiles:
+    - B
+    - O
+    - L
+    - I
+    - G
+    - R
+    - A
+    - F
+    - O
+  - id: es-0128
+    lang: es
+    rank: 3
+    answer: BUFANDA
+    clue: Prenda larga que se enrolla al cuello en invierno
+    fact: 
+    tiles:
+    - B
+    - U
+    - F
+    - A
+    - N
+    - D
+    - A
+  - id: es-0129
+    lang: es
+    rank: 3
+    answer: BOSQUE
+    clue: "Terreno extenso cubierto de muchos \xE1rboles"
+    fact: 
+    tiles:
+    - B
+    - O
+    - S
+    - Q
+    - U
+    - E
+  - id: es-0130
+    lang: es
+    rank: 3
+    answer: CALCETIN
+    clue: Prenda que cubre el pie dentro del zapato
+    fact: 
+    tiles:
+    - C
+    - A
+    - L
+    - C
+    - E
+    - T
+    - I
+    - N
+  - id: es-0131
+    lang: es
+    rank: 3
+    answer: CAMELLO
+    clue: Animal del desierto con dos jorobas en la espalda
+    fact: Sus jorobas guardan grasa, no agua.
+    tiles:
+    - C
+    - A
+    - M
+    - E
+    - L
+    - L
+    - O
+  - id: es-0132
+    lang: es
+    rank: 3
+    answer: CANGREJO
+    clue: "Crust\xE1ceo con pinzas que camina de lado"
+    fact: 
+    tiles:
+    - C
+    - A
+    - N
+    - G
+    - R
+    - E
+    - J
+    - O
+  - id: es-0133
+    lang: es
+    rank: 3
+    answer: CARACOL
+    clue: Animal lento y viscoso que lleva su casa a cuestas
+    fact: 
+    tiles:
+    - C
+    - A
+    - R
+    - A
+    - C
+    - O
+    - L
+  - id: es-0134
+    lang: es
+    rank: 3
+    answer: CASTILLO
+    clue: Fortaleza antigua con torres y murallas
+    fact: 
+    tiles:
+    - C
+    - A
+    - S
+    - T
+    - I
+    - L
+    - L
+    - O
+  - id: es-0135
+    lang: es
+    rank: 3
+    answer: CEREZA
+    clue: "Fruta peque\xF1a, roja y redonda que crece en pares"
+    fact: 
+    tiles:
+    - C
+    - E
+    - R
+    - E
+    - Z
+    - A
+  - id: es-0136
+    lang: es
+    rank: 3
+    answer: CINTURON
+    clue: "Tira que sujeta el pantal\xF3n a la altura de la cadera"
+    fact: 
+    tiles:
+    - C
+    - I
+    - N
+    - T
+    - U
+    - R
+    - O
+    - N
+  - id: es-0137
+    lang: es
+    rank: 3
+    answer: COHETE
+    clue: Nave que despega hacia el espacio expulsando fuego
+    fact: 
+    tiles:
+    - C
+    - O
+    - H
+    - E
+    - T
+    - E
+  - id: es-0138
+    lang: es
+    rank: 3
+    answer: COLLAR
+    clue: Adorno que se lleva alrededor del cuello
+    fact: 
+    tiles:
+    - C
+    - O
+    - L
+    - L
+    - A
+    - R
+  - id: es-0139
+    lang: es
+    rank: 3
+    answer: CORBATA
+    clue: Tira de tela que se anuda bajo el cuello de la camisa
+    fact: 
+    tiles:
+    - C
+    - O
+    - R
+    - B
+    - A
+    - T
+    - A
+  - id: es-0140
+    lang: es
+    rank: 3
+    answer: CUADERNO
+    clue: Libreta de hojas cosidas o con espiral para tomar apuntes
+    fact: 
+    tiles:
+    - C
+    - U
+    - A
+    - D
+    - E
+    - R
+    - N
+    - O
+  - id: es-0141
+    lang: es
+    rank: 3
+    answer: CUEVA
+    clue: "Hueco natural y oscuro dentro de una roca o monta\xF1a"
+    fact: 
+    tiles:
+    - C
+    - U
+    - E
+    - V
+    - A
+  - id: es-0142
+    lang: es
+    rank: 3
+    answer: DELFIN
+    clue: "Mam\xEDfero marino juguet\xF3n e inteligente que salta entre las olas"
+    fact: Duermen con medio cerebro despierto para seguir respirando.
+    tiles:
+    - D
+    - E
+    - L
+    - F
+    - I
+    - N
+  - id: es-0143
+    lang: es
+    rank: 3
+    answer: DESIERTO
+    clue: Lugar muy seco donde casi nunca llueve
+    fact: 
+    tiles:
+    - D
+    - E
+    - S
+    - I
+    - E
+    - R
+    - T
+    - O
+  - id: es-0144
+    lang: es
+    rank: 3
+    answer: DRAGON
+    clue: Criatura de leyenda con alas que escupe fuego
+    fact: 
+    tiles:
+    - D
+    - R
+    - A
+    - G
+    - O
+    - N
+  - id: es-0145
+    lang: es
+    rank: 3
+    answer: ENFERMERA
+    clue: Profesional sanitaria que cuida a los pacientes en el hospital
+    fact: 
+    tiles:
+    - E
+    - N
+    - F
+    - E
+    - R
+    - M
+    - E
+    - R
+    - A
+  - id: es-0146
+    lang: es
+    rank: 3
+    answer: ESCALERA
+    clue: "Serie de pelda\xF1os para subir o bajar"
+    fact: 
+    tiles:
+    - E
+    - S
+    - C
+    - A
+    - L
+    - E
+    - R
+    - A
+  - id: es-0147
+    lang: es
+    rank: 3
+    answer: ESPADA
+    clue: "Arma de hoja larga y afilada con empu\xF1adura"
+    fact: 
+    tiles:
+    - E
+    - S
+    - P
+    - A
+    - D
+    - A
+  - id: es-0148
+    lang: es
+    rank: 3
+    answer: ESPONJA
+    clue: Objeto blando y poroso que absorbe agua
+    fact: 
+    tiles:
+    - E
+    - S
+    - P
+    - O
+    - N
+    - J
+    - A
+  - id: es-0149
+    lang: es
+    rank: 3
+    answer: FANTASMA
+    clue: "Esp\xEDritu de un difunto que, seg\xFAn los cuentos, asusta"
+    fact: 
+    tiles:
+    - F
+    - A
+    - N
+    - T
+    - A
+    - S
+    - M
+    - A
+  - id: es-0150
+    lang: es
+    rank: 3
+    answer: GAFAS
+    clue: Lentes con montura que ayudan a ver mejor
+    fact: 
+    tiles:
+    - G
+    - A
+    - F
+    - A
+    - S
+  - id: es-0151
+    lang: es
+    rank: 3
+    answer: GUANTE
+    clue: Prenda que cubre la mano y cada dedo
+    fact: 
+    tiles:
+    - G
+    - U
+    - A
+    - N
+    - T
+    - E
+  - id: es-0152
+    lang: es
+    rank: 3
+    answer: GUSANO
+    clue: Animal blando y alargado sin patas que vive bajo tierra
+    fact: 
+    tiles:
+    - G
+    - U
+    - S
+    - A
+    - N
+    - O
+  - id: es-0153
+    lang: es
+    rank: 3
+    answer: HARINA
+    clue: Polvo que se obtiene al moler trigo y sirve para hacer pan
+    fact: 
+    tiles:
+    - H
+    - A
+    - R
+    - I
+    - N
+    - A
+  - id: es-0154
+    lang: es
+    rank: 3
+    answer: HERMANO
+    clue: "Hijo de los mismos padres que t\xFA"
+    fact: 
+    tiles:
+    - H
+    - E
+    - R
+    - M
+    - A
+    - N
+    - O
+  - id: es-0155
+    lang: es
+    rank: 3
+    answer: HOSPITAL
+    clue: Edificio donde se atiende y cura a los enfermos
+    fact: 
+    tiles:
+    - H
+    - O
+    - S
+    - P
+    - I
+    - T
+    - A
+    - L
+  - id: es-0156
+    lang: es
+    rank: 3
+    answer: HUERTO
+    clue: "Terreno peque\xF1o donde se cultivan verduras y hortalizas"
+    fact: 
+    tiles:
+    - H
+    - U
+    - E
+    - R
+    - T
+    - O
+  - id: es-0157
+    lang: es
+    rank: 3
+    answer: IGLESIA
+    clue: "Templo cristiano donde se re\xFAnen los fieles"
+    fact: 
+    tiles:
+    - I
+    - G
+    - L
+    - E
+    - S
+    - I
+    - A
+  - id: es-0158
+    lang: es
+    rank: 3
+    answer: IMAN
+    clue: "Pieza met\xE1lica que atrae el hierro y se pega a la nevera"
+    fact: 
+    tiles:
+    - I
+    - M
+    - A
+    - N
+  - id: es-0159
+    lang: es
+    rank: 3
+    answer: INVIERNO
+    clue: "Estaci\xF3n m\xE1s fr\xEDa del a\xF1o, cuando a veces nieva"
+    fact: 
+    tiles:
+    - I
+    - N
+    - V
+    - I
+    - E
+    - R
+    - N
+    - O
+  - id: es-0160
+    lang: es
+    rank: 3
+    answer: JAULA
+    clue: "Caja con barrotes para encerrar p\xE1jaros u otros animales"
+    fact: 
+    tiles:
+    - J
+    - A
+    - U
+    - L
+    - A
+  - id: es-0161
+    lang: es
+    rank: 3
+    answer: JUEVES
+    clue: "D\xEDa de la semana que va despu\xE9s del mi\xE9rcoles"
+    fact: 
+    tiles:
+    - J
+    - U
+    - E
+    - V
+    - E
+    - S
+  - id: es-0162
+    lang: es
+    rank: 3
+    answer: KOALA
+    clue: "Marsupial que pasa el d\xEDa abrazado a un eucalipto"
+    fact: "Duerme hasta veinte horas al d\xEDa."
+    tiles:
+    - K
+    - O
+    - A
+    - L
+    - A
+  - id: es-0163
+    lang: es
+    rank: 3
+    answer: LADRILLO
+    clue: Bloque rojizo de arcilla cocida para levantar paredes
+    fact: 
+    tiles:
+    - L
+    - A
+    - D
+    - R
+    - I
+    - L
+    - L
+    - O
+  - id: es-0164
+    lang: es
+    rank: 3
+    answer: LAMPARA
+    clue: "Aparato que da luz en una habitaci\xF3n"
+    fact: 
+    tiles:
+    - L
+    - A
+    - M
+    - P
+    - A
+    - R
+    - A
+  - id: es-0165
+    lang: es
+    rank: 3
+    answer: LECHUZA
+    clue: "Ave nocturna de cara blanca con forma de coraz\xF3n"
+    fact: 
+    tiles:
+    - L
+    - E
+    - C
+    - H
+    - U
+    - Z
+    - A
+  - id: es-0166
+    lang: es
+    rank: 3
+    answer: LAVADORA
+    clue: "Electrodom\xE9stico que deja limpia la ropa sucia con agua y jab\xF3n"
+    fact: 
+    tiles:
+    - L
+    - A
+    - V
+    - A
+    - D
+    - O
+    - R
+    - A
+  - id: es-0167
+    lang: es
+    rank: 3
+    answer: LORO
+    clue: Ave de colores vivos capaz de imitar palabras
+    fact: 
+    tiles:
+    - L
+    - O
+    - R
+    - O
+  - id: es-0168
+    lang: es
+    rank: 3
+    answer: LUCIERNAGA
+    clue: Insecto que brilla en la oscuridad de las noches de verano
+    fact: 
+    tiles:
+    - L
+    - U
+    - C
+    - I
+    - E
+    - R
+    - N
+    - A
+    - G
+    - A
+  - id: es-0169
+    lang: es
+    rank: 3
+    answer: GRANJA
+    clue: "Finca en el campo donde se cr\xEDan animales"
+    fact: 
+    tiles:
+    - G
+    - R
+    - A
+    - N
+    - J
+    - A
+  - id: es-0170
+    lang: es
+    rank: 3
+    answer: GAVIOTA
+    clue: Ave marina blanca y gris que chilla en el puerto
+    fact: 
+    tiles:
+    - G
+    - A
+    - V
+    - I
+    - O
+    - T
+    - A
+  - id: es-0171
+    lang: es
+    rank: 3
+    answer: CIRUELA
+    clue: Fruta redonda de piel morada o amarilla y hueso grande
+    fact: 
+    tiles:
+    - C
+    - I
+    - R
+    - U
+    - E
+    - L
+    - A
+  - id: es-0172
+    lang: es
+    rank: 3
+    answer: BALCON
+    clue: Plataforma con barandilla que sale de una ventana
+    fact: 
+    tiles:
+    - B
+    - A
+    - L
+    - C
+    - O
+    - N
+  - id: es-0173
+    lang: es
+    rank: 3
+    answer: AGUILA
+    clue: Ave rapaz de vista aguda que vuela muy alto
+    fact: 
+    tiles:
+    - A
+    - G
+    - U
+    - I
+    - L
+    - A
+  - id: es-0174
+    lang: es
+    rank: 3
+    answer: ABRIGO
+    clue: "Prenda gruesa que se pone encima de la ropa para no pasar fr\xEDo"
+    fact: 
+    tiles:
+    - A
+    - B
+    - R
+    - I
+    - G
+    - O
+  - id: es-0175
+    lang: es
+    rank: 3
+    answer: ANTENA
+    clue: "Varilla que capta se\xF1ales de radio o televisi\xF3n"
+    fact: 
+    tiles:
+    - A
+    - N
+    - T
+    - E
+    - N
+    - A
+  - id: es-0176
+    lang: es
+    rank: 3
+    answer: ALMENDRA
+    clue: "Fruto seco ovalado de c\xE1scara dura"
+    fact: 
+    tiles:
+    - A
+    - L
+    - M
+    - E
+    - N
+    - D
+    - R
+    - A
+  - id: es-0177
+    lang: es
+    rank: 3
+    answer: ACERA
+    clue: Orilla elevada de la calle por donde andan los peatones
+    fact: 
+    tiles:
+    - A
+    - C
+    - E
+    - R
+    - A
+  - id: es-0178
+    lang: es
+    rank: 3
+    answer: BIGOTE
+    clue: Pelo que crece sobre el labio superior
+    fact: 
+    tiles:
+    - B
+    - I
+    - G
+    - O
+    - T
+    - E
+  - id: es-0179
+    lang: es
+    rank: 3
+    answer: CEPILLO
+    clue: Utensilio con cerdas para peinar o limpiar
+    fact: 
+    tiles:
+    - C
+    - E
+    - P
+    - I
+    - L
+    - L
+    - O
+  - id: es-0180
+    lang: es
+    rank: 3
+    answer: DUENDE
+    clue: "Ser fant\xE1stico peque\xF1o y travieso de los cuentos"
+    fact: 
+    tiles:
+    - D
+    - U
+    - E
+    - N
+    - D
+    - E
+  - id: es-0181
+    lang: es
+    rank: 4
+    answer: ABANICO
+    clue: Objeto plegable que se agita con la mano para darse aire
+    fact: 
+    tiles:
+    - A
+    - B
+    - A
+    - N
+    - I
+    - C
+    - O
+  - id: es-0182
+    lang: es
+    rank: 4
+    answer: ACUARIO
+    clue: "Dep\xF3sito de cristal con agua donde viven peces"
+    fact: 
+    tiles:
+    - A
+    - C
+    - U
+    - A
+    - R
+    - I
+    - O
+  - id: es-0183
+    lang: es
+    rank: 4
+    answer: ADUANA
+    clue: "Oficina de frontera que controla lo que entra en un pa\xEDs"
+    fact: 
+    tiles:
+    - A
+    - D
+    - U
+    - A
+    - N
+    - A
+  - id: es-0184
+    lang: es
+    rank: 4
+    answer: AJEDREZ
+    clue: Juego de tablero con reyes, alfiles y peones
+    fact: El tablero tiene 64 casillas.
+    tiles:
+    - A
+    - J
+    - E
+    - D
+    - R
+    - E
+    - Z
+  - id: es-0185
+    lang: es
+    rank: 4
+    answer: "ALBA\xD1IL"
+    clue: Obrero que construye muros con ladrillos y cemento
+    fact: 
+    tiles:
+    - A
+    - L
+    - B
+    - A
+    - "\xD1"
+    - I
+    - L
+  - id: es-0186
+    lang: es
+    rank: 4
+    answer: ALCALDE
+    clue: Persona elegida para gobernar un municipio
+    fact: 
+    tiles:
+    - A
+    - L
+    - C
+    - A
+    - L
+    - D
+    - E
+  - id: es-0187
+    lang: es
+    rank: 4
+    answer: ALFILER
+    clue: Clavo fino de metal que sujeta telas al coser
+    fact: 
+    tiles:
+    - A
+    - L
+    - F
+    - I
+    - L
+    - E
+    - R
+  - id: es-0188
+    lang: es
+    rank: 4
+    answer: ANCLA
+    clue: Pieza pesada de hierro que mantiene quieto un barco
+    fact: 
+    tiles:
+    - A
+    - N
+    - C
+    - L
+    - A
+  - id: es-0189
+    lang: es
+    rank: 4
+    answer: ANTORCHA
+    clue: Palo con fuego en un extremo para alumbrar
+    fact: 
+    tiles:
+    - A
+    - N
+    - T
+    - O
+    - R
+    - C
+    - H
+    - A
+  - id: es-0190
+    lang: es
+    rank: 4
+    answer: ARCOIRIS
+    clue: Franja curva de siete colores que aparece en el cielo tras la lluvia
+    fact: Se forma cuando la luz del sol se descompone en las gotas de agua.
+    tiles:
+    - A
+    - R
+    - C
+    - O
+    - I
+    - R
+    - I
+    - S
+  - id: es-0191
+    lang: es
+    rank: 4
+    answer: ARQUERO
+    clue: Persona que dispara flechas con un arco
+    fact: 
+    tiles:
+    - A
+    - R
+    - Q
+    - U
+    - E
+    - R
+    - O
+  - id: es-0192
+    lang: es
+    rank: 4
+    answer: ASTRONAUTA
+    clue: Persona que viaja al espacio en una nave
+    fact: 
+    tiles:
+    - A
+    - S
+    - T
+    - R
+    - O
+    - N
+    - A
+    - U
+    - T
+    - A
+  - id: es-0193
+    lang: es
+    rank: 4
+    answer: BAHIA
+    clue: Entrada del mar en la costa, protegida del oleaje
+    fact: 
+    tiles:
+    - B
+    - A
+    - H
+    - I
+    - A
+  - id: es-0194
+    lang: es
+    rank: 4
+    answer: BALANZA
+    clue: Instrumento que sirve para pesar cosas
+    fact: 
+    tiles:
+    - B
+    - A
+    - L
+    - A
+    - N
+    - Z
+    - A
+  - id: es-0195
+    lang: es
+    rank: 4
+    answer: BRUJULA
+    clue: "Instrumento con aguja que siempre se\xF1ala el norte"
+    fact: 
+    tiles:
+    - B
+    - R
+    - U
+    - J
+    - U
+    - L
+    - A
+  - id: es-0196
+    lang: es
+    rank: 4
+    answer: BUZON
+    clue: Caja donde se depositan o reciben las cartas
+    fact: 
+    tiles:
+    - B
+    - U
+    - Z
+    - O
+    - N
+  - id: es-0197
+    lang: es
+    rank: 4
+    answer: CALENDARIO
+    clue: "Hoja o cuadernillo con los d\xEDas, semanas y meses del a\xF1o"
+    fact: 
+    tiles:
+    - C
+    - A
+    - L
+    - E
+    - N
+    - D
+    - A
+    - R
+    - I
+    - O
+  - id: es-0198
+    lang: es
+    rank: 4
+    answer: CANDADO
+    clue: "Cerradura port\xE1til con un arco de metal"
+    fact: 
+    tiles:
+    - C
+    - A
+    - N
+    - D
+    - A
+    - D
+    - O
+  - id: es-0199
+    lang: es
+    rank: 4
+    answer: CASCADA
+    clue: "Ca\xEDda de agua desde lo alto de un r\xEDo"
+    fact: 
+    tiles:
+    - C
+    - A
+    - S
+    - C
+    - A
+    - D
+    - A
+  - id: es-0200
+    lang: es
+    rank: 4
+    answer: CICLON
+    clue: "Tormenta violenta con vientos que giran en c\xEDrculo"
+    fact: 
+    tiles:
+    - C
+    - I
+    - C
+    - L
+    - O
+    - N
+  - id: es-0201
+    lang: es
+    rank: 4
+    answer: COMETA
+    clue: Juguete de papel que vuela sujeto por un hilo
+    fact: 
+    tiles:
+    - C
+    - O
+    - M
+    - E
+    - T
+    - A
+  - id: es-0202
+    lang: es
+    rank: 4
+    answer: CRUCERO
+    clue: Gran barco de pasajeros para viajes de placer
+    fact: 
+    tiles:
+    - C
+    - R
+    - U
+    - C
+    - E
+    - R
+    - O
+  - id: es-0203
+    lang: es
+    rank: 4
+    answer: DIAMANTE
+    clue: "Piedra preciosa transparente, la m\xE1s dura de todas"
+    fact: "Est\xE1 formado solo por \xE1tomos de carbono."
+    tiles:
+    - D
+    - I
+    - A
+    - M
+    - A
+    - N
+    - T
+    - E
+  - id: es-0204
+    lang: es
+    rank: 4
+    answer: DINOSAURIO
+    clue: "Reptil gigante que se extingui\xF3 hace millones de a\xF1os"
+    fact: 
+    tiles:
+    - D
+    - I
+    - N
+    - O
+    - S
+    - A
+    - U
+    - R
+    - I
+    - O
+  - id: es-0205
+    lang: es
+    rank: 4
+    answer: ECLIPSE
+    clue: "Ocultaci\xF3n del sol o de la luna por otro astro"
+    fact: 
+    tiles:
+    - E
+    - C
+    - L
+    - I
+    - P
+    - S
+    - E
+  - id: es-0206
+    lang: es
+    rank: 4
+    answer: EMBUDO
+    clue: "Utensilio en forma de cono para trasvasar l\xEDquidos"
+    fact: 
+    tiles:
+    - E
+    - M
+    - B
+    - U
+    - D
+    - O
+  - id: es-0207
+    lang: es
+    rank: 4
+    answer: ENCHUFE
+    clue: "Toma de la pared donde se conectan aparatos el\xE9ctricos"
+    fact: 
+    tiles:
+    - E
+    - N
+    - C
+    - H
+    - U
+    - F
+    - E
+  - id: es-0208
+    lang: es
+    rank: 4
+    answer: ESCORPION
+    clue: "Ar\xE1cnido con pinzas y aguij\xF3n venenoso en la cola"
+    fact: Brillan con luz azulada bajo la luz ultravioleta.
+    tiles:
+    - E
+    - S
+    - C
+    - O
+    - R
+    - P
+    - I
+    - O
+    - N
+  - id: es-0209
+    lang: es
+    rank: 4
+    answer: ESTATUA
+    clue: Figura esculpida en piedra o metal que representa a alguien
+    fact: 
+    tiles:
+    - E
+    - S
+    - T
+    - A
+    - T
+    - U
+    - A
+  - id: es-0210
+    lang: es
+    rank: 4
+    answer: FARMACIA
+    clue: Tienda con una cruz verde donde se venden medicamentos
+    fact: 
+    tiles:
+    - F
+    - A
+    - R
+    - M
+    - A
+    - C
+    - I
+    - A
+  - id: es-0211
+    lang: es
+    rank: 4
+    answer: FLAMENCO
+    clue: Ave rosada de patas largas que descansa sobre una sola
+    fact: "Su color rosado procede de los crust\xE1ceos que come."
+    tiles:
+    - F
+    - L
+    - A
+    - M
+    - E
+    - N
+    - C
+    - O
+  - id: es-0212
+    lang: es
+    rank: 4
+    answer: FRONTERA
+    clue: "L\xEDnea que separa el territorio de dos pa\xEDses vecinos"
+    fact: 
+    tiles:
+    - F
+    - R
+    - O
+    - N
+    - T
+    - E
+    - R
+    - A
+  - id: es-0213
+    lang: es
+    rank: 4
+    answer: GALAXIA
+    clue: Inmenso conjunto de estrellas, gas y polvo en el espacio
+    fact: 
+    tiles:
+    - G
+    - A
+    - L
+    - A
+    - X
+    - I
+    - A
+  - id: es-0214
+    lang: es
+    rank: 4
+    answer: GLACIAR
+    clue: "Gran masa de hielo que avanza lentamente por una monta\xF1a"
+    fact: 
+    tiles:
+    - G
+    - L
+    - A
+    - C
+    - I
+    - A
+    - R
+  - id: es-0215
+    lang: es
+    rank: 4
+    answer: GRANIZO
+    clue: Bolitas de hielo que caen del cielo durante una tormenta
+    fact: 
+    tiles:
+    - G
+    - R
+    - A
+    - N
+    - I
+    - Z
+    - O
+  - id: es-0216
+    lang: es
+    rank: 4
+    answer: GRILLO
+    clue: Insecto saltador que canta frotando sus alas por la noche
+    fact: 
+    tiles:
+    - G
+    - R
+    - I
+    - L
+    - L
+    - O
+  - id: es-0217
+    lang: es
+    rank: 4
+    answer: HURACAN
+    clue: Tormenta tropical gigantesca con vientos muy fuertes
+    fact: 
+    tiles:
+    - H
+    - U
+    - R
+    - A
+    - C
+    - A
+    - N
+  - id: es-0218
+    lang: es
+    rank: 4
+    answer: HIPOPOTAMO
+    clue: "Mam\xEDfero africano enorme que pasa el d\xEDa en el r\xEDo"
+    fact: 
+    tiles:
+    - H
+    - I
+    - P
+    - O
+    - P
+    - O
+    - T
+    - A
+    - M
+    - O
+  - id: es-0219
+    lang: es
+    rank: 4
+    answer: IGLU
+    clue: "Refugio con forma de c\xFApula hecho de bloques de nieve"
+    fact: 
+    tiles:
+    - I
+    - G
+    - L
+    - U
+  - id: es-0220
+    lang: es
+    rank: 4
+    answer: INCENDIO
+    clue: "Fuego grande que destruye lo que no deber\xEDa arder"
+    fact: 
+    tiles:
+    - I
+    - N
+    - C
+    - E
+    - N
+    - D
+    - I
+    - O
+  - id: es-0221
+    lang: es
+    rank: 4
+    answer: JERINGA
+    clue: "Instrumento con aguja para inyectar l\xEDquidos"
+    fact: 
+    tiles:
+    - J
+    - E
+    - R
+    - I
+    - N
+    - G
+    - A
+  - id: es-0222
+    lang: es
+    rank: 4
+    answer: JUGLAR
+    clue: "Artista medieval que recitaba versos y entreten\xEDa al p\xFAblico"
+    fact: 
+    tiles:
+    - J
+    - U
+    - G
+    - L
+    - A
+    - R
+  - id: es-0223
+    lang: es
+    rank: 4
+    answer: LABERINTO
+    clue: "Lugar de caminos enredados donde es f\xE1cil perderse"
+    fact: 
+    tiles:
+    - L
+    - A
+    - B
+    - E
+    - R
+    - I
+    - N
+    - T
+    - O
+  - id: es-0224
+    lang: es
+    rank: 4
+    answer: LAGARTIJA
+    clue: "Peque\xF1o reptil que corre por las paredes y toma el sol"
+    fact: Puede soltar la cola para escapar y luego le vuelve a crecer.
+    tiles:
+    - L
+    - A
+    - G
+    - A
+    - R
+    - T
+    - I
+    - J
+    - A
+  - id: es-0225
+    lang: es
+    rank: 4
+    answer: LANGOSTA
+    clue: "Crust\xE1ceo marino de antenas largas muy apreciado en la cocina"
+    fact: 
+    tiles:
+    - L
+    - A
+    - N
+    - G
+    - O
+    - S
+    - T
+    - A
+  - id: es-0226
+    lang: es
+    rank: 4
+    answer: LINTERNA
+    clue: "Aparato port\xE1til de pilas que da luz"
+    fact: 
+    tiles:
+    - L
+    - I
+    - N
+    - T
+    - E
+    - R
+    - N
+    - A
+  - id: es-0227
+    lang: es
+    rank: 4
+    answer: LIBELULA
+    clue: Insecto de cuatro alas transparentes que vuela sobre las charcas
+    fact: 
+    tiles:
+    - L
+    - I
+    - B
+    - E
+    - L
+    - U
+    - L
+    - A
+  - id: es-0228
+    lang: es
+    rank: 4
+    answer: CAMALEON
+    clue: Reptil que cambia de color y mueve cada ojo por separado
+    fact: 
+    tiles:
+    - C
+    - A
+    - M
+    - A
+    - L
+    - E
+    - O
+    - N
+  - id: es-0229
+    lang: es
+    rank: 4
+    answer: BISAGRA
+    clue: "Pieza met\xE1lica que permite abrir y cerrar una puerta"
+    fact: 
+    tiles:
+    - B
+    - I
+    - S
+    - A
+    - G
+    - R
+    - A
+  - id: es-0230
+    lang: es
+    rank: 4
+    answer: COLMENA
+    clue: Lugar donde viven y fabrican miel las abejas
+    fact: 
+    tiles:
+    - C
+    - O
+    - L
+    - M
+    - E
+    - N
+    - A
+  - id: es-0231
+    lang: es
+    rank: 4
+    answer: DESPENSA
+    clue: Lugar de la casa donde se guardan los alimentos
+    fact: 
+    tiles:
+    - D
+    - E
+    - S
+    - P
+    - E
+    - N
+    - S
+    - A
+  - id: es-0232
+    lang: es
+    rank: 4
+    answer: ESTANTERIA
+    clue: Mueble con baldas para colocar libros u objetos
+    fact: 
+    tiles:
+    - E
+    - S
+    - T
+    - A
+    - N
+    - T
+    - E
+    - R
+    - I
+    - A
+  - id: es-0233
+    lang: es
+    rank: 4
+    answer: GIRASOL
+    clue: Flor grande y amarilla que sigue el movimiento del sol
+    fact: Sus semillas se comen como pipas.
+    tiles:
+    - G
+    - I
+    - R
+    - A
+    - S
+    - O
+    - L
+  - id: es-0234
+    lang: es
+    rank: 4
+    answer: HERRADURA
+    clue: Pieza de hierro en forma de U que protege el casco del caballo
+    fact: 
+    tiles:
+    - H
+    - E
+    - R
+    - R
+    - A
+    - D
+    - U
+    - R
+    - A
+  - id: es-0235
+    lang: es
+    rank: 4
+    answer: IMPRENTA
+    clue: "Invento que permiti\xF3 producir libros en serie con tipos m\xF3viles"
+    fact: 
+    tiles:
+    - I
+    - M
+    - P
+    - R
+    - E
+    - N
+    - T
+    - A
+  - id: es-0236
+    lang: es
+    rank: 4
+    answer: JAZMIN
+    clue: Arbusto de flores blancas y perfume muy intenso
+    fact: 
+    tiles:
+    - J
+    - A
+    - Z
+    - M
+    - I
+    - N
+  - id: es-0237
+    lang: es
+    rank: 4
+    answer: LEGUMBRE
+    clue: Semilla que crece en vaina, como la lenteja o el garbanzo
+    fact: 
+    tiles:
+    - L
+    - E
+    - G
+    - U
+    - M
+    - B
+    - R
+    - E
+  - id: es-0238
+    lang: es
+    rank: 4
+    answer: BELLOTA
+    clue: Fruto del roble y la encina, con una caperuza
+    fact: 
+    tiles:
+    - B
+    - E
+    - L
+    - L
+    - O
+    - T
+    - A
+  - id: es-0239
+    lang: es
+    rank: 4
+    answer: ACANTILADO
+    clue: Costa rocosa cortada casi en vertical sobre el mar
+    fact: 
+    tiles:
+    - A
+    - C
+    - A
+    - N
+    - T
+    - I
+    - L
+    - A
+    - D
+    - O
+  - id: es-0240
+    lang: es
+    rank: 4
+    answer: FOSFORO
+    clue: Palito con cabeza que se enciende al frotarlo
+    fact: 
+    tiles:
+    - F
+    - O
+    - S
+    - F
+    - O
+    - R
+    - O
+  - id: es-0241
+    lang: es
+    rank: 5
+    answer: MOCHILA
+    clue: Bolsa con dos tirantes que se lleva colgada a la espalda
+    fact: 
+    tiles:
+    - M
+    - O
+    - C
+    - H
+    - I
+    - L
+    - A
+  - id: es-0242
+    lang: es
+    rank: 5
+    answer: NEVERA
+    clue: "Electrodom\xE9stico fr\xEDo donde se conservan frescos los alimentos"
+    fact: 
+    tiles:
+    - N
+    - E
+    - V
+    - E
+    - R
+    - A
+  - id: es-0243
+    lang: es
+    rank: 5
+    answer: PARAGUAS
+    clue: Objeto plegable que protege de la lluvia al caminar por la calle
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - A
+    - G
+    - U
+    - A
+    - S
+  - id: es-0244
+    lang: es
+    rank: 5
+    answer: TORTUGA
+    clue: "Reptil lento que lleva a cuestas un caparaz\xF3n muy duro"
+    fact: "Algunas especies pueden vivir m\xE1s de cien a\xF1os."
+    tiles:
+    - T
+    - O
+    - R
+    - T
+    - U
+    - G
+    - A
+  - id: es-0245
+    lang: es
+    rank: 5
+    answer: VOLCAN
+    clue: "Monta\xF1a que puede expulsar lava, ceniza y gases calientes"
+    fact: 
+    tiles:
+    - V
+    - O
+    - L
+    - C
+    - A
+    - N
+  - id: es-0246
+    lang: es
+    rank: 5
+    answer: SANDIA
+    clue: Fruta enorme, verde por fuera y roja por dentro
+    fact: "M\xE1s del 90 % de su peso es agua."
+    tiles:
+    - S
+    - A
+    - N
+    - D
+    - I
+    - A
+  - id: es-0247
+    lang: es
+    rank: 5
+    answer: PIRATA
+    clue: "Ladr\xF3n del mar que asaltaba barcos en busca de tesoros"
+    fact: 
+    tiles:
+    - P
+    - I
+    - R
+    - A
+    - T
+    - A
+  - id: es-0248
+    lang: es
+    rank: 5
+    answer: MUSEO
+    clue: "Edificio donde se exponen obras de arte o piezas hist\xF3ricas"
+    fact: 
+    tiles:
+    - M
+    - U
+    - S
+    - E
+    - O
+  - id: es-0249
+    lang: es
+    rank: 5
+    answer: OMBLIGO
+    clue: "Peque\xF1a cicatriz redonda que todos tenemos en el centro de la barriga"
+    fact: 
+    tiles:
+    - O
+    - M
+    - B
+    - L
+    - I
+    - G
+    - O
+  - id: es-0250
+    lang: es
+    rank: 5
+    answer: PULPO
+    clue: Animal marino con ocho brazos llenos de ventosas
+    fact: Tiene tres corazones y la sangre azul.
+    tiles:
+    - P
+    - U
+    - L
+    - P
+    - O
+  - id: es-0251
+    lang: es
+    rank: 5
+    answer: RODILLA
+    clue: "Articulaci\xF3n que une el muslo con la parte baja de la pierna"
+    fact: 
+    tiles:
+    - R
+    - O
+    - D
+    - I
+    - L
+    - L
+    - A
+  - id: es-0252
+    lang: es
+    rank: 5
+    answer: SEMILLA
+    clue: "Grano peque\xF1o del que puede nacer una planta nueva"
+    fact: 
+    tiles:
+    - S
+    - E
+    - M
+    - I
+    - L
+    - L
+    - A
+  - id: es-0253
+    lang: es
+    rank: 5
+    answer: TIJERAS
+    clue: Herramienta de dos hojas cruzadas que sirve para cortar papel
+    fact: 
+    tiles:
+    - T
+    - I
+    - J
+    - E
+    - R
+    - A
+    - S
+  - id: es-0254
+    lang: es
+    rank: 5
+    answer: VIOLIN
+    clue: "Instrumento de cuatro cuerdas que se toca frot\xE1ndolo con un arco"
+    fact: 
+    tiles:
+    - V
+    - I
+    - O
+    - L
+    - I
+    - N
+  - id: es-0255
+    lang: es
+    rank: 5
+    answer: ZANAHORIA
+    clue: Hortaliza naranja y alargada que se asocia con los conejos
+    fact: 
+    tiles:
+    - Z
+    - A
+    - N
+    - A
+    - H
+    - O
+    - R
+    - I
+    - A
+  - id: es-0256
+    lang: es
+    rank: 5
+    answer: NIDO
+    clue: Refugio que construyen las aves para poner sus huevos
+    fact: 
+    tiles:
+    - N
+    - I
+    - D
+    - O
+  - id: es-0257
+    lang: es
+    rank: 5
+    answer: MIEL
+    clue: Sustancia dulce y espesa que fabrican las abejas
+    fact: "Bien guardada puede conservarse durante miles de a\xF1os."
+    tiles:
+    - M
+    - I
+    - E
+    - L
+  - id: es-0258
+    lang: es
+    rank: 5
+    answer: PINGUINO
+    clue: Ave marina de plumaje blanco y negro que nada pero no vuela
+    fact: 
+    tiles:
+    - P
+    - I
+    - N
+    - G
+    - U
+    - I
+    - N
+    - O
+  - id: es-0259
+    lang: es
+    rank: 5
+    answer: RATON
+    clue: "Peque\xF1o roedor de cola larga; tambi\xE9n un accesorio del ordenador"
+    fact: 
+    tiles:
+    - R
+    - A
+    - T
+    - O
+    - N
+  - id: es-0260
+    lang: es
+    rank: 5
+    answer: TELEFONO
+    clue: "Aparato que permite hablar con alguien que est\xE1 muy lejos"
+    fact: 
+    tiles:
+    - T
+    - E
+    - L
+    - E
+    - F
+    - O
+    - N
+    - O
+  - id: es-0261
+    lang: es
+    rank: 5
+    answer: ULTIMO
+    clue: "Dicho de quien va detr\xE1s de todos los dem\xE1s en una fila"
+    fact: 
+    tiles:
+    - U
+    - L
+    - T
+    - I
+    - M
+    - O
+  - id: es-0262
+    lang: es
+    rank: 5
+    answer: VERANO
+    clue: "Estaci\xF3n m\xE1s calurosa del a\xF1o, ideal para ir a ba\xF1arse"
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - A
+    - N
+    - O
+  - id: es-0263
+    lang: es
+    rank: 5
+    answer: SOMBRERO
+    clue: Prenda con ala que cubre la cabeza y protege del sol
+    fact: 
+    tiles:
+    - S
+    - O
+    - M
+    - B
+    - R
+    - E
+    - R
+    - O
+  - id: es-0264
+    lang: es
+    rank: 5
+    answer: PALOMA
+    clue: "Ave gris muy com\xFAn en las plazas de las ciudades"
+    fact: 
+    tiles:
+    - P
+    - A
+    - L
+    - O
+    - M
+    - A
+  - id: es-0265
+    lang: es
+    rank: 5
+    answer: MARTILLO
+    clue: Herramienta con cabeza de metal que sirve para clavar clavos
+    fact: 
+    tiles:
+    - M
+    - A
+    - R
+    - T
+    - I
+    - L
+    - L
+    - O
+  - id: es-0266
+    lang: es
+    rank: 5
+    answer: OVEJA
+    clue: Animal de granja cubierto de lana que bala
+    fact: 
+    tiles:
+    - O
+    - V
+    - E
+    - J
+    - A
+  - id: es-0267
+    lang: es
+    rank: 5
+    answer: PESCADO
+    clue: Alimento que procede de animales con aletas sacados del agua
+    fact: 
+    tiles:
+    - P
+    - E
+    - S
+    - C
+    - A
+    - D
+    - O
+  - id: es-0268
+    lang: es
+    rank: 5
+    answer: TOMATE
+    clue: Fruto rojo y jugoso que se usa en ensaladas y salsas
+    fact: "Para los bot\xE1nicos es una fruta, no una verdura."
+    tiles:
+    - T
+    - O
+    - M
+    - A
+    - T
+    - E
+  - id: es-0269
+    lang: es
+    rank: 5
+    answer: RUEDA
+    clue: "Pieza circular que gira y permite avanzar a un veh\xEDculo"
+    fact: 
+    tiles:
+    - R
+    - U
+    - E
+    - D
+    - A
+  - id: es-0270
+    lang: es
+    rank: 5
+    answer: VELA
+    clue: Cilindro de cera con mecha que da luz al encenderse
+    fact: 
+    tiles:
+    - V
+    - E
+    - L
+    - A
+  - id: es-0271
+    lang: es
+    rank: 5
+    answer: MANTA
+    clue: Pieza de tela gruesa que sirve para abrigarse en la cama
+    fact: 
+    tiles:
+    - M
+    - A
+    - N
+    - T
+    - A
+  - id: es-0272
+    lang: es
+    rank: 5
+    answer: MEJILLA
+    clue: Parte carnosa de la cara situada debajo de cada ojo
+    fact: 
+    tiles:
+    - M
+    - E
+    - J
+    - I
+    - L
+    - L
+    - A
+  - id: es-0273
+    lang: es
+    rank: 5
+    answer: PUENTE
+    clue: "Construcci\xF3n que permite cruzar por encima de un r\xEDo o valle"
+    fact: 
+    tiles:
+    - P
+    - U
+    - E
+    - N
+    - T
+    - E
+  - id: es-0274
+    lang: es
+    rank: 5
+    answer: SERPIENTE
+    clue: "Reptil sin patas que se desplaza arrastr\xE1ndose por el suelo"
+    fact: 
+    tiles:
+    - S
+    - E
+    - R
+    - P
+    - I
+    - E
+    - N
+    - T
+    - E
+  - id: es-0275
+    lang: es
+    rank: 5
+    answer: TIBURON
+    clue: "Pez grande de dientes afilados que vive en los oc\xE9anos"
+    fact: Pierde y renueva miles de dientes a lo largo de su vida.
+    tiles:
+    - T
+    - I
+    - B
+    - U
+    - R
+    - O
+    - N
+  - id: es-0276
+    lang: es
+    rank: 5
+    answer: UVA
+    clue: "Fruto peque\xF1o que crece en racimos y sirve para hacer vino"
+    fact: 
+    tiles:
+    - U
+    - V
+    - A
+  - id: es-0277
+    lang: es
+    rank: 5
+    answer: YOGUR
+    clue: "L\xE1cteo espeso y algo \xE1cido que se toma con cuchara"
+    fact: 
+    tiles:
+    - Y
+    - O
+    - G
+    - U
+    - R
+  - id: es-0278
+    lang: es
+    rank: 5
+    answer: ZORRO
+    clue: Animal astuto de cola peluda y pelaje rojizo
+    fact: 
+    tiles:
+    - Z
+    - O
+    - R
+    - R
+    - O
+  - id: es-0279
+    lang: es
+    rank: 5
+    answer: MAPA
+    clue: Dibujo plano que representa un territorio con sus caminos
+    fact: 
+    tiles:
+    - M
+    - A
+    - P
+    - A
+  - id: es-0280
+    lang: es
+    rank: 5
+    answer: NOCHE
+    clue: "Parte del d\xEDa en la que no hay luz del sol"
+    fact: 
+    tiles:
+    - N
+    - O
+    - C
+    - H
+    - E
+  - id: es-0281
+    lang: es
+    rank: 5
+    answer: PLUMA
+    clue: Cada una de las piezas ligeras que cubren el cuerpo de un ave
+    fact: 
+    tiles:
+    - P
+    - L
+    - U
+    - M
+    - A
+  - id: es-0282
+    lang: es
+    rank: 5
+    answer: REGALO
+    clue: "Objeto que se da a alguien por cari\xF1o sin pedir nada a cambio"
+    fact: 
+    tiles:
+    - R
+    - E
+    - G
+    - A
+    - L
+    - O
+  - id: es-0283
+    lang: es
+    rank: 5
+    answer: SALUD
+    clue: Estado del cuerpo cuando funciona bien y no hay enfermedad
+    fact: 
+    tiles:
+    - S
+    - A
+    - L
+    - U
+    - D
+  - id: es-0284
+    lang: es
+    rank: 5
+    answer: TAMBOR
+    clue: "Instrumento de percusi\xF3n que se toca golpeando una piel tensa"
+    fact: 
+    tiles:
+    - T
+    - A
+    - M
+    - B
+    - O
+    - R
+  - id: es-0285
+    lang: es
+    rank: 5
+    answer: VECINO
+    clue: "Persona que vive en la misma calle o edificio que t\xFA"
+    fact: 
+    tiles:
+    - V
+    - E
+    - C
+    - I
+    - N
+    - O
+  - id: es-0286
+    lang: es
+    rank: 5
+    answer: PAYASO
+    clue: "Artista de circo con nariz roja que hace re\xEDr al p\xFAblico"
+    fact: 
+    tiles:
+    - P
+    - A
+    - Y
+    - A
+    - S
+    - O
+  - id: es-0287
+    lang: es
+    rank: 5
+    answer: MOLINO
+    clue: "M\xE1quina que muele grano movida por el viento o el agua"
+    fact: 
+    tiles:
+    - M
+    - O
+    - L
+    - I
+    - N
+    - O
+  - id: es-0288
+    lang: es
+    rank: 5
+    answer: OLA
+    clue: "Movimiento del agua del oc\xE9ano que acaba rompiendo en la orilla"
+    fact: 
+    tiles:
+    - O
+    - L
+    - A
+  - id: es-0289
+    lang: es
+    rank: 5
+    answer: PIJAMA
+    clue: "Ropa c\xF3moda que nos ponemos para dormir por la noche"
+    fact: 
+    tiles:
+    - P
+    - I
+    - J
+    - A
+    - M
+    - A
+  - id: es-0290
+    lang: es
+    rank: 5
+    answer: RAYO
+    clue: "Descarga el\xE9ctrica que cae del cielo durante una tormenta"
+    fact: "Puede calentar el aire m\xE1s que la superficie del Sol."
+    tiles:
+    - R
+    - A
+    - Y
+    - O
+  - id: es-0291
+    lang: es
+    rank: 5
+    answer: SOPA
+    clue: "Plato l\xEDquido y caliente que se toma con cuchara"
+    fact: 
+    tiles:
+    - S
+    - O
+    - P
+    - A
+  - id: es-0292
+    lang: es
+    rank: 5
+    answer: TECHO
+    clue: "Parte superior que cubre una habitaci\xF3n o una casa"
+    fact: 
+    tiles:
+    - T
+    - E
+    - C
+    - H
+    - O
+  - id: es-0293
+    lang: es
+    rank: 5
+    answer: VIENTO
+    clue: "Aire en movimiento que agita las hojas de los \xE1rboles"
+    fact: 
+    tiles:
+    - V
+    - I
+    - E
+    - N
+    - T
+    - O
+  - id: es-0294
+    lang: es
+    rank: 5
+    answer: MEDICO
+    clue: Profesional que diagnostica y cura a las personas enfermas
+    fact: 
+    tiles:
+    - M
+    - E
+    - D
+    - I
+    - C
+    - O
+  - id: es-0295
+    lang: es
+    rank: 5
+    answer: NUEZ
+    clue: "Fruto seco de c\xE1scara dura cuyo interior recuerda a un cerebro"
+    fact: 
+    tiles:
+    - N
+    - U
+    - E
+    - Z
+  - id: es-0296
+    lang: es
+    rank: 5
+    answer: PATO
+    clue: Ave de pico ancho que nada en los estanques y hace cuac
+    fact: 
+    tiles:
+    - P
+    - A
+    - T
+    - O
+  - id: es-0297
+    lang: es
+    rank: 5
+    answer: ROSA
+    clue: "Flor con espinas en el tallo, s\xEDmbolo cl\xE1sico del amor"
+    fact: 
+    tiles:
+    - R
+    - O
+    - S
+    - A
+  - id: es-0298
+    lang: es
+    rank: 5
+    answer: SILBATO
+    clue: "Peque\xF1o instrumento que suena al soplar; lo usa el \xE1rbitro"
+    fact: 
+    tiles:
+    - S
+    - I
+    - L
+    - B
+    - A
+    - T
+    - O
+  - id: es-0299
+    lang: es
+    rank: 5
+    answer: TOALLA
+    clue: "Tela absorbente que sirve para secarse despu\xE9s de la ducha"
+    fact: 
+    tiles:
+    - T
+    - O
+    - A
+    - L
+    - L
+    - A
+  - id: es-0300
+    lang: es
+    rank: 5
+    answer: VAMPIRO
+    clue: "Ser de leyenda que bebe sangre y teme la luz del d\xEDa"
+    fact: "Existen murci\xE9lagos reales que se alimentan de sangre."
+    tiles:
+    - V
+    - A
+    - M
+    - P
+    - I
+    - R
+    - O
+  - id: es-0301
+    lang: es
+    rank: 6
+    answer: MURALLA
+    clue: "Muro alto y grueso que rodeaba y proteg\xEDa una ciudad antigua"
+    fact: 
+    tiles:
+    - M
+    - U
+    - R
+    - A
+    - L
+    - L
+    - A
+  - id: es-0302
+    lang: es
+    rank: 6
+    answer: NAUFRAGIO
+    clue: "Hundimiento o p\xE9rdida de un barco en alta mar"
+    fact: 
+    tiles:
+    - N
+    - A
+    - U
+    - F
+    - R
+    - A
+    - G
+    - I
+    - O
+  - id: es-0303
+    lang: es
+    rank: 6
+    answer: ORQUESTA
+    clue: "Gran grupo de m\xFAsicos que tocan juntos guiados por un director"
+    fact: 
+    tiles:
+    - O
+    - R
+    - Q
+    - U
+    - E
+    - S
+    - T
+    - A
+  - id: es-0304
+    lang: es
+    rank: 6
+    answer: PERGAMINO
+    clue: Piel de animal preparada antiguamente para escribir sobre ella
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - G
+    - A
+    - M
+    - I
+    - N
+    - O
+  - id: es-0305
+    lang: es
+    rank: 6
+    answer: QUIROFANO
+    clue: Sala de hospital donde los cirujanos realizan operaciones
+    fact: 
+    tiles:
+    - Q
+    - U
+    - I
+    - R
+    - O
+    - F
+    - A
+    - N
+    - O
+  - id: es-0306
+    lang: es
+    rank: 6
+    answer: RELAMPAGO
+    clue: Destello de luz brillante en el cielo durante una tormenta
+    fact: 
+    tiles:
+    - R
+    - E
+    - L
+    - A
+    - M
+    - P
+    - A
+    - G
+    - O
+  - id: es-0307
+    lang: es
+    rank: 6
+    answer: SATELITE
+    clue: "Cuerpo que gira alrededor de un planeta siguiendo una \xF3rbita"
+    fact: "La Luna es el \xFAnico natural que tiene la Tierra."
+    tiles:
+    - S
+    - A
+    - T
+    - E
+    - L
+    - I
+    - T
+    - E
+  - id: es-0308
+    lang: es
+    rank: 6
+    answer: TELESCOPIO
+    clue: "Instrumento \xF3ptico para observar objetos lejanos del cielo"
+    fact: 
+    tiles:
+    - T
+    - E
+    - L
+    - E
+    - S
+    - C
+    - O
+    - P
+    - I
+    - O
+  - id: es-0309
+    lang: es
+    rank: 6
+    answer: UNIVERSO
+    clue: 'Conjunto de todo lo que existe: estrellas, galaxias y espacio'
+    fact: 
+    tiles:
+    - U
+    - N
+    - I
+    - V
+    - E
+    - R
+    - S
+    - O
+  - id: es-0310
+    lang: es
+    rank: 6
+    answer: VITAMINA
+    clue: "Sustancia que el cuerpo necesita en peque\xF1as cantidades para estar sano"
+    fact: La C abunda en frutas como la naranja o el kiwi.
+    tiles:
+    - V
+    - I
+    - T
+    - A
+    - M
+    - I
+    - N
+    - A
+  - id: es-0311
+    lang: es
+    rank: 6
+    answer: ZAMBULLIDA
+    clue: Salto de cabeza para meterse de golpe en el agua
+    fact: 
+    tiles:
+    - Z
+    - A
+    - M
+    - B
+    - U
+    - L
+    - L
+    - I
+    - D
+    - A
+  - id: es-0312
+    lang: es
+    rank: 6
+    answer: MAMIFERO
+    clue: "Animal cuyas cr\xEDas se alimentan de la leche de su madre"
+    fact: "La ballena azul es el animal m\xE1s grande que ha existido."
+    tiles:
+    - M
+    - A
+    - M
+    - I
+    - F
+    - E
+    - R
+    - O
+  - id: es-0313
+    lang: es
+    rank: 6
+    answer: NOSTALGIA
+    clue: Tristeza dulce que se siente al recordar tiempos pasados
+    fact: 
+    tiles:
+    - N
+    - O
+    - S
+    - T
+    - A
+    - L
+    - G
+    - I
+    - A
+  - id: es-0314
+    lang: es
+    rank: 6
+    answer: OASIS
+    clue: "Lugar con agua y vegetaci\xF3n en medio del desierto"
+    fact: 
+    tiles:
+    - O
+    - A
+    - S
+    - I
+    - S
+  - id: es-0315
+    lang: es
+    rank: 6
+    answer: PANTANO
+    clue: Terreno encharcado de aguas poco profundas y mucho fango
+    fact: 
+    tiles:
+    - P
+    - A
+    - N
+    - T
+    - A
+    - N
+    - O
+  - id: es-0316
+    lang: es
+    rank: 6
+    answer: RECETA
+    clue: "Instrucciones para preparar un plato; tambi\xE9n la que firma el m\xE9dico"
+    fact: 
+    tiles:
+    - R
+    - E
+    - C
+    - E
+    - T
+    - A
+  - id: es-0317
+    lang: es
+    rank: 6
+    answer: SEMAFORO
+    clue: "Aparato de luces de colores que regula el tr\xE1fico en los cruces"
+    fact: 
+    tiles:
+    - S
+    - E
+    - M
+    - A
+    - F
+    - O
+    - R
+    - O
+  - id: es-0318
+    lang: es
+    rank: 6
+    answer: TERREMOTO
+    clue: Sacudida violenta y repentina de la corteza terrestre
+    fact: 
+    tiles:
+    - T
+    - E
+    - R
+    - R
+    - E
+    - M
+    - O
+    - T
+    - O
+  - id: es-0319
+    lang: es
+    rank: 6
+    answer: VAINILLA
+    clue: "Aroma dulce obtenido del fruto de una orqu\xEDdea tropical"
+    fact: "Es una de las especias m\xE1s caras del mundo, tras el azafr\xE1n."
+    tiles:
+    - V
+    - A
+    - I
+    - N
+    - I
+    - L
+    - L
+    - A
+  - id: es-0320
+    lang: es
+    rank: 6
+    answer: MAREA
+    clue: "Subida y bajada diaria del nivel del oc\xE9ano causada por la Luna"
+    fact: 
+    tiles:
+    - M
+    - A
+    - R
+    - E
+    - A
+  - id: es-0321
+    lang: es
+    rank: 6
+    answer: NOVELA
+    clue: Obra literaria larga en prosa que cuenta una historia
+    fact: 
+    tiles:
+    - N
+    - O
+    - V
+    - E
+    - L
+    - A
+  - id: es-0322
+    lang: es
+    rank: 6
+    answer: ORUGA
+    clue: Larva de mariposa que come hojas antes de transformarse
+    fact: 
+    tiles:
+    - O
+    - R
+    - U
+    - G
+    - A
+  - id: es-0323
+    lang: es
+    rank: 6
+    answer: PIRAMIDE
+    clue: "Construcci\xF3n de base cuadrada y caras triangulares que acaban en punta"
+    fact: "La de Guiza fue el edificio m\xE1s alto del mundo durante milenios."
+    tiles:
+    - P
+    - I
+    - R
+    - A
+    - M
+    - I
+    - D
+    - E
+  - id: es-0324
+    lang: es
+    rank: 6
+    answer: REMOLINO
+    clue: "Movimiento giratorio y r\xE1pido del agua o del aire"
+    fact: 
+    tiles:
+    - R
+    - E
+    - M
+    - O
+    - L
+    - I
+    - N
+    - O
+  - id: es-0325
+    lang: es
+    rank: 6
+    answer: SUBMARINO
+    clue: Barco capaz de navegar por debajo de la superficie del agua
+    fact: 
+    tiles:
+    - S
+    - U
+    - B
+    - M
+    - A
+    - R
+    - I
+    - N
+    - O
+  - id: es-0326
+    lang: es
+    rank: 6
+    answer: TRUENO
+    clue: "Ruido fuerte que acompa\xF1a al rayo durante una tormenta"
+    fact: "Se oye despu\xE9s del destello porque el sonido viaja m\xE1s despacio que la luz."
+    tiles:
+    - T
+    - R
+    - U
+    - E
+    - N
+    - O
+  - id: es-0327
+    lang: es
+    rank: 6
+    answer: VOLANTE
+    clue: Rueda que el conductor gira para dirigir el coche
+    fact: 
+    tiles:
+    - V
+    - O
+    - L
+    - A
+    - N
+    - T
+    - E
+  - id: es-0328
+    lang: es
+    rank: 6
+    answer: MOSAICO
+    clue: "Obra decorativa hecha con peque\xF1as piezas de colores encajadas"
+    fact: 
+    tiles:
+    - M
+    - O
+    - S
+    - A
+    - I
+    - C
+    - O
+  - id: es-0329
+    lang: es
+    rank: 6
+    answer: NUTRIA
+    clue: "Mam\xEDfero acu\xE1tico de pelo denso que juega en r\xEDos y costas"
+    fact: Las marinas a veces duermen agarradas de las patas para no separarse.
+    tiles:
+    - N
+    - U
+    - T
+    - R
+    - I
+    - A
+  - id: es-0330
+    lang: es
+    rank: 6
+    answer: OXIGENO
+    clue: Gas del aire que resulta imprescindible para respirar
+    fact: 
+    tiles:
+    - O
+    - X
+    - I
+    - G
+    - E
+    - N
+    - O
+  - id: es-0331
+    lang: es
+    rank: 6
+    answer: PENINSULA
+    clue: Tierra rodeada de agua por todas partes excepto por un lado
+    fact: 
+    tiles:
+    - P
+    - E
+    - N
+    - I
+    - N
+    - S
+    - U
+    - L
+    - A
+  - id: es-0332
+    lang: es
+    rank: 6
+    answer: RECICLAR
+    clue: Volver a aprovechar materiales usados para fabricar otros nuevos
+    fact: 
+    tiles:
+    - R
+    - E
+    - C
+    - I
+    - C
+    - L
+    - A
+    - R
+  - id: es-0333
+    lang: es
+    rank: 6
+    answer: SALAMANDRA
+    clue: "Anfibio de piel h\xFAmeda y manchada, parecido a un lagarto"
+    fact: 
+    tiles:
+    - S
+    - A
+    - L
+    - A
+    - M
+    - A
+    - N
+    - D
+    - R
+    - A
+  - id: es-0334
+    lang: es
+    rank: 6
+    answer: TRAPECIO
+    clue: Barra colgada de dos cuerdas para hacer acrobacias en el circo
+    fact: 
+    tiles:
+    - T
+    - R
+    - A
+    - P
+    - E
+    - C
+    - I
+    - O
+  - id: es-0335
+    lang: es
+    rank: 6
+    answer: VERTIGO
+    clue: "Sensaci\xF3n de mareo al asomarse desde una gran altura"
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - T
+    - I
+    - G
+    - O
+  - id: es-0336
+    lang: es
+    rank: 6
+    answer: MOLECULA
+    clue: "Grupo de \xE1tomos unidos, la parte m\xE1s peque\xF1a de una sustancia"
+    fact: 
+    tiles:
+    - M
+    - O
+    - L
+    - E
+    - C
+    - U
+    - L
+    - A
+  - id: es-0337
+    lang: es
+    rank: 6
+    answer: NEBLINA
+    clue: "Bruma ligera y baja que dificulta un poco la visi\xF3n"
+    fact: 
+    tiles:
+    - N
+    - E
+    - B
+    - L
+    - I
+    - N
+    - A
+  - id: es-0338
+    lang: es
+    rank: 6
+    answer: OSTRA
+    clue: Molusco de concha rugosa que a veces fabrica perlas
+    fact: 
+    tiles:
+    - O
+    - S
+    - T
+    - R
+    - A
+  - id: es-0339
+    lang: es
+    rank: 6
+    answer: PARACAIDAS
+    clue: "Equipo de tela que frena el descenso al saltar desde un avi\xF3n"
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - A
+    - C
+    - A
+    - I
+    - D
+    - A
+    - S
+  - id: es-0340
+    lang: es
+    rank: 6
+    answer: REFUGIO
+    clue: Lugar donde protegerse del mal tiempo o de un peligro
+    fact: 
+    tiles:
+    - R
+    - E
+    - F
+    - U
+    - G
+    - I
+    - O
+  - id: es-0341
+    lang: es
+    rank: 6
+    answer: SINFONIA
+    clue: "Composici\xF3n musical extensa escrita para orquesta completa"
+    fact: 
+    tiles:
+    - S
+    - I
+    - N
+    - F
+    - O
+    - N
+    - I
+    - A
+  - id: es-0342
+    lang: es
+    rank: 6
+    answer: TOBOGAN
+    clue: "Rampa por la que los ni\xF1os se deslizan en el parque"
+    fact: 
+    tiles:
+    - T
+    - O
+    - B
+    - O
+    - G
+    - A
+    - N
+  - id: es-0343
+    lang: es
+    rank: 6
+    answer: VENENO
+    clue: "Sustancia que causa da\xF1o grave o la muerte si se ingiere"
+    fact: 
+    tiles:
+    - V
+    - E
+    - N
+    - E
+    - N
+    - O
+  - id: es-0344
+    lang: es
+    rank: 6
+    answer: MAJESTAD
+    clue: Tratamiento de respeto que se da a los reyes y reinas
+    fact: 
+    tiles:
+    - M
+    - A
+    - J
+    - E
+    - S
+    - T
+    - A
+    - D
+  - id: es-0345
+    lang: es
+    rank: 6
+    answer: NAVAJA
+    clue: Cuchillo cuya hoja se pliega y se guarda dentro del mango
+    fact: 
+    tiles:
+    - N
+    - A
+    - V
+    - A
+    - J
+    - A
+  - id: es-0346
+    lang: es
+    rank: 6
+    answer: PANDERETA
+    clue: Instrumento redondo con sonajas que se agita y golpea con la mano
+    fact: 
+    tiles:
+    - P
+    - A
+    - N
+    - D
+    - E
+    - R
+    - E
+    - T
+    - A
+  - id: es-0347
+    lang: es
+    rank: 6
+    answer: RETRATO
+    clue: "Pintura o fotograf\xEDa que representa a una persona concreta"
+    fact: 
+    tiles:
+    - R
+    - E
+    - T
+    - R
+    - A
+    - T
+    - O
+  - id: es-0348
+    lang: es
+    rank: 6
+    answer: SEQUIA
+    clue: "Largo periodo sin lluvias que agota los r\xEDos y las cosechas"
+    fact: 
+    tiles:
+    - S
+    - E
+    - Q
+    - U
+    - I
+    - A
+  - id: es-0349
+    lang: es
+    rank: 6
+    answer: TORBELLINO
+    clue: "Viento que gira r\xE1pidamente en espiral levantando polvo"
+    fact: 
+    tiles:
+    - T
+    - O
+    - R
+    - B
+    - E
+    - L
+    - L
+    - I
+    - N
+    - O
+  - id: es-0350
+    lang: es
+    rank: 6
+    answer: UMBRAL
+    clue: Parte inferior de la puerta, el paso para entrar en una casa
+    fact: 
+    tiles:
+    - U
+    - M
+    - B
+    - R
+    - A
+    - L
+  - id: es-0351
+    lang: es
+    rank: 6
+    answer: VELERO
+    clue: Barco impulsado por el viento gracias a sus grandes lonas
+    fact: 
+    tiles:
+    - V
+    - E
+    - L
+    - E
+    - R
+    - O
+  - id: es-0352
+    lang: es
+    rank: 6
+    answer: MANIQUI
+    clue: Figura con forma humana que muestra ropa en los escaparates
+    fact: 
+    tiles:
+    - M
+    - A
+    - N
+    - I
+    - Q
+    - U
+    - I
+  - id: es-0353
+    lang: es
+    rank: 6
+    answer: NIEBLA
+    clue: Nube baja pegada al suelo que impide ver a lo lejos
+    fact: 
+    tiles:
+    - N
+    - I
+    - E
+    - B
+    - L
+    - A
+  - id: es-0354
+    lang: es
+    rank: 6
+    answer: PRISMA
+    clue: Cuerpo de cristal que descompone la luz blanca en colores
+    fact: 
+    tiles:
+    - P
+    - R
+    - I
+    - S
+    - M
+    - A
+  - id: es-0355
+    lang: es
+    rank: 6
+    answer: "RUISE\xD1OR"
+    clue: "P\xE1jaro peque\xF1o y pardo famoso por su canto melodioso nocturno"
+    fact: 
+    tiles:
+    - R
+    - U
+    - I
+    - S
+    - E
+    - "\xD1"
+    - O
+    - R
+  - id: es-0356
+    lang: es
+    rank: 6
+    answer: SOMBRA
+    clue: Zona oscura que proyecta un cuerpo cuando tapa la luz
+    fact: 
+    tiles:
+    - S
+    - O
+    - M
+    - B
+    - R
+    - A
+  - id: es-0357
+    lang: es
+    rank: 6
+    answer: TEMPESTAD
+    clue: Tormenta fuerte con viento, lluvia y oleaje agitado
+    fact: 
+    tiles:
+    - T
+    - E
+    - M
+    - P
+    - E
+    - S
+    - T
+    - A
+    - D
+  - id: es-0358
+    lang: es
+    rank: 6
+    answer: VENDAVAL
+    clue: Viento muy fuerte que sopla con gran violencia
+    fact: 
+    tiles:
+    - V
+    - E
+    - N
+    - D
+    - A
+    - V
+    - A
+    - L
+  - id: es-0359
+    lang: es
+    rank: 6
+    answer: ZOOLOGICO
+    clue: Parque donde se exhiben animales salvajes de todo el mundo
+    fact: 
+    tiles:
+    - Z
+    - O
+    - O
+    - L
+    - O
+    - G
+    - I
+    - C
+    - O
+  - id: es-0360
+    lang: es
+    rank: 6
+    answer: MARIQUITA
+    clue: "Peque\xF1o escarabajo rojo con puntos negros en el caparaz\xF3n"
+    fact: Sus puntos no indican la edad; dependen de la especie.
+    tiles:
+    - M
+    - A
+    - R
+    - I
+    - Q
+    - U
+    - I
+    - T
+    - A
+  - id: es-0361
+    lang: es
+    rank: 7
+    answer: MELANCOLIA
+    clue: Tristeza vaga y profunda que no tiene una causa concreta
+    fact: 
+    tiles:
+    - M
+    - E
+    - L
+    - A
+    - N
+    - C
+    - O
+    - L
+    - I
+    - A
+  - id: es-0362
+    lang: es
+    rank: 7
+    answer: NAVEGANTE
+    clue: "Persona que viaja por mar dirigiendo una embarcaci\xF3n"
+    fact: 
+    tiles:
+    - N
+    - A
+    - V
+    - E
+    - G
+    - A
+    - N
+    - T
+    - E
+  - id: es-0363
+    lang: es
+    rank: 7
+    answer: OBELISCO
+    clue: Monumento de piedra alto, de cuatro caras y punta piramidal
+    fact: Los antiguos egipcios los tallaban en una sola pieza de piedra.
+    tiles:
+    - O
+    - B
+    - E
+    - L
+    - I
+    - S
+    - C
+    - O
+  - id: es-0364
+    lang: es
+    rank: 7
+    answer: PARADOJA
+    clue: Idea que parece contradictoria pero que puede ser cierta
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - A
+    - D
+    - O
+    - J
+    - A
+  - id: es-0365
+    lang: es
+    rank: 7
+    answer: QUIMERA
+    clue: "Ilusi\xF3n imposible de realizar; tambi\xE9n un monstruo mitol\xF3gico"
+    fact: 
+    tiles:
+    - Q
+    - U
+    - I
+    - M
+    - E
+    - R
+    - A
+  - id: es-0366
+    lang: es
+    rank: 7
+    answer: RETORICA
+    clue: Arte de hablar o escribir de forma elegante y persuasiva
+    fact: 
+    tiles:
+    - R
+    - E
+    - T
+    - O
+    - R
+    - I
+    - C
+    - A
+  - id: es-0367
+    lang: es
+    rank: 7
+    answer: SARCASMO
+    clue: "Burla ir\xF3nica y mordaz con intenci\xF3n de herir a alguien"
+    fact: 
+    tiles:
+    - S
+    - A
+    - R
+    - C
+    - A
+    - S
+    - M
+    - O
+  - id: es-0368
+    lang: es
+    rank: 7
+    answer: TALISMAN
+    clue: "Objeto al que se atribuyen poderes m\xE1gicos para dar suerte"
+    fact: 
+    tiles:
+    - T
+    - A
+    - L
+    - I
+    - S
+    - M
+    - A
+    - N
+  - id: es-0369
+    lang: es
+    rank: 7
+    answer: UTOPIA
+    clue: Proyecto de sociedad ideal que parece imposible de alcanzar
+    fact: "La palabra la invent\xF3 un escritor ingl\xE9s en 1516."
+    tiles:
+    - U
+    - T
+    - O
+    - P
+    - I
+    - A
+  - id: es-0370
+    lang: es
+    rank: 7
+    answer: VORAGINE
+    clue: "Remolino violento de agua; tambi\xE9n un torbellino de sucesos"
+    fact: 
+    tiles:
+    - V
+    - O
+    - R
+    - A
+    - G
+    - I
+    - N
+    - E
+  - id: es-0371
+    lang: es
+    rank: 7
+    answer: MAGNOLIA
+    clue: "\xC1rbol ornamental de grandes flores blancas y muy perfumadas"
+    fact: "Es un grupo de plantas con flor tan antiguo que exist\xEDa antes que las abejas."
+    tiles:
+    - M
+    - A
+    - G
+    - N
+    - O
+    - L
+    - I
+    - A
+  - id: es-0372
+    lang: es
+    rank: 7
+    answer: NEBULOSA
+    clue: Enorme nube de gas y polvo que flota en el espacio
+    fact: En algunas de ellas nacen estrellas nuevas.
+    tiles:
+    - N
+    - E
+    - B
+    - U
+    - L
+    - O
+    - S
+    - A
+  - id: es-0373
+    lang: es
+    rank: 7
+    answer: OPULENCIA
+    clue: Gran abundancia de riqueza, bienes y lujo
+    fact: 
+    tiles:
+    - O
+    - P
+    - U
+    - L
+    - E
+    - N
+    - C
+    - I
+    - A
+  - id: es-0374
+    lang: es
+    rank: 7
+    answer: PENTAGRAMA
+    clue: "Conjunto de cinco l\xEDneas horizontales donde se escriben las notas"
+    fact: 
+    tiles:
+    - P
+    - E
+    - N
+    - T
+    - A
+    - G
+    - R
+    - A
+    - M
+    - A
+  - id: es-0375
+    lang: es
+    rank: 7
+    answer: QUIMICA
+    clue: "Ciencia que estudia la composici\xF3n y transformaci\xF3n de las sustancias"
+    fact: 
+    tiles:
+    - Q
+    - U
+    - I
+    - M
+    - I
+    - C
+    - A
+  - id: es-0376
+    lang: es
+    rank: 7
+    answer: RECOVECO
+    clue: "Rinc\xF3n escondido o vuelta estrecha de un camino"
+    fact: 
+    tiles:
+    - R
+    - E
+    - C
+    - O
+    - V
+    - E
+    - C
+    - O
+  - id: es-0377
+    lang: es
+    rank: 7
+    answer: SILUETA
+    clue: Contorno oscuro de una figura recortada sobre un fondo claro
+    fact: 
+    tiles:
+    - S
+    - I
+    - L
+    - U
+    - E
+    - T
+    - A
+  - id: es-0378
+    lang: es
+    rank: 7
+    answer: TAPIZ
+    clue: Tejido decorativo grande que se cuelga en las paredes
+    fact: 
+    tiles:
+    - T
+    - A
+    - P
+    - I
+    - Z
+  - id: es-0379
+    lang: es
+    rank: 7
+    answer: UBICUO
+    clue: Que parece estar presente en todas partes a la vez
+    fact: 
+    tiles:
+    - U
+    - B
+    - I
+    - C
+    - U
+    - O
+  - id: es-0380
+    lang: es
+    rank: 7
+    answer: VESTIGIO
+    clue: "Huella o resto que queda de algo que ya pas\xF3"
+    fact: 
+    tiles:
+    - V
+    - E
+    - S
+    - T
+    - I
+    - G
+    - I
+    - O
+  - id: es-0381
+    lang: es
+    rank: 7
+    answer: MANANTIAL
+    clue: Lugar donde el agua brota de la tierra de forma natural
+    fact: 
+    tiles:
+    - M
+    - A
+    - N
+    - A
+    - N
+    - T
+    - I
+    - A
+    - L
+  - id: es-0382
+    lang: es
+    rank: 7
+    answer: NEUMATICO
+    clue: Cubierta de goma llena de aire que rodea la rueda de un coche
+    fact: 
+    tiles:
+    - N
+    - E
+    - U
+    - M
+    - A
+    - T
+    - I
+    - C
+    - O
+  - id: es-0383
+    lang: es
+    rank: 7
+    answer: OCASO
+    clue: "Puesta del sol; tambi\xE9n la decadencia de algo"
+    fact: 
+    tiles:
+    - O
+    - C
+    - A
+    - S
+    - O
+  - id: es-0384
+    lang: es
+    rank: 7
+    answer: PERISCOPIO
+    clue: Tubo con espejos para mirar desde un submarino sumergido
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - I
+    - S
+    - C
+    - O
+    - P
+    - I
+    - O
+  - id: es-0385
+    lang: es
+    rank: 7
+    answer: RELICARIO
+    clue: Caja o estuche donde se guardan objetos venerados
+    fact: 
+    tiles:
+    - R
+    - E
+    - L
+    - I
+    - C
+    - A
+    - R
+    - I
+    - O
+  - id: es-0386
+    lang: es
+    rank: 7
+    answer: SOLSTICIO
+    clue: "Fecha del d\xEDa m\xE1s largo o m\xE1s corto del a\xF1o"
+    fact: En el hemisferio norte el de verano cae el 20 o 21 de junio.
+    tiles:
+    - S
+    - O
+    - L
+    - S
+    - T
+    - I
+    - C
+    - I
+    - O
+  - id: es-0387
+    lang: es
+    rank: 7
+    answer: TRAVESIA
+    clue: "Viaje largo por mar o cruzando una regi\xF3n extensa"
+    fact: 
+    tiles:
+    - T
+    - R
+    - A
+    - V
+    - E
+    - S
+    - I
+    - A
+  - id: es-0388
+    lang: es
+    rank: 7
+    answer: VEHEMENCIA
+    clue: "Fuerza e \xEDmpetu apasionado con que se dice o hace algo"
+    fact: 
+    tiles:
+    - V
+    - E
+    - H
+    - E
+    - M
+    - E
+    - N
+    - C
+    - I
+    - A
+  - id: es-0389
+    lang: es
+    rank: 7
+    answer: MOSQUETERO
+    clue: Soldado antiguo armado con un arma de fuego larga
+    fact: 
+    tiles:
+    - M
+    - O
+    - S
+    - Q
+    - U
+    - E
+    - T
+    - E
+    - R
+    - O
+  - id: es-0390
+    lang: es
+    rank: 7
+    answer: NOMADA
+    clue: Dicho de un pueblo, que se desplaza sin residencia fija
+    fact: 
+    tiles:
+    - N
+    - O
+    - M
+    - A
+    - D
+    - A
+  - id: es-0391
+    lang: es
+    rank: 7
+    answer: ORFEBRE
+    clue: Artesano que trabaja el oro, la plata y otros metales preciosos
+    fact: 
+    tiles:
+    - O
+    - R
+    - F
+    - E
+    - B
+    - R
+    - E
+  - id: es-0392
+    lang: es
+    rank: 7
+    answer: PATRIMONIO
+    clue: Conjunto de bienes heredados de los antepasados
+    fact: 
+    tiles:
+    - P
+    - A
+    - T
+    - R
+    - I
+    - M
+    - O
+    - N
+    - I
+    - O
+  - id: es-0393
+    lang: es
+    rank: 7
+    answer: RECIPROCO
+    clue: Que se da o se hace por igual entre dos partes
+    fact: 
+    tiles:
+    - R
+    - E
+    - C
+    - I
+    - P
+    - R
+    - O
+    - C
+    - O
+  - id: es-0394
+    lang: es
+    rank: 7
+    answer: SERENATA
+    clue: "M\xFAsica que se canta de noche bajo la ventana de alguien"
+    fact: 
+    tiles:
+    - S
+    - E
+    - R
+    - E
+    - N
+    - A
+    - T
+    - A
+  - id: es-0395
+    lang: es
+    rank: 7
+    answer: TORRENTE
+    clue: "Corriente de agua r\xE1pida e impetuosa que baja de la monta\xF1a"
+    fact: 
+    tiles:
+    - T
+    - O
+    - R
+    - R
+    - E
+    - N
+    - T
+    - E
+  - id: es-0396
+    lang: es
+    rank: 7
+    answer: VIRTUOSO
+    clue: "M\xFAsico que domina su instrumento con una maestr\xEDa excepcional"
+    fact: 
+    tiles:
+    - V
+    - I
+    - R
+    - T
+    - U
+    - O
+    - S
+    - O
+  - id: es-0397
+    lang: es
+    rank: 7
+    answer: MINUCIOSO
+    clue: "Que presta atenci\xF3n hasta a los detalles m\xE1s peque\xF1os"
+    fact: 
+    tiles:
+    - M
+    - I
+    - N
+    - U
+    - C
+    - I
+    - O
+    - S
+    - O
+  - id: es-0398
+    lang: es
+    rank: 7
+    answer: NARRADOR
+    clue: Persona o voz que cuenta la historia de un relato
+    fact: 
+    tiles:
+    - N
+    - A
+    - R
+    - R
+    - A
+    - D
+    - O
+    - R
+  - id: es-0399
+    lang: es
+    rank: 7
+    answer: OSCILAR
+    clue: "Moverse de un lado a otro como hace un p\xE9ndulo"
+    fact: 
+    tiles:
+    - O
+    - S
+    - C
+    - I
+    - L
+    - A
+    - R
+  - id: es-0400
+    lang: es
+    rank: 7
+    answer: PROLOGO
+    clue: Texto que precede a la obra principal de un libro
+    fact: 
+    tiles:
+    - P
+    - R
+    - O
+    - L
+    - O
+    - G
+    - O
+  - id: es-0401
+    lang: es
+    rank: 7
+    answer: RUBRICA
+    clue: "Rasgo que se a\xF1ade a la firma; tambi\xE9n una pauta de evaluaci\xF3n"
+    fact: 
+    tiles:
+    - R
+    - U
+    - B
+    - R
+    - I
+    - C
+    - A
+  - id: es-0402
+    lang: es
+    rank: 7
+    answer: SOSIEGO
+    clue: "Tranquilidad, calma y serenidad del \xE1nimo"
+    fact: 
+    tiles:
+    - S
+    - O
+    - S
+    - I
+    - E
+    - G
+    - O
+  - id: es-0403
+    lang: es
+    rank: 7
+    answer: TENACIDAD
+    clue: Firmeza y constancia para lograr un objetivo pese a todo
+    fact: 
+    tiles:
+    - T
+    - E
+    - N
+    - A
+    - C
+    - I
+    - D
+    - A
+    - D
+  - id: es-0404
+    lang: es
+    rank: 7
+    answer: VERTIENTE
+    clue: "Ladera de una monta\xF1a por la que corre el agua"
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - T
+    - I
+    - E
+    - N
+    - T
+    - E
+  - id: es-0405
+    lang: es
+    rank: 7
+    answer: MERIDIANO
+    clue: "L\xEDnea imaginaria que une los dos polos de la Tierra"
+    fact: 
+    tiles:
+    - M
+    - E
+    - R
+    - I
+    - D
+    - I
+    - A
+    - N
+    - O
+  - id: es-0406
+    lang: es
+    rank: 7
+    answer: NAUSEA
+    clue: "Malestar en el est\xF3mago acompa\xF1ado de ganas de vomitar"
+    fact: 
+    tiles:
+    - N
+    - A
+    - U
+    - S
+    - E
+    - A
+  - id: es-0407
+    lang: es
+    rank: 7
+    answer: OBSTINADO
+    clue: "Que mantiene su postura sin ceder ante ning\xFAn argumento"
+    fact: 
+    tiles:
+    - O
+    - B
+    - S
+    - T
+    - I
+    - N
+    - A
+    - D
+    - O
+  - id: es-0408
+    lang: es
+    rank: 7
+    answer: PLENILUNIO
+    clue: "Fase en que el sat\xE9lite terrestre se ve completamente iluminado"
+    fact: 
+    tiles:
+    - P
+    - L
+    - E
+    - N
+    - I
+    - L
+    - U
+    - N
+    - I
+    - O
+  - id: es-0409
+    lang: es
+    rank: 7
+    answer: RESPLANDOR
+    clue: Luz muy intensa que despide un cuerpo brillante
+    fact: 
+    tiles:
+    - R
+    - E
+    - S
+    - P
+    - L
+    - A
+    - N
+    - D
+    - O
+    - R
+  - id: es-0410
+    lang: es
+    rank: 7
+    answer: SUSURRO
+    clue: "Sonido suave de quien habla muy bajito al o\xEDdo"
+    fact: 
+    tiles:
+    - S
+    - U
+    - S
+    - U
+    - R
+    - R
+    - O
+  - id: es-0411
+    lang: es
+    rank: 7
+    answer: TRIBUTO
+    clue: "Impuesto que se paga; tambi\xE9n un homenaje de admiraci\xF3n"
+    fact: 
+    tiles:
+    - T
+    - R
+    - I
+    - B
+    - U
+    - T
+    - O
+  - id: es-0412
+    lang: es
+    rank: 7
+    answer: VAGABUNDO
+    clue: Persona que va de un lugar a otro sin hogar fijo
+    fact: 
+    tiles:
+    - V
+    - A
+    - G
+    - A
+    - B
+    - U
+    - N
+    - D
+    - O
+  - id: es-0413
+    lang: es
+    rank: 7
+    answer: MIRADOR
+    clue: Lugar elevado desde el que se contempla un paisaje
+    fact: 
+    tiles:
+    - M
+    - I
+    - R
+    - A
+    - D
+    - O
+    - R
+  - id: es-0414
+    lang: es
+    rank: 7
+    answer: ORACULO
+    clue: "Respuesta de los dioses en la Antig\xFCedad o lugar donde se daba"
+    fact: 
+    tiles:
+    - O
+    - R
+    - A
+    - C
+    - U
+    - L
+    - O
+  - id: es-0415
+    lang: es
+    rank: 7
+    answer: PEREGRINO
+    clue: Persona que viaja a pie hasta un lugar sagrado
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - E
+    - G
+    - R
+    - I
+    - N
+    - O
+  - id: es-0416
+    lang: es
+    rank: 7
+    answer: SALITRE
+    clue: Sustancia blanquecina que aparece en paredes cercanas a la costa
+    fact: 
+    tiles:
+    - S
+    - A
+    - L
+    - I
+    - T
+    - R
+    - E
+  - id: es-0417
+    lang: es
+    rank: 7
+    answer: TUNDRA
+    clue: "Llanura helada y sin \xE1rboles de las regiones polares"
+    fact: Bajo su suelo hay una capa siempre congelada llamada permafrost.
+    tiles:
+    - T
+    - U
+    - N
+    - D
+    - R
+    - A
+  - id: es-0418
+    lang: es
+    rank: 7
+    answer: UNANIME
+    clue: "Dicho de una decisi\xF3n, que todos apoyan sin excepci\xF3n"
+    fact: 
+    tiles:
+    - U
+    - N
+    - A
+    - N
+    - I
+    - M
+    - E
+  - id: es-0419
+    lang: es
+    rank: 7
+    answer: VERSATIL
+    clue: Capaz de adaptarse con facilidad a tareas muy distintas
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - S
+    - A
+    - T
+    - I
+    - L
+  - id: es-0420
+    lang: es
+    rank: 7
+    answer: ZOZOBRA
+    clue: "Inquietud y angustia; tambi\xE9n el peligro de hundirse un barco"
+    fact: 
+    tiles:
+    - Z
+    - O
+    - Z
+    - O
+    - B
+    - R
+    - A
+  - id: es-0421
+    lang: es
+    rank: 8
+    answer: MISANTROPO
+    clue: "Persona que rechaza el trato con los dem\xE1s seres humanos"
+    fact: "Viene del griego y significa \xABque odia al ser humano\xBB."
+    tiles:
+    - M
+    - I
+    - S
+    - A
+    - N
+    - T
+    - R
+    - O
+    - P
+    - O
+  - id: es-0422
+    lang: es
+    rank: 8
+    answer: NEFASTO
+    clue: Que causa desgracia o resulta muy perjudicial
+    fact: 
+    tiles:
+    - N
+    - E
+    - F
+    - A
+    - S
+    - T
+    - O
+  - id: es-0423
+    lang: es
+    rank: 8
+    answer: OBSEQUIOSO
+    clue: "Excesivamente amable y deseoso de agradar a los dem\xE1s"
+    fact: 
+    tiles:
+    - O
+    - B
+    - S
+    - E
+    - Q
+    - U
+    - I
+    - O
+    - S
+    - O
+  - id: es-0424
+    lang: es
+    rank: 8
+    answer: PARSIMONIA
+    clue: Lentitud y calma excesivas al actuar o hablar
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - S
+    - I
+    - M
+    - O
+    - N
+    - I
+    - A
+  - id: es-0425
+    lang: es
+    rank: 8
+    answer: QUEBRANTO
+    clue: "P\xE9rdida o da\xF1o grande; tambi\xE9n una profunda aflicci\xF3n"
+    fact: 
+    tiles:
+    - Q
+    - U
+    - E
+    - B
+    - R
+    - A
+    - N
+    - T
+    - O
+  - id: es-0426
+    lang: es
+    rank: 8
+    answer: RECONDITO
+    clue: "Muy escondido, reservado y dif\xEDcil de encontrar"
+    fact: 
+    tiles:
+    - R
+    - E
+    - C
+    - O
+    - N
+    - D
+    - I
+    - T
+    - O
+  - id: es-0427
+    lang: es
+    rank: 8
+    answer: SOFISMA
+    clue: Argumento falso que tiene apariencia de verdad
+    fact: Procede de los sofistas, maestros de oratoria de la antigua Grecia.
+    tiles:
+    - S
+    - O
+    - F
+    - I
+    - S
+    - M
+    - A
+  - id: es-0428
+    lang: es
+    rank: 8
+    answer: TACITURNO
+    clue: "Callado, triste y poco comunicativo por car\xE1cter"
+    fact: 
+    tiles:
+    - T
+    - A
+    - C
+    - I
+    - T
+    - U
+    - R
+    - N
+    - O
+  - id: es-0429
+    lang: es
+    rank: 8
+    answer: UFANO
+    clue: "Orgulloso y muy satisfecho de s\xED mismo o de lo logrado"
+    fact: 
+    tiles:
+    - U
+    - F
+    - A
+    - N
+    - O
+  - id: es-0430
+    lang: es
+    rank: 8
+    answer: VEROSIMIL
+    clue: "Que resulta cre\xEDble y podr\xEDa haber sucedido de verdad"
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - O
+    - S
+    - I
+    - M
+    - I
+    - L
+  - id: es-0431
+    lang: es
+    rank: 8
+    answer: MELIFLUO
+    clue: Excesivamente dulce, suave o delicado en el trato o al hablar
+    fact: 
+    tiles:
+    - M
+    - E
+    - L
+    - I
+    - F
+    - L
+    - U
+    - O
+  - id: es-0432
+    lang: es
+    rank: 8
+    answer: NIGROMANTE
+    clue: Persona que pretende adivinar el futuro invocando a los muertos
+    fact: 
+    tiles:
+    - N
+    - I
+    - G
+    - R
+    - O
+    - M
+    - A
+    - N
+    - T
+    - E
+  - id: es-0433
+    lang: es
+    rank: 8
+    answer: OSTRACISMO
+    clue: "Exclusi\xF3n o apartamiento de alguien de la vida p\xFAblica"
+    fact: "En la antigua Atenas se votaba escribiendo nombres en trozos de cer\xE1mica."
+    tiles:
+    - O
+    - S
+    - T
+    - R
+    - A
+    - C
+    - I
+    - S
+    - M
+    - O
+  - id: es-0434
+    lang: es
+    rank: 8
+    answer: PERSPICAZ
+    clue: Que capta las cosas con agudeza, rapidez y profundidad
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - S
+    - P
+    - I
+    - C
+    - A
+    - Z
+  - id: es-0435
+    lang: es
+    rank: 8
+    answer: QUIEBRA
+    clue: "Ruina econ\xF3mica de una empresa que ya no puede pagar sus deudas"
+    fact: 
+    tiles:
+    - Q
+    - U
+    - I
+    - E
+    - B
+    - R
+    - A
+  - id: es-0436
+    lang: es
+    rank: 8
+    answer: RETAHILA
+    clue: Serie larga de cosas que se dicen una tras otra
+    fact: 
+    tiles:
+    - R
+    - E
+    - T
+    - A
+    - H
+    - I
+    - L
+    - A
+  - id: es-0437
+    lang: es
+    rank: 8
+    answer: SEMPITERNO
+    clue: Que dura para siempre y nunca tiene final
+    fact: 
+    tiles:
+    - S
+    - E
+    - M
+    - P
+    - I
+    - T
+    - E
+    - R
+    - N
+    - O
+  - id: es-0438
+    lang: es
+    rank: 8
+    answer: TRIFULCA
+    clue: Pelea ruidosa y desordenada entre varias personas
+    fact: 
+    tiles:
+    - T
+    - R
+    - I
+    - F
+    - U
+    - L
+    - C
+    - A
+  - id: es-0439
+    lang: es
+    rank: 8
+    answer: UBERRIMO
+    clue: "Dicho de un terreno, extremadamente f\xE9rtil y abundante"
+    fact: 
+    tiles:
+    - U
+    - B
+    - E
+    - R
+    - R
+    - I
+    - M
+    - O
+  - id: es-0440
+    lang: es
+    rank: 8
+    answer: VILIPENDIO
+    clue: "Desprecio o humillaci\xF3n p\xFAblica hacia alguien"
+    fact: 
+    tiles:
+    - V
+    - I
+    - L
+    - I
+    - P
+    - E
+    - N
+    - D
+    - I
+    - O
+  - id: es-0441
+    lang: es
+    rank: 8
+    answer: MAGNANIMO
+    clue: "Generoso y noble de esp\xEDritu, que perdona con facilidad"
+    fact: 
+    tiles:
+    - M
+    - A
+    - G
+    - N
+    - A
+    - N
+    - I
+    - M
+    - O
+  - id: es-0442
+    lang: es
+    rank: 8
+    answer: NIMIEDAD
+    clue: Cosa insignificante, de muy poca importancia
+    fact: 
+    tiles:
+    - N
+    - I
+    - M
+    - I
+    - E
+    - D
+    - A
+    - D
+  - id: es-0443
+    lang: es
+    rank: 8
+    answer: OBNUBILAR
+    clue: Ofuscar el entendimiento hasta impedir pensar con claridad
+    fact: 
+    tiles:
+    - O
+    - B
+    - N
+    - U
+    - B
+    - I
+    - L
+    - A
+    - R
+  - id: es-0444
+    lang: es
+    rank: 8
+    answer: PROLIJO
+    clue: Demasiado largo, extenso y detallado al explicar algo
+    fact: 
+    tiles:
+    - P
+    - R
+    - O
+    - L
+    - I
+    - J
+    - O
+  - id: es-0445
+    lang: es
+    rank: 8
+    answer: RESQUEMOR
+    clue: "Resentimiento que queda en el \xE1nimo tras una ofensa"
+    fact: 
+    tiles:
+    - R
+    - E
+    - S
+    - Q
+    - U
+    - E
+    - M
+    - O
+    - R
+  - id: es-0446
+    lang: es
+    rank: 8
+    answer: SIBILINO
+    clue: "Misterioso, de significado oculto y dif\xEDcil de descifrar"
+    fact: 
+    tiles:
+    - S
+    - I
+    - B
+    - I
+    - L
+    - I
+    - N
+    - O
+  - id: es-0447
+    lang: es
+    rank: 8
+    answer: TROPELIA
+    clue: "Abuso o acto violento cometido contra la ley o los dem\xE1s"
+    fact: 
+    tiles:
+    - T
+    - R
+    - O
+    - P
+    - E
+    - L
+    - I
+    - A
+  - id: es-0448
+    lang: es
+    rank: 8
+    answer: VERBORREA
+    clue: Exceso de palabras al hablar sin decir gran cosa
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - B
+    - O
+    - R
+    - R
+    - E
+    - A
+  - id: es-0449
+    lang: es
+    rank: 8
+    answer: MENOSCABO
+    clue: "Da\xF1o o disminuci\xF3n del valor, la fama o la calidad"
+    fact: 
+    tiles:
+    - M
+    - E
+    - N
+    - O
+    - S
+    - C
+    - A
+    - B
+    - O
+  - id: es-0450
+    lang: es
+    rank: 8
+    answer: NEFELIBATA
+    clue: "Persona so\xF1adora que vive en las nubes, ajena a la realidad"
+    fact: "Viene del griego y significa literalmente \xABque anda por las nubes\xBB."
+    tiles:
+    - N
+    - E
+    - F
+    - E
+    - L
+    - I
+    - B
+    - A
+    - T
+    - A
+  - id: es-0451
+    lang: es
+    rank: 8
+    answer: OBCECADO
+    clue: "Que no atiende a razones por un empe\xF1o ciego"
+    fact: 
+    tiles:
+    - O
+    - B
+    - C
+    - E
+    - C
+    - A
+    - D
+    - O
+  - id: es-0452
+    lang: es
+    rank: 8
+    answer: PERENNE
+    clue: Que dura siempre; dicho de una planta, que no pierde las hojas
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - E
+    - N
+    - N
+    - E
+  - id: es-0453
+    lang: es
+    rank: 8
+    answer: RUBICUNDO
+    clue: De cara rojiza y aspecto saludable
+    fact: 
+    tiles:
+    - R
+    - U
+    - B
+    - I
+    - C
+    - U
+    - N
+    - D
+    - O
+  - id: es-0454
+    lang: es
+    rank: 8
+    answer: SOSLAYAR
+    clue: "Esquivar una dificultad o pregunta inc\xF3moda d\xE1ndole un rodeo"
+    fact: 
+    tiles:
+    - S
+    - O
+    - S
+    - L
+    - A
+    - Y
+    - A
+    - R
+  - id: es-0455
+    lang: es
+    rank: 8
+    answer: TRASIEGO
+    clue: Ir y venir constante de personas o cosas de un sitio a otro
+    fact: 
+    tiles:
+    - T
+    - R
+    - A
+    - S
+    - I
+    - E
+    - G
+    - O
+  - id: es-0456
+    lang: es
+    rank: 8
+    answer: VAHIDO
+    clue: Desvanecimiento breve provocado por un mareo
+    fact: 
+    tiles:
+    - V
+    - A
+    - H
+    - I
+    - D
+    - O
+  - id: es-0457
+    lang: es
+    rank: 8
+    answer: MORDAZ
+    clue: "Que critica con una iron\xEDa aguda e hiriente"
+    fact: 
+    tiles:
+    - M
+    - O
+    - R
+    - D
+    - A
+    - Z
+  - id: es-0458
+    lang: es
+    rank: 8
+    answer: NOVEL
+    clue: "Que empieza en una actividad y a\xFAn tiene poca experiencia"
+    fact: 
+    tiles:
+    - N
+    - O
+    - V
+    - E
+    - L
+  - id: es-0459
+    lang: es
+    rank: 8
+    answer: OPROBIO
+    clue: "Deshonra y verg\xFCenza p\xFAblica que sufre alguien"
+    fact: 
+    tiles:
+    - O
+    - P
+    - R
+    - O
+    - B
+    - I
+    - O
+  - id: es-0460
+    lang: es
+    rank: 8
+    answer: PUSILANIME
+    clue: "Falto de valor y de \xE1nimo ante las dificultades"
+    fact: 
+    tiles:
+    - P
+    - U
+    - S
+    - I
+    - L
+    - A
+    - N
+    - I
+    - M
+    - E
+  - id: es-0461
+    lang: es
+    rank: 8
+    answer: REDOMADO
+    clue: Que posee una cualidad, sobre todo negativa, en grado sumo
+    fact: 
+    tiles:
+    - R
+    - E
+    - D
+    - O
+    - M
+    - A
+    - D
+    - O
+  - id: es-0462
+    lang: es
+    rank: 8
+    answer: SUCINTO
+    clue: Breve, preciso y conciso al expresarse
+    fact: 
+    tiles:
+    - S
+    - U
+    - C
+    - I
+    - N
+    - T
+    - O
+  - id: es-0463
+    lang: es
+    rank: 8
+    answer: TESITURA
+    clue: "Situaci\xF3n en que se encuentra alguien; tambi\xE9n registro de una voz"
+    fact: 
+    tiles:
+    - T
+    - E
+    - S
+    - I
+    - T
+    - U
+    - R
+    - A
+  - id: es-0464
+    lang: es
+    rank: 8
+    answer: VORAZ
+    clue: Que come con mucha ansia y en gran cantidad
+    fact: 
+    tiles:
+    - V
+    - O
+    - R
+    - A
+    - Z
+  - id: es-0465
+    lang: es
+    rank: 8
+    answer: MEOLLO
+    clue: "Parte esencial o m\xE1s importante de un asunto"
+    fact: 
+    tiles:
+    - M
+    - E
+    - O
+    - L
+    - L
+    - O
+  - id: es-0466
+    lang: es
+    rank: 8
+    answer: NOCTAMBULO
+    clue: "Persona que prefiere estar activa mientras los dem\xE1s duermen"
+    fact: 
+    tiles:
+    - N
+    - O
+    - C
+    - T
+    - A
+    - M
+    - B
+    - U
+    - L
+    - O
+  - id: es-0467
+    lang: es
+    rank: 8
+    answer: OSTENTOSO
+    clue: Que exhibe su riqueza de forma llamativa y exagerada
+    fact: 
+    tiles:
+    - O
+    - S
+    - T
+    - E
+    - N
+    - T
+    - O
+    - S
+    - O
+  - id: es-0468
+    lang: es
+    rank: 8
+    answer: PALADIN
+    clue: "Caballero valeroso; tambi\xE9n defensor apasionado de una causa"
+    fact: "As\xED se llamaba a los doce caballeros legendarios de un famoso emperador medieval."
+    tiles:
+    - P
+    - A
+    - L
+    - A
+    - D
+    - I
+    - N
+  - id: es-0469
+    lang: es
+    rank: 8
+    answer: "REFUNFU\xD1AR"
+    clue: Murmurar entre dientes mostrando enfado o desagrado
+    fact: 
+    tiles:
+    - R
+    - E
+    - F
+    - U
+    - N
+    - F
+    - U
+    - "\xD1"
+    - A
+    - R
+  - id: es-0470
+    lang: es
+    rank: 8
+    answer: SOLAZ
+    clue: Placer y descanso que alivia de las fatigas del trabajo
+    fact: 
+    tiles:
+    - S
+    - O
+    - L
+    - A
+    - Z
+  - id: es-0471
+    lang: es
+    rank: 8
+    answer: TEMERARIO
+    clue: "Que act\xFAa con imprudencia y sin medir el peligro"
+    fact: 
+    tiles:
+    - T
+    - E
+    - M
+    - E
+    - R
+    - A
+    - R
+    - I
+    - O
+  - id: es-0472
+    lang: es
+    rank: 8
+    answer: UMBRIO
+    clue: Dicho de un lugar, que tiene mucha sombra y poca luz
+    fact: 
+    tiles:
+    - U
+    - M
+    - B
+    - R
+    - I
+    - O
+  - id: es-0473
+    lang: es
+    rank: 8
+    answer: VICISITUD
+    clue: Cambio o suceso inesperado, generalmente adverso
+    fact: 
+    tiles:
+    - V
+    - I
+    - C
+    - I
+    - S
+    - I
+    - T
+    - U
+    - D
+  - id: es-0474
+    lang: es
+    rank: 8
+    answer: MAMPARA
+    clue: Panel que divide un espacio o protege del agua en la ducha
+    fact: 
+    tiles:
+    - M
+    - A
+    - M
+    - P
+    - A
+    - R
+    - A
+  - id: es-0475
+    lang: es
+    rank: 8
+    answer: NUBARRON
+    clue: Masa grande y oscura en el cielo que anuncia tormenta
+    fact: 
+    tiles:
+    - N
+    - U
+    - B
+    - A
+    - R
+    - R
+    - O
+    - N
+  - id: es-0476
+    lang: es
+    rank: 8
+    answer: PERORATA
+    clue: Discurso largo, pesado e inoportuno que nadie quiere escuchar
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - O
+    - R
+    - A
+    - T
+    - A
+  - id: es-0477
+    lang: es
+    rank: 8
+    answer: "RAPI\xD1A"
+    clue: "Robo o saqueo hecho con violencia y precipitaci\xF3n"
+    fact: 
+    tiles:
+    - R
+    - A
+    - P
+    - I
+    - "\xD1"
+    - A
+  - id: es-0478
+    lang: es
+    rank: 8
+    answer: SEQUITO
+    clue: "Grupo de personas que acompa\xF1a a alguien importante"
+    fact: 
+    tiles:
+    - S
+    - E
+    - Q
+    - U
+    - I
+    - T
+    - O
+  - id: es-0479
+    lang: es
+    rank: 8
+    answer: TRAMOYA
+    clue: "Maquinaria teatral para cambiar decorados; tambi\xE9n un enredo"
+    fact: 
+    tiles:
+    - T
+    - R
+    - A
+    - M
+    - O
+    - Y
+    - A
+  - id: es-0480
+    lang: es
+    rank: 8
+    answer: ZALAMERO
+    clue: Que halaga en exceso para conseguir algo a cambio
+    fact: 
+    tiles:
+    - Z
+    - A
+    - L
+    - A
+    - M
+    - E
+    - R
+    - O

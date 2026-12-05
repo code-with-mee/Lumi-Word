@@ -18,9 +18,9 @@ namespace Lumi.UI
         };
 
         VisualElement _root, _list;
+        LiveBackground _bg;
         Label _toast;
-        IVisualElementScheduledItem _toastJob, _resetJob;
-        bool _resetArmed;
+        IVisualElementScheduledItem _toastJob;
 
         static SaveService Save => Services.Get<SaveService>();
 
@@ -30,6 +30,21 @@ namespace Lumi.UI
             _root = GetComponent<UIDocument>().rootVisualElement;
             new SafeArea(_root.Need<VisualElement>("safe"));
             ScreenTransition.PlayEnter(_root.Need<VisualElement>("root"));
+            ThemeService.Apply(_root.Need<VisualElement>("root"));
+            _bg = LiveBackground.AttachTo(_root.Need<VisualElement>("root"));
+            ThemeService.BuildPicker(_root.Need<VisualElement>("theme-list"), id =>
+            {
+                UiUtil.Pop(_root.Q("theme-" + id));
+                ShowToast("Theme: " + System.Array.Find(ThemeService.All, t => t.id == id).name);
+            });
+            var live = _root.Need<Button>("live-bg");
+            live.EnableInClassList("selected", ThemeService.LiveBackgroundOn);
+            live.clicked += () =>
+            {
+                ThemeService.SetLiveBackground(!ThemeService.LiveBackgroundOn);
+                live.EnableInClassList("selected", ThemeService.LiveBackgroundOn);
+            };
+            _root.Need<Button>("bg-shuffle").clicked += () => _bg?.Shuffle();
             _list = _root.Need<VisualElement>("lang-list");
             _toast = _root.Need<Label>("toast");
             _toast.Show(false);
@@ -78,25 +93,15 @@ namespace Lumi.UI
 
         void ResetProgress()
         {
-            var note = _root.Q<Label>("reset-note");
-            var row = _root.Q<Button>("reset");
-            if (!_resetArmed)
-            {
-                _resetArmed = true;
-                note.text = "Tap again to erase everything";
-                row.AddToClassList("danger");
-                _resetJob?.Pause();
-                _resetJob = row.schedule.Execute(() => { _resetArmed = false; note.text = "All languages, sparks and hints"; row.RemoveFromClassList("danger"); }).StartingIn(3000);
-                return;
-            }
-            _resetJob?.Pause();
-            _resetArmed = false;
-            Save.ResetAll();
-            Save.Save();
-            note.text = "All languages, sparks and hints";
-            row.RemoveFromClassList("danger");
-            BuildLanguages();
-            ShowToast("Progress reset");
+            ConfirmDialog.Show(_root.Need<VisualElement>("root"), "Reset progress?",
+                "This erases solved words in every language, your sparks and hints. It can't be undone.",
+                "Erase everything", "Keep my progress", () =>
+                {
+                    Save.ResetAll();
+                    Save.Save();
+                    BuildLanguages();
+                    ShowToast("Progress reset");
+                }, danger: true);
         }
 
         void ShowToast(string text)
@@ -107,8 +112,16 @@ namespace Lumi.UI
             _toastJob = _toast.schedule.Execute(() => _toast.Close()).StartingIn(1400);
         }
 
-        void GoBack() => ScreenTransition.Go(_root.Need<VisualElement>("root"), GameBootstrap.MainScene, back: true);
+        /// <summary>Where Back goes: Home by default, or the Game when Settings was opened from Pause.</summary>
+        public static string ReturnScene = GameBootstrap.MainScene;
 
-        void Update() => BackButton.Poll(GoBack);
+        void GoBack()
+        {
+            var to = ReturnScene;
+            ReturnScene = GameBootstrap.MainScene;
+            ScreenTransition.Go(_root.Need<VisualElement>("root"), to, back: true);
+        }
+
+        void Update() => BackButton.Poll(() => { if (!ConfirmDialog.CloseIfOpen(_root.Need<VisualElement>("root"))) GoBack(); });
     }
 }

@@ -1,5 +1,6 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
     <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
+    <Style src="project://database/Assets/_Project/UI/Themes.uss" />
     <ui:VisualElement name="root" class="lumi-root theme-night-sky">
         <ui:VisualElement name="safe" class="safe">
             <ui:VisualElement class="page">
@@ -8,7 +9,20 @@
                     <ui:Label text="Settings" class="display screen-title" />
                     <ui:VisualElement style="width: 122px;" />
                 </ui:VisualElement>
-                <ui:ScrollView class="settings-scroll">
+                <ui:ScrollView class="settings-scroll" vertical-scroller-visibility="Hidden" horizontal-scroller-visibility="Hidden">
+                    <ui:Label text="THEME" class="section-label" />
+                    <ui:VisualElement name="theme-list" class="settings-card" />
+                    <ui:Label text="SOUND &amp; FEEL" class="section-label" />
+                    <ui:VisualElement class="settings-card">
+                        <ui:Button name="live-bg" class="settings-row">
+                            <ui:Label text="Live background" class="settings-row-title" picking-mode="Ignore" />
+                            <ui:VisualElement class="check" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="bg-shuffle" class="settings-row">
+                            <ui:Label text="New background scene" class="settings-row-title" picking-mode="Ignore" />
+                            <ui:Label text="Tap to change" class="settings-row-sub" picking-mode="Ignore" />
+                        </ui:Button>
+                    </ui:VisualElement>
                     <ui:Label text="LANGUAGE" class="section-label" />
                     <ui:Label text="Words, clues and letters change to the language you pick. Progress is kept for each language." class="muted section-help" />
                     <ui:VisualElement name="lang-list" class="settings-card" />
@@ -19,7 +33,7 @@
                             <ui:Label name="reset-note" text="All languages, sparks and hints" class="settings-row-sub" picking-mode="Ignore" />
                         </ui:Button>
                     </ui:VisualElement>
-                    <ui:Label text="Themes, sound, vibration and more arrive in Phase 7." class="muted section-help" style="margin-top: 40px; -unity-text-align: middle-center;" />
+                    <ui:Label text="Music, sound effects and vibration arrive with the audio pass." class="muted section-help" style="margin-top: 40px; -unity-text-align: middle-center;" />
                 </ui:ScrollView>
             </ui:VisualElement>
         </ui:VisualElement>

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: WordPack_en
   m_EditorClassIdentifier: Lumi.Data::Lumi.Data.WordPack
   language: en
-  source: en_test_rank1.csv, en_test_rank2.csv, en_test_rank3.csv, en_test_rank4.csv
+  source: en_rank5.csv, en_rank6.csv, en_rank7.csv, en_rank8.csv, en_test_rank1.csv, en_test_rank2.csv, en_test_rank3.csv, en_test_rank4.csv
   words:
   - id: en-0001
     lang: en
@@ -3395,3 +3395,3524 @@ MonoBehaviour:
     - I
     - O
     - N
+  - id: en-0241
+    lang: en
+    rank: 5
+    answer: AQUEDUCT
+    clue: A raised channel or bridge built to carry water over long distances
+    fact: Some ancient ones still carry water to fountains today.
+    tiles:
+    - A
+    - Q
+    - U
+    - E
+    - D
+    - U
+    - C
+    - T
+  - id: en-0242
+    lang: en
+    rank: 5
+    answer: ALCHEMY
+    clue: Old practice of trying to turn plain metals into gold
+    fact: 
+    tiles:
+    - A
+    - L
+    - C
+    - H
+    - E
+    - M
+    - Y
+  - id: en-0243
+    lang: en
+    rank: 5
+    answer: ASTEROID
+    clue: A rocky body orbiting the sun, smaller than a planet
+    fact: 
+    tiles:
+    - A
+    - S
+    - T
+    - E
+    - R
+    - O
+    - I
+    - D
+  - id: en-0244
+    lang: en
+    rank: 5
+    answer: ARMADILLO
+    clue: A small mammal with a bony shell that can curl up
+    fact: Some kinds can roll themselves into an almost perfect ball.
+    tiles:
+    - A
+    - R
+    - M
+    - A
+    - D
+    - I
+    - L
+    - L
+    - O
+  - id: en-0245
+    lang: en
+    rank: 5
+    answer: BANQUET
+    clue: A grand formal meal served to many guests at once
+    fact: 
+    tiles:
+    - B
+    - A
+    - N
+    - Q
+    - U
+    - E
+    - T
+  - id: en-0246
+    lang: en
+    rank: 5
+    answer: BAZAAR
+    clue: A busy covered market full of stalls and traders
+    fact: 
+    tiles:
+    - B
+    - A
+    - Z
+    - A
+    - A
+    - R
+  - id: en-0247
+    lang: en
+    rank: 5
+    answer: BLUEPRINT
+    clue: A detailed technical plan showing how to build something
+    fact: 
+    tiles:
+    - B
+    - L
+    - U
+    - E
+    - P
+    - R
+    - I
+    - N
+    - T
+  - id: en-0248
+    lang: en
+    rank: 5
+    answer: BOULDER
+    clue: A very large rock, too heavy to lift by hand
+    fact: 
+    tiles:
+    - B
+    - O
+    - U
+    - L
+    - D
+    - E
+    - R
+  - id: en-0249
+    lang: en
+    rank: 5
+    answer: CANTEEN
+    clue: A water bottle for hikers, or a cafeteria at work
+    fact: 
+    tiles:
+    - C
+    - A
+    - N
+    - T
+    - E
+    - E
+    - N
+  - id: en-0250
+    lang: en
+    rank: 5
+    answer: CAVALRY
+    clue: Soldiers who fought while riding on horseback
+    fact: 
+    tiles:
+    - C
+    - A
+    - V
+    - A
+    - L
+    - R
+    - Y
+  - id: en-0251
+    lang: en
+    rank: 5
+    answer: CHANDELIER
+    clue: A fancy hanging light with many branches, often of crystal
+    fact: 
+    tiles:
+    - C
+    - H
+    - A
+    - N
+    - D
+    - E
+    - L
+    - I
+    - E
+    - R
+  - id: en-0252
+    lang: en
+    rank: 5
+    answer: CLOCKWORK
+    clue: Gears and springs that make a wind-up toy move
+    fact: 
+    tiles:
+    - C
+    - L
+    - O
+    - C
+    - K
+    - W
+    - O
+    - R
+    - K
+  - id: en-0253
+    lang: en
+    rank: 5
+    answer: COCOON
+    clue: Silky case a caterpillar spins around itself before changing
+    fact: 
+    tiles:
+    - C
+    - O
+    - C
+    - O
+    - O
+    - N
+  - id: en-0254
+    lang: en
+    rank: 5
+    answer: CORRIDOR
+    clue: A long passage inside a building with doors along it
+    fact: 
+    tiles:
+    - C
+    - O
+    - R
+    - R
+    - I
+    - D
+    - O
+    - R
+  - id: en-0255
+    lang: en
+    rank: 5
+    answer: DECIBEL
+    clue: Unit used to measure how loud a sound is
+    fact: The unit is one tenth of a bel.
+    tiles:
+    - D
+    - E
+    - C
+    - I
+    - B
+    - E
+    - L
+  - id: en-0256
+    lang: en
+    rank: 5
+    answer: DYNAMO
+    clue: A machine that turns motion into electricity; also an energetic person
+    fact: 
+    tiles:
+    - D
+    - Y
+    - N
+    - A
+    - M
+    - O
+  - id: en-0257
+    lang: en
+    rank: 5
+    answer: DORMANT
+    clue: Asleep or inactive for now, like a quiet volcano
+    fact: 
+    tiles:
+    - D
+    - O
+    - R
+    - M
+    - A
+    - N
+    - T
+  - id: en-0258
+    lang: en
+    rank: 5
+    answer: ELIXIR
+    clue: A magical potion said to cure illness or grant long life
+    fact: 
+    tiles:
+    - E
+    - L
+    - I
+    - X
+    - I
+    - R
+  - id: en-0259
+    lang: en
+    rank: 5
+    answer: EMBASSY
+    clue: Official building where a foreign country's diplomats work
+    fact: 
+    tiles:
+    - E
+    - M
+    - B
+    - A
+    - S
+    - S
+    - Y
+  - id: en-0260
+    lang: en
+    rank: 5
+    answer: ENIGMA
+    clue: A puzzling person or thing that is hard to understand
+    fact: 
+    tiles:
+    - E
+    - N
+    - I
+    - G
+    - M
+    - A
+  - id: en-0261
+    lang: en
+    rank: 5
+    answer: EXCAVATE
+    clue: To dig out earth carefully, often to find old remains
+    fact: 
+    tiles:
+    - E
+    - X
+    - C
+    - A
+    - V
+    - A
+    - T
+    - E
+  - id: en-0262
+    lang: en
+    rank: 5
+    answer: FERMENT
+    clue: To change chemically through yeast, as when grape juice becomes wine
+    fact: 
+    tiles:
+    - F
+    - E
+    - R
+    - M
+    - E
+    - N
+    - T
+  - id: en-0263
+    lang: en
+    rank: 5
+    answer: FILAMENT
+    clue: The thin wire inside an old light bulb that glows
+    fact: 
+    tiles:
+    - F
+    - I
+    - L
+    - A
+    - M
+    - E
+    - N
+    - T
+  - id: en-0264
+    lang: en
+    rank: 5
+    answer: FJORD
+    clue: A long, narrow sea inlet between steep cliffs
+    fact: They were carved out by glaciers during past ice ages.
+    tiles:
+    - F
+    - J
+    - O
+    - R
+    - D
+  - id: en-0265
+    lang: en
+    rank: 5
+    answer: FOLKLORE
+    clue: Traditional stories and beliefs handed down by word of mouth
+    fact: 
+    tiles:
+    - F
+    - O
+    - L
+    - K
+    - L
+    - O
+    - R
+    - E
+  - id: en-0266
+    lang: en
+    rank: 5
+    answer: FRIGATE
+    clue: A fast warship, smaller than a destroyer or battleship
+    fact: 
+    tiles:
+    - F
+    - R
+    - I
+    - G
+    - A
+    - T
+    - E
+  - id: en-0267
+    lang: en
+    rank: 5
+    answer: GALLEON
+    clue: A large sailing ship with several decks, used centuries ago
+    fact: 
+    tiles:
+    - G
+    - A
+    - L
+    - L
+    - E
+    - O
+    - N
+  - id: en-0268
+    lang: en
+    rank: 5
+    answer: GEYSER
+    clue: A hot spring that shoots jets of water and steam skyward
+    fact: 
+    tiles:
+    - G
+    - E
+    - Y
+    - S
+    - E
+    - R
+  - id: en-0269
+    lang: en
+    rank: 5
+    answer: GLOSSARY
+    clue: A list of difficult words with meanings at the back of a book
+    fact: 
+    tiles:
+    - G
+    - L
+    - O
+    - S
+    - S
+    - A
+    - R
+    - Y
+  - id: en-0270
+    lang: en
+    rank: 5
+    answer: GRANITE
+    clue: A hard, speckled rock often used for kitchen counters
+    fact: It forms when molten rock cools slowly deep underground.
+    tiles:
+    - G
+    - R
+    - A
+    - N
+    - I
+    - T
+    - E
+  - id: en-0271
+    lang: en
+    rank: 5
+    answer: GUILD
+    clue: A medieval association of craftsmen or merchants in one trade
+    fact: 
+    tiles:
+    - G
+    - U
+    - I
+    - L
+    - D
+  - id: en-0272
+    lang: en
+    rank: 5
+    answer: HARPOON
+    clue: A barbed spear thrown or fired to catch whales or big fish
+    fact: 
+    tiles:
+    - H
+    - A
+    - R
+    - P
+    - O
+    - O
+    - N
+  - id: en-0273
+    lang: en
+    rank: 5
+    answer: HEIRLOOM
+    clue: A treasured object passed down through generations of a family
+    fact: 
+    tiles:
+    - H
+    - E
+    - I
+    - R
+    - L
+    - O
+    - O
+    - M
+  - id: en-0274
+    lang: en
+    rank: 5
+    answer: HERBIVORE
+    clue: An animal that eats only plants
+    fact: Elephants, the largest land animals, eat nothing but plants.
+    tiles:
+    - H
+    - E
+    - R
+    - B
+    - I
+    - V
+    - O
+    - R
+    - E
+  - id: en-0275
+    lang: en
+    rank: 5
+    answer: HOLOGRAM
+    clue: A three-dimensional image made with laser light
+    fact: 
+    tiles:
+    - H
+    - O
+    - L
+    - O
+    - G
+    - R
+    - A
+    - M
+  - id: en-0276
+    lang: en
+    rank: 5
+    answer: HUMIDITY
+    clue: The amount of moisture held in the air
+    fact: 
+    tiles:
+    - H
+    - U
+    - M
+    - I
+    - D
+    - I
+    - T
+    - Y
+  - id: en-0277
+    lang: en
+    rank: 5
+    answer: IGNITION
+    clue: The switch or spark that starts a car engine
+    fact: 
+    tiles:
+    - I
+    - G
+    - N
+    - I
+    - T
+    - I
+    - O
+    - N
+  - id: en-0278
+    lang: en
+    rank: 5
+    answer: IMPOSTOR
+    clue: Someone who pretends to be another person to deceive others
+    fact: 
+    tiles:
+    - I
+    - M
+    - P
+    - O
+    - S
+    - T
+    - O
+    - R
+  - id: en-0279
+    lang: en
+    rank: 5
+    answer: INCENSE
+    clue: Sticks or powder burned to give off a sweet smell
+    fact: 
+    tiles:
+    - I
+    - N
+    - C
+    - E
+    - N
+    - S
+    - E
+  - id: en-0280
+    lang: en
+    rank: 5
+    answer: INSIGNIA
+    clue: A badge or emblem showing rank or membership
+    fact: 
+    tiles:
+    - I
+    - N
+    - S
+    - I
+    - G
+    - N
+    - I
+    - A
+  - id: en-0281
+    lang: en
+    rank: 5
+    answer: JESTER
+    clue: A court entertainer in a belled cap who told jokes
+    fact: 
+    tiles:
+    - J
+    - E
+    - S
+    - T
+    - E
+    - R
+  - id: en-0282
+    lang: en
+    rank: 5
+    answer: JUNCTION
+    clue: A place where roads or railway lines meet or cross
+    fact: 
+    tiles:
+    - J
+    - U
+    - N
+    - C
+    - T
+    - I
+    - O
+    - N
+  - id: en-0283
+    lang: en
+    rank: 5
+    answer: KILN
+    clue: A very hot oven for baking pottery or bricks
+    fact: 
+    tiles:
+    - K
+    - I
+    - L
+    - N
+  - id: en-0284
+    lang: en
+    rank: 5
+    answer: KNAPSACK
+    clue: A bag carried on the back, especially by walkers
+    fact: 
+    tiles:
+    - K
+    - N
+    - A
+    - P
+    - S
+    - A
+    - C
+    - K
+  - id: en-0285
+    lang: en
+    rank: 5
+    answer: LULLABY
+    clue: A gentle song sung to help a baby fall asleep
+    fact: 
+    tiles:
+    - L
+    - U
+    - L
+    - L
+    - A
+    - B
+    - Y
+  - id: en-0286
+    lang: en
+    rank: 5
+    answer: MARIONETTE
+    clue: A puppet moved from above by strings
+    fact: 
+    tiles:
+    - M
+    - A
+    - R
+    - I
+    - O
+    - N
+    - E
+    - T
+    - T
+    - E
+  - id: en-0287
+    lang: en
+    rank: 5
+    answer: MIRAGE
+    clue: An optical illusion, like water shimmering on a hot road
+    fact: 
+    tiles:
+    - M
+    - I
+    - R
+    - A
+    - G
+    - E
+  - id: en-0288
+    lang: en
+    rank: 5
+    answer: MONSOON
+    clue: Seasonal wind that brings heavy summer rains
+    fact: The word comes from an Arabic word meaning season.
+    tiles:
+    - M
+    - O
+    - N
+    - S
+    - O
+    - O
+    - N
+  - id: en-0289
+    lang: en
+    rank: 5
+    answer: MOLECULE
+    clue: Smallest unit of a substance, made of bonded atoms
+    fact: A single drop of water holds trillions upon trillions of them.
+    tiles:
+    - M
+    - O
+    - L
+    - E
+    - C
+    - U
+    - L
+    - E
+  - id: en-0290
+    lang: en
+    rank: 5
+    answer: MUSKET
+    clue: An old long-barrelled gun loaded through the muzzle
+    fact: 
+    tiles:
+    - M
+    - U
+    - S
+    - K
+    - E
+    - T
+  - id: en-0291
+    lang: en
+    rank: 5
+    answer: APRICOT
+    clue: A small orange fruit with velvety skin and a stone
+    fact: 
+    tiles:
+    - A
+    - P
+    - R
+    - I
+    - C
+    - O
+    - T
+  - id: en-0292
+    lang: en
+    rank: 5
+    answer: BALLAD
+    clue: A slow song or poem that tells a story
+    fact: 
+    tiles:
+    - B
+    - A
+    - L
+    - L
+    - A
+    - D
+  - id: en-0293
+    lang: en
+    rank: 5
+    answer: CAMOUFLAGE
+    clue: Colours or patterns that help something blend into its surroundings
+    fact: Cuttlefish can change their skin pattern in under a second.
+    tiles:
+    - C
+    - A
+    - M
+    - O
+    - U
+    - F
+    - L
+    - A
+    - G
+    - E
+  - id: en-0294
+    lang: en
+    rank: 5
+    answer: DIALECT
+    clue: A regional form of a language with its own words
+    fact: 
+    tiles:
+    - D
+    - I
+    - A
+    - L
+    - E
+    - C
+    - T
+  - id: en-0295
+    lang: en
+    rank: 5
+    answer: EMBER
+    clue: A glowing piece of coal or wood left in a dying fire
+    fact: 
+    tiles:
+    - E
+    - M
+    - B
+    - E
+    - R
+  - id: en-0296
+    lang: en
+    rank: 5
+    answer: FLINT
+    clue: Hard grey stone that makes sparks when struck with steel
+    fact: 
+    tiles:
+    - F
+    - L
+    - I
+    - N
+    - T
+  - id: en-0297
+    lang: en
+    rank: 5
+    answer: GAZEBO
+    clue: An open garden shelter with a roof, for sitting outdoors
+    fact: 
+    tiles:
+    - G
+    - A
+    - Z
+    - E
+    - B
+    - O
+  - id: en-0298
+    lang: en
+    rank: 5
+    answer: HELIX
+    clue: A spiral shape, like a corkscrew or a spring
+    fact: DNA has the famous shape of a double one.
+    tiles:
+    - H
+    - E
+    - L
+    - I
+    - X
+  - id: en-0299
+    lang: en
+    rank: 5
+    answer: LOCUST
+    clue: A grasshopper that can travel in enormous crop-eating swarms
+    fact: A single swarm can contain billions of insects.
+    tiles:
+    - L
+    - O
+    - C
+    - U
+    - S
+    - T
+  - id: en-0300
+    lang: en
+    rank: 5
+    answer: METEOR
+    clue: A streak of light made by space rock burning in the sky
+    fact: 
+    tiles:
+    - M
+    - E
+    - T
+    - E
+    - O
+    - R
+  - id: en-0301
+    lang: en
+    rank: 6
+    answer: ABYSS
+    clue: A deep, seemingly bottomless chasm or gulf
+    fact: 
+    tiles:
+    - A
+    - B
+    - Y
+    - S
+    - S
+  - id: en-0302
+    lang: en
+    rank: 6
+    answer: ALMANAC
+    clue: A yearly book of calendars, tides, weather and facts
+    fact: 
+    tiles:
+    - A
+    - L
+    - M
+    - A
+    - N
+    - A
+    - C
+  - id: en-0303
+    lang: en
+    rank: 6
+    answer: AMULET
+    clue: A charm worn around the neck to ward off evil
+    fact: 
+    tiles:
+    - A
+    - M
+    - U
+    - L
+    - E
+    - T
+  - id: en-0304
+    lang: en
+    rank: 6
+    answer: ANTIDOTE
+    clue: A medicine that counteracts the effects of a poison
+    fact: 
+    tiles:
+    - A
+    - N
+    - T
+    - I
+    - D
+    - O
+    - T
+    - E
+  - id: en-0305
+    lang: en
+    rank: 6
+    answer: ASTROLABE
+    clue: An old instrument used to measure star positions for navigation
+    fact: 
+    tiles:
+    - A
+    - S
+    - T
+    - R
+    - O
+    - L
+    - A
+    - B
+    - E
+  - id: en-0306
+    lang: en
+    rank: 6
+    answer: AURORA
+    clue: Colourful lights glowing in skies near the poles
+    fact: They are caused by charged particles from the sun hitting the atmosphere.
+    tiles:
+    - A
+    - U
+    - R
+    - O
+    - R
+    - A
+  - id: en-0307
+    lang: en
+    rank: 6
+    answer: AVIARY
+    clue: A large enclosure or cage for keeping birds
+    fact: 
+    tiles:
+    - A
+    - V
+    - I
+    - A
+    - R
+    - Y
+  - id: en-0308
+    lang: en
+    rank: 6
+    answer: BASTION
+    clue: A stronghold; a part of a fortress that juts outward
+    fact: 
+    tiles:
+    - B
+    - A
+    - S
+    - T
+    - I
+    - O
+    - N
+  - id: en-0309
+    lang: en
+    rank: 6
+    answer: BEHEMOTH
+    clue: Something enormous and powerful, like a gigantic beast
+    fact: 
+    tiles:
+    - B
+    - E
+    - H
+    - E
+    - M
+    - O
+    - T
+    - H
+  - id: en-0310
+    lang: en
+    rank: 6
+    answer: BIVOUAC
+    clue: A temporary camp without tents, often made by soldiers or climbers
+    fact: 
+    tiles:
+    - B
+    - I
+    - V
+    - O
+    - U
+    - A
+    - C
+  - id: en-0311
+    lang: en
+    rank: 6
+    answer: BUOYANCY
+    clue: The ability to float in water or air
+    fact: 
+    tiles:
+    - B
+    - U
+    - O
+    - Y
+    - A
+    - N
+    - C
+    - Y
+  - id: en-0312
+    lang: en
+    rank: 6
+    answer: CADENCE
+    clue: The rhythm and rise or fall of a voice or music
+    fact: 
+    tiles:
+    - C
+    - A
+    - D
+    - E
+    - N
+    - C
+    - E
+  - id: en-0313
+    lang: en
+    rank: 6
+    answer: CARAPACE
+    clue: The hard upper shell of a turtle or crab
+    fact: 
+    tiles:
+    - C
+    - A
+    - R
+    - A
+    - P
+    - A
+    - C
+    - E
+  - id: en-0314
+    lang: en
+    rank: 6
+    answer: CATACOMB
+    clue: An underground cemetery made of tunnels and burial chambers
+    fact: 
+    tiles:
+    - C
+    - A
+    - T
+    - A
+    - C
+    - O
+    - M
+    - B
+  - id: en-0315
+    lang: en
+    rank: 6
+    answer: CENTAUR
+    clue: Mythical creature, half human and half horse
+    fact: 
+    tiles:
+    - C
+    - E
+    - N
+    - T
+    - A
+    - U
+    - R
+  - id: en-0316
+    lang: en
+    rank: 6
+    answer: CHIMERA
+    clue: Mythical fire-breathing monster mixing lion, goat and serpent
+    fact: 
+    tiles:
+    - C
+    - H
+    - I
+    - M
+    - E
+    - R
+    - A
+  - id: en-0317
+    lang: en
+    rank: 6
+    answer: CIPHER
+    clue: A secret code used to hide the meaning of a message
+    fact: 
+    tiles:
+    - C
+    - I
+    - P
+    - H
+    - E
+    - R
+  - id: en-0318
+    lang: en
+    rank: 6
+    answer: CITADEL
+    clue: A fortress on high ground protecting a city
+    fact: 
+    tiles:
+    - C
+    - I
+    - T
+    - A
+    - D
+    - E
+    - L
+  - id: en-0319
+    lang: en
+    rank: 6
+    answer: COLOSSUS
+    clue: A gigantic statue, or anything of huge size
+    fact: 
+    tiles:
+    - C
+    - O
+    - L
+    - O
+    - S
+    - S
+    - U
+    - S
+  - id: en-0320
+    lang: en
+    rank: 6
+    answer: CONUNDRUM
+    clue: A confusing and difficult problem or riddle
+    fact: 
+    tiles:
+    - C
+    - O
+    - N
+    - U
+    - N
+    - D
+    - R
+    - U
+    - M
+  - id: en-0321
+    lang: en
+    rank: 6
+    answer: CORMORANT
+    clue: A dark diving seabird with a long neck that catches fish
+    fact: After diving, they often stand with wings spread to dry.
+    tiles:
+    - C
+    - O
+    - R
+    - M
+    - O
+    - R
+    - A
+    - N
+    - T
+  - id: en-0322
+    lang: en
+    rank: 6
+    answer: CREVASSE
+    clue: A deep crack in a glacier or ice sheet
+    fact: Snow bridges can hide them, making glaciers dangerous to cross.
+    tiles:
+    - C
+    - R
+    - E
+    - V
+    - A
+    - S
+    - S
+    - E
+  - id: en-0323
+    lang: en
+    rank: 6
+    answer: DELUGE
+    clue: A severe flood or an overwhelming downpour of rain
+    fact: 
+    tiles:
+    - D
+    - E
+    - L
+    - U
+    - G
+    - E
+  - id: en-0324
+    lang: en
+    rank: 6
+    answer: DIRIGIBLE
+    clue: An airship that can be steered, filled with lighter-than-air gas
+    fact: 
+    tiles:
+    - D
+    - I
+    - R
+    - I
+    - G
+    - I
+    - B
+    - L
+    - E
+  - id: en-0325
+    lang: en
+    rank: 6
+    answer: DOLDRUMS
+    clue: Calm ocean region near the equator; also a gloomy mood
+    fact: Sailing ships could be stuck there for weeks without wind.
+    tiles:
+    - D
+    - O
+    - L
+    - D
+    - R
+    - U
+    - M
+    - S
+  - id: en-0326
+    lang: en
+    rank: 6
+    answer: DOUBLOON
+    clue: An old Spanish gold coin famous in pirate tales
+    fact: 
+    tiles:
+    - D
+    - O
+    - U
+    - B
+    - L
+    - O
+    - O
+    - N
+  - id: en-0327
+    lang: en
+    rank: 6
+    answer: EPIPHANY
+    clue: A sudden moment of insight or realisation
+    fact: 
+    tiles:
+    - E
+    - P
+    - I
+    - P
+    - H
+    - A
+    - N
+    - Y
+  - id: en-0328
+    lang: en
+    rank: 6
+    answer: EQUINOX
+    clue: Time of year when day and night are about equal
+    fact: It happens twice a year, in March and September.
+    tiles:
+    - E
+    - Q
+    - U
+    - I
+    - N
+    - O
+    - X
+  - id: en-0329
+    lang: en
+    rank: 6
+    answer: EUPHORIA
+    clue: A feeling of intense happiness and excitement
+    fact: 
+    tiles:
+    - E
+    - U
+    - P
+    - H
+    - O
+    - R
+    - I
+    - A
+  - id: en-0330
+    lang: en
+    rank: 6
+    answer: FALSETTO
+    clue: A high singing voice above a man's normal range
+    fact: 
+    tiles:
+    - F
+    - A
+    - L
+    - S
+    - E
+    - T
+    - T
+    - O
+  - id: en-0331
+    lang: en
+    rank: 6
+    answer: FATHOM
+    clue: A unit of water depth equal to six feet; to understand
+    fact: The unit was based on the span of a person's outstretched arms.
+    tiles:
+    - F
+    - A
+    - T
+    - H
+    - O
+    - M
+  - id: en-0332
+    lang: en
+    rank: 6
+    answer: FIRMAMENT
+    clue: Old poetic word for the sky or heavens
+    fact: 
+    tiles:
+    - F
+    - I
+    - R
+    - M
+    - A
+    - M
+    - E
+    - N
+    - T
+  - id: en-0333
+    lang: en
+    rank: 6
+    answer: FLOTSAM
+    clue: Wreckage or goods found floating on the sea
+    fact: Its partner word, jetsam, means goods thrown overboard on purpose.
+    tiles:
+    - F
+    - L
+    - O
+    - T
+    - S
+    - A
+    - M
+  - id: en-0334
+    lang: en
+    rank: 6
+    answer: GAUNTLET
+    clue: An armoured glove; throwing it down issued a challenge
+    fact: 
+    tiles:
+    - G
+    - A
+    - U
+    - N
+    - T
+    - L
+    - E
+    - T
+  - id: en-0335
+    lang: en
+    rank: 6
+    answer: GRANARY
+    clue: A building where harvested grain is stored and kept dry
+    fact: 
+    tiles:
+    - G
+    - R
+    - A
+    - N
+    - A
+    - R
+    - Y
+  - id: en-0336
+    lang: en
+    rank: 6
+    answer: GRIFFIN
+    clue: Mythical beast with an eagle's head and wings and a lion's body
+    fact: 
+    tiles:
+    - G
+    - R
+    - I
+    - F
+    - F
+    - I
+    - N
+  - id: en-0337
+    lang: en
+    rank: 6
+    answer: HALCYON
+    clue: Describing a calm, happy and peaceful time in the past
+    fact: 
+    tiles:
+    - H
+    - A
+    - L
+    - C
+    - Y
+    - O
+    - N
+  - id: en-0338
+    lang: en
+    rank: 6
+    answer: HARBINGER
+    clue: Someone or something that signals what is coming
+    fact: 
+    tiles:
+    - H
+    - A
+    - R
+    - B
+    - I
+    - N
+    - G
+    - E
+    - R
+  - id: en-0339
+    lang: en
+    rank: 6
+    answer: HYDRAULIC
+    clue: Operated by liquid pushed through pipes under pressure
+    fact: 
+    tiles:
+    - H
+    - Y
+    - D
+    - R
+    - A
+    - U
+    - L
+    - I
+    - C
+  - id: en-0340
+    lang: en
+    rank: 6
+    answer: INCOGNITO
+    clue: With your real identity hidden, in disguise
+    fact: 
+    tiles:
+    - I
+    - N
+    - C
+    - O
+    - G
+    - N
+    - I
+    - T
+    - O
+  - id: en-0341
+    lang: en
+    rank: 6
+    answer: INFINITY
+    clue: A quantity or space without any end or limit
+    fact: Its symbol looks like a figure eight lying on its side.
+    tiles:
+    - I
+    - N
+    - F
+    - I
+    - N
+    - I
+    - T
+    - Y
+  - id: en-0342
+    lang: en
+    rank: 6
+    answer: JAMBOREE
+    clue: A large lively gathering, especially of scouts
+    fact: 
+    tiles:
+    - J
+    - A
+    - M
+    - B
+    - O
+    - R
+    - E
+    - E
+  - id: en-0343
+    lang: en
+    rank: 6
+    answer: JETTISON
+    clue: To throw cargo overboard to lighten a ship or plane
+    fact: 
+    tiles:
+    - J
+    - E
+    - T
+    - T
+    - I
+    - S
+    - O
+    - N
+  - id: en-0344
+    lang: en
+    rank: 6
+    answer: JUGGERNAUT
+    clue: A huge, unstoppable force that crushes everything in its path
+    fact: 
+    tiles:
+    - J
+    - U
+    - G
+    - G
+    - E
+    - R
+    - N
+    - A
+    - U
+    - T
+  - id: en-0345
+    lang: en
+    rank: 6
+    answer: KESTREL
+    clue: A small falcon that hovers in the air while hunting
+    fact: It can see ultraviolet light, which helps it track rodent trails.
+    tiles:
+    - K
+    - E
+    - S
+    - T
+    - R
+    - E
+    - L
+  - id: en-0346
+    lang: en
+    rank: 6
+    answer: LACQUER
+    clue: A glossy coating painted on wood or metal to protect it
+    fact: 
+    tiles:
+    - L
+    - A
+    - C
+    - Q
+    - U
+    - E
+    - R
+  - id: en-0347
+    lang: en
+    rank: 6
+    answer: LAMPOON
+    clue: To mock someone publicly through satire
+    fact: 
+    tiles:
+    - L
+    - A
+    - M
+    - P
+    - O
+    - O
+    - N
+  - id: en-0348
+    lang: en
+    rank: 6
+    answer: LEVIATHAN
+    clue: A gigantic sea monster, or anything vast and powerful
+    fact: 
+    tiles:
+    - L
+    - E
+    - V
+    - I
+    - A
+    - T
+    - H
+    - A
+    - N
+  - id: en-0349
+    lang: en
+    rank: 6
+    answer: LODESTONE
+    clue: A naturally magnetic rock once used as an early compass
+    fact: It is a naturally magnetised piece of the mineral magnetite.
+    tiles:
+    - L
+    - O
+    - D
+    - E
+    - S
+    - T
+    - O
+    - N
+    - E
+  - id: en-0350
+    lang: en
+    rank: 6
+    answer: MAELSTROM
+    clue: A violent whirlpool, or a scene of chaotic turmoil
+    fact: 
+    tiles:
+    - M
+    - A
+    - E
+    - L
+    - S
+    - T
+    - R
+    - O
+    - M
+  - id: en-0351
+    lang: en
+    rank: 6
+    answer: MARZIPAN
+    clue: Sweet paste made from ground almonds and sugar
+    fact: 
+    tiles:
+    - M
+    - A
+    - R
+    - Z
+    - I
+    - P
+    - A
+    - N
+  - id: en-0352
+    lang: en
+    rank: 6
+    answer: MAUSOLEUM
+    clue: A grand stone building that houses a tomb
+    fact: 
+    tiles:
+    - M
+    - A
+    - U
+    - S
+    - O
+    - L
+    - E
+    - U
+    - M
+  - id: en-0353
+    lang: en
+    rank: 6
+    answer: METRONOME
+    clue: A ticking device that keeps a steady beat for musicians
+    fact: Its speed is set in beats per minute.
+    tiles:
+    - M
+    - E
+    - T
+    - R
+    - O
+    - N
+    - O
+    - M
+    - E
+  - id: en-0354
+    lang: en
+    rank: 6
+    answer: MINARET
+    clue: A tall slender tower beside a mosque
+    fact: The call to prayer was traditionally made from its top.
+    tiles:
+    - M
+    - I
+    - N
+    - A
+    - R
+    - E
+    - T
+  - id: en-0355
+    lang: en
+    rank: 6
+    answer: MONOLITH
+    clue: A single huge standing block of stone
+    fact: 
+    tiles:
+    - M
+    - O
+    - N
+    - O
+    - L
+    - I
+    - T
+    - H
+  - id: en-0356
+    lang: en
+    rank: 6
+    answer: BALUSTRADE
+    clue: A railing supported by a row of small posts along stairs
+    fact: 
+    tiles:
+    - B
+    - A
+    - L
+    - U
+    - S
+    - T
+    - R
+    - A
+    - D
+    - E
+  - id: en-0357
+    lang: en
+    rank: 6
+    answer: CANDELABRA
+    clue: A branched holder for several candles
+    fact: 
+    tiles:
+    - C
+    - A
+    - N
+    - D
+    - E
+    - L
+    - A
+    - B
+    - R
+    - A
+  - id: en-0358
+    lang: en
+    rank: 6
+    answer: HAVERSACK
+    clue: A sturdy canvas bag worn over one shoulder
+    fact: 
+    tiles:
+    - H
+    - A
+    - V
+    - E
+    - R
+    - S
+    - A
+    - C
+    - K
+  - id: en-0359
+    lang: en
+    rank: 6
+    answer: ELOQUENT
+    clue: Speaking or writing fluently and persuasively
+    fact: 
+    tiles:
+    - E
+    - L
+    - O
+    - Q
+    - U
+    - E
+    - N
+    - T
+  - id: en-0360
+    lang: en
+    rank: 6
+    answer: JACKAL
+    clue: A wild dog of Africa and Asia that scavenges
+    fact: 
+    tiles:
+    - J
+    - A
+    - C
+    - K
+    - A
+    - L
+  - id: en-0361
+    lang: en
+    rank: 7
+    answer: NUANCE
+    clue: A subtle shade of difference in meaning, tone or colour
+    fact: 
+    tiles:
+    - N
+    - U
+    - A
+    - N
+    - C
+    - E
+  - id: en-0362
+    lang: en
+    rank: 7
+    answer: OBLIVION
+    clue: The state of being completely forgotten or totally unaware
+    fact: 
+    tiles:
+    - O
+    - B
+    - L
+    - I
+    - V
+    - I
+    - O
+    - N
+  - id: en-0363
+    lang: en
+    rank: 7
+    answer: OPULENT
+    clue: Lavishly rich, luxurious and showy in its decoration
+    fact: 
+    tiles:
+    - O
+    - P
+    - U
+    - L
+    - E
+    - N
+    - T
+  - id: en-0364
+    lang: en
+    rank: 7
+    answer: ORACLE
+    clue: A priest or shrine believed to deliver messages from the gods
+    fact: 
+    tiles:
+    - O
+    - R
+    - A
+    - C
+    - L
+    - E
+  - id: en-0365
+    lang: en
+    rank: 7
+    answer: OSMOSIS
+    clue: Slow passing of water through a membrane, or absorbing ideas without effort
+    fact: 
+    tiles:
+    - O
+    - S
+    - M
+    - O
+    - S
+    - I
+    - S
+  - id: en-0366
+    lang: en
+    rank: 7
+    answer: PALETTE
+    clue: A thin board on which an artist mixes paints
+    fact: 
+    tiles:
+    - P
+    - A
+    - L
+    - E
+    - T
+    - T
+    - E
+  - id: en-0367
+    lang: en
+    rank: 7
+    answer: PANORAMA
+    clue: A wide, unbroken view of a whole surrounding area
+    fact: 
+    tiles:
+    - P
+    - A
+    - N
+    - O
+    - R
+    - A
+    - M
+    - A
+  - id: en-0368
+    lang: en
+    rank: 7
+    answer: PARASITE
+    clue: A creature that lives on another and feeds at its expense
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - A
+    - S
+    - I
+    - T
+    - E
+  - id: en-0369
+    lang: en
+    rank: 7
+    answer: PEDIGREE
+    clue: The recorded line of ancestors of a purebred animal
+    fact: 
+    tiles:
+    - P
+    - E
+    - D
+    - I
+    - G
+    - R
+    - E
+    - E
+  - id: en-0370
+    lang: en
+    rank: 7
+    answer: PERIMETER
+    clue: The full distance around the outer edge of a shape
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - I
+    - M
+    - E
+    - T
+    - E
+    - R
+  - id: en-0371
+    lang: en
+    rank: 7
+    answer: PHANTOM
+    clue: A ghostly figure, or something that seems real but is not
+    fact: 
+    tiles:
+    - P
+    - H
+    - A
+    - N
+    - T
+    - O
+    - M
+  - id: en-0372
+    lang: en
+    rank: 7
+    answer: PILGRIM
+    clue: A traveller making a long journey to a holy place
+    fact: 
+    tiles:
+    - P
+    - I
+    - L
+    - G
+    - R
+    - I
+    - M
+  - id: en-0373
+    lang: en
+    rank: 7
+    answer: PLATEAU
+    clue: A high stretch of fairly flat land, or a pause in progress
+    fact: 
+    tiles:
+    - P
+    - L
+    - A
+    - T
+    - E
+    - A
+    - U
+  - id: en-0374
+    lang: en
+    rank: 7
+    answer: POLYGON
+    clue: A flat closed shape with three or more straight sides
+    fact: 
+    tiles:
+    - P
+    - O
+    - L
+    - Y
+    - G
+    - O
+    - N
+  - id: en-0375
+    lang: en
+    rank: 7
+    answer: PORCUPINE
+    clue: A rodent covered in sharp quills that protect it from predators
+    fact: Despite the old myth, it cannot shoot its quills; they detach on contact.
+    tiles:
+    - P
+    - O
+    - R
+    - C
+    - U
+    - P
+    - I
+    - N
+    - E
+  - id: en-0376
+    lang: en
+    rank: 7
+    answer: PRECIPICE
+    clue: A very steep, high cliff face with a dangerous drop
+    fact: 
+    tiles:
+    - P
+    - R
+    - E
+    - C
+    - I
+    - P
+    - I
+    - C
+    - E
+  - id: en-0377
+    lang: en
+    rank: 7
+    answer: PROPHECY
+    clue: A prediction of what will happen, often claimed to come from heaven
+    fact: 
+    tiles:
+    - P
+    - R
+    - O
+    - P
+    - H
+    - E
+    - C
+    - Y
+  - id: en-0378
+    lang: en
+    rank: 7
+    answer: QUIVER
+    clue: A case for carrying arrows, or to tremble slightly
+    fact: 
+    tiles:
+    - Q
+    - U
+    - I
+    - V
+    - E
+    - R
+  - id: en-0379
+    lang: en
+    rank: 7
+    answer: RADIANT
+    clue: Shining brightly, or glowing with obvious happiness
+    fact: 
+    tiles:
+    - R
+    - A
+    - D
+    - I
+    - A
+    - N
+    - T
+  - id: en-0380
+    lang: en
+    rank: 7
+    answer: RAPPORT
+    clue: A close, friendly understanding between two or more people
+    fact: 
+    tiles:
+    - R
+    - A
+    - P
+    - P
+    - O
+    - R
+    - T
+  - id: en-0381
+    lang: en
+    rank: 7
+    answer: RECLUSE
+    clue: A person who lives alone and avoids other people
+    fact: 
+    tiles:
+    - R
+    - E
+    - C
+    - L
+    - U
+    - S
+    - E
+  - id: en-0382
+    lang: en
+    rank: 7
+    answer: RELIC
+    clue: An object surviving from long ago, often kept and treasured
+    fact: 
+    tiles:
+    - R
+    - E
+    - L
+    - I
+    - C
+  - id: en-0383
+    lang: en
+    rank: 7
+    answer: RENEGADE
+    clue: Someone who deserts their group or cause to join the other side
+    fact: 
+    tiles:
+    - R
+    - E
+    - N
+    - E
+    - G
+    - A
+    - D
+    - E
+  - id: en-0384
+    lang: en
+    rank: 7
+    answer: REVERIE
+    clue: A pleasant daydream that carries the mind far away
+    fact: 
+    tiles:
+    - R
+    - E
+    - V
+    - E
+    - R
+    - I
+    - E
+  - id: en-0385
+    lang: en
+    rank: 7
+    answer: SANCTUARY
+    clue: A place of safety and refuge, also a protected home for wildlife
+    fact: 
+    tiles:
+    - S
+    - A
+    - N
+    - C
+    - T
+    - U
+    - A
+    - R
+    - Y
+  - id: en-0386
+    lang: en
+    rank: 7
+    answer: SARCASM
+    clue: Mocking remarks that say the opposite of what is really meant
+    fact: 
+    tiles:
+    - S
+    - A
+    - R
+    - C
+    - A
+    - S
+    - M
+  - id: en-0387
+    lang: en
+    rank: 7
+    answer: SCAVENGER
+    clue: An animal that feeds on dead remains or leftover scraps
+    fact: 
+    tiles:
+    - S
+    - C
+    - A
+    - V
+    - E
+    - N
+    - G
+    - E
+    - R
+  - id: en-0388
+    lang: en
+    rank: 7
+    answer: SERENADE
+    clue: A love song sung at night beneath a sweetheart's window
+    fact: 
+    tiles:
+    - S
+    - E
+    - R
+    - E
+    - N
+    - A
+    - D
+    - E
+  - id: en-0389
+    lang: en
+    rank: 7
+    answer: SOLSTICE
+    clue: The day with the year's longest or shortest daylight
+    fact: It happens twice a year, around late June and late December.
+    tiles:
+    - S
+    - O
+    - L
+    - S
+    - T
+    - I
+    - C
+    - E
+  - id: en-0390
+    lang: en
+    rank: 7
+    answer: SPECTRUM
+    clue: The band of colours made when light is split by a prism
+    fact: 
+    tiles:
+    - S
+    - P
+    - E
+    - C
+    - T
+    - R
+    - U
+    - M
+  - id: en-0391
+    lang: en
+    rank: 7
+    answer: SPHINX
+    clue: A mythical creature with a lion's body and a human head
+    fact: 
+    tiles:
+    - S
+    - P
+    - H
+    - I
+    - N
+    - X
+  - id: en-0392
+    lang: en
+    rank: 7
+    answer: STALACTITE
+    clue: A stony spike hanging down from a cave ceiling, formed by drips
+    fact: 'A handy memory trick: these hold tight to the ceiling.'
+    tiles:
+    - S
+    - T
+    - A
+    - L
+    - A
+    - C
+    - T
+    - I
+    - T
+    - E
+  - id: en-0393
+    lang: en
+    rank: 7
+    answer: SYNONYM
+    clue: A word meaning the same, or nearly the same, as another
+    fact: 
+    tiles:
+    - S
+    - Y
+    - N
+    - O
+    - N
+    - Y
+    - M
+  - id: en-0394
+    lang: en
+    rank: 7
+    answer: TAPIR
+    clue: A hoofed jungle animal with a short, bendy snout
+    fact: 
+    tiles:
+    - T
+    - A
+    - P
+    - I
+    - R
+  - id: en-0395
+    lang: en
+    rank: 7
+    answer: TENACIOUS
+    clue: Holding on firmly and refusing to give up easily
+    fact: 
+    tiles:
+    - T
+    - E
+    - N
+    - A
+    - C
+    - I
+    - O
+    - U
+    - S
+  - id: en-0396
+    lang: en
+    rank: 7
+    answer: THRESHOLD
+    clue: The strip under a doorway, or the point where something begins
+    fact: 
+    tiles:
+    - T
+    - H
+    - R
+    - E
+    - S
+    - H
+    - O
+    - L
+    - D
+  - id: en-0397
+    lang: en
+    rank: 7
+    answer: TRANQUIL
+    clue: Calm, peaceful and free from any disturbance
+    fact: 
+    tiles:
+    - T
+    - R
+    - A
+    - N
+    - Q
+    - U
+    - I
+    - L
+  - id: en-0398
+    lang: en
+    rank: 7
+    answer: TRIBUTARY
+    clue: A stream or smaller river that flows into a bigger one
+    fact: 
+    tiles:
+    - T
+    - R
+    - I
+    - B
+    - U
+    - T
+    - A
+    - R
+    - Y
+  - id: en-0399
+    lang: en
+    rank: 7
+    answer: TRIVIA
+    clue: Small, unimportant facts or details, often used in quizzes
+    fact: 
+    tiles:
+    - T
+    - R
+    - I
+    - V
+    - I
+    - A
+  - id: en-0400
+    lang: en
+    rank: 7
+    answer: TUNDRA
+    clue: A vast treeless Arctic plain with permanently frozen ground below
+    fact: 
+    tiles:
+    - T
+    - U
+    - N
+    - D
+    - R
+    - A
+  - id: en-0401
+    lang: en
+    rank: 7
+    answer: TURBINE
+    clue: A machine with blades spun by flowing water, steam or wind
+    fact: 
+    tiles:
+    - T
+    - U
+    - R
+    - B
+    - I
+    - N
+    - E
+  - id: en-0402
+    lang: en
+    rank: 7
+    answer: UNANIMOUS
+    clue: Agreed by everyone involved, with nobody at all against
+    fact: 
+    tiles:
+    - U
+    - N
+    - A
+    - N
+    - I
+    - M
+    - O
+    - U
+    - S
+  - id: en-0403
+    lang: en
+    rank: 7
+    answer: UTOPIA
+    clue: An imagined place or society where everything is perfect
+    fact: The word was coined in 1516 from Greek and means roughly no place.
+    tiles:
+    - U
+    - T
+    - O
+    - P
+    - I
+    - A
+  - id: en-0404
+    lang: en
+    rank: 7
+    answer: VAGABOND
+    clue: A person who wanders from place to place without a home
+    fact: 
+    tiles:
+    - V
+    - A
+    - G
+    - A
+    - B
+    - O
+    - N
+    - D
+  - id: en-0405
+    lang: en
+    rank: 7
+    answer: VANDAL
+    clue: Someone who deliberately damages or defaces other people's property
+    fact: 
+    tiles:
+    - V
+    - A
+    - N
+    - D
+    - A
+    - L
+  - id: en-0406
+    lang: en
+    rank: 7
+    answer: VERTIGO
+    clue: A dizzy, spinning feeling, often brought on by heights
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - T
+    - I
+    - G
+    - O
+  - id: en-0407
+    lang: en
+    rank: 7
+    answer: VESSEL
+    clue: A ship or large boat, or a container for liquids
+    fact: 
+    tiles:
+    - V
+    - E
+    - S
+    - S
+    - E
+    - L
+  - id: en-0408
+    lang: en
+    rank: 7
+    answer: VIBRANT
+    clue: Full of energy and life, or strikingly bright in colour
+    fact: 
+    tiles:
+    - V
+    - I
+    - B
+    - R
+    - A
+    - N
+    - T
+  - id: en-0409
+    lang: en
+    rank: 7
+    answer: VIGIL
+    clue: A period of staying awake at night to keep watch or pray
+    fact: 
+    tiles:
+    - V
+    - I
+    - G
+    - I
+    - L
+  - id: en-0410
+    lang: en
+    rank: 7
+    answer: VINTAGE
+    clue: Old but of lasting quality, or the year a wine was made
+    fact: 
+    tiles:
+    - V
+    - I
+    - N
+    - T
+    - A
+    - G
+    - E
+  - id: en-0411
+    lang: en
+    rank: 7
+    answer: WANDERLUST
+    clue: A strong urge to travel and explore the wide world
+    fact: The word was borrowed from German.
+    tiles:
+    - W
+    - A
+    - N
+    - D
+    - E
+    - R
+    - L
+    - U
+    - S
+    - T
+  - id: en-0412
+    lang: en
+    rank: 7
+    answer: WHIMSICAL
+    clue: Playfully quaint or fanciful in an unusual, charming way
+    fact: 
+    tiles:
+    - W
+    - H
+    - I
+    - M
+    - S
+    - I
+    - C
+    - A
+    - L
+  - id: en-0413
+    lang: en
+    rank: 7
+    answer: WREATH
+    clue: A ring of flowers or leaves hung on a door
+    fact: 
+    tiles:
+    - W
+    - R
+    - E
+    - A
+    - T
+    - H
+  - id: en-0414
+    lang: en
+    rank: 7
+    answer: XYLOPHONE
+    clue: An instrument of wooden bars struck with small mallets
+    fact: Its name comes from Greek words meaning wood and sound.
+    tiles:
+    - X
+    - Y
+    - L
+    - O
+    - P
+    - H
+    - O
+    - N
+    - E
+  - id: en-0415
+    lang: en
+    rank: 7
+    answer: YEARN
+    clue: To feel a deep, aching longing for something
+    fact: 
+    tiles:
+    - Y
+    - E
+    - A
+    - R
+    - N
+  - id: en-0416
+    lang: en
+    rank: 7
+    answer: ZENITH
+    clue: The highest point reached, or the sky directly overhead
+    fact: 
+    tiles:
+    - Z
+    - E
+    - N
+    - I
+    - T
+    - H
+  - id: en-0417
+    lang: en
+    rank: 7
+    answer: ZEALOUS
+    clue: Showing great energy and passion for a cause or goal
+    fact: 
+    tiles:
+    - Z
+    - E
+    - A
+    - L
+    - O
+    - U
+    - S
+  - id: en-0418
+    lang: en
+    rank: 7
+    answer: NOCTURNAL
+    clue: Active during the night and sleeping through the day
+    fact: 
+    tiles:
+    - N
+    - O
+    - C
+    - T
+    - U
+    - R
+    - N
+    - A
+    - L
+  - id: en-0419
+    lang: en
+    rank: 7
+    answer: OMINOUS
+    clue: Giving the feeling that something bad is about to happen
+    fact: 
+    tiles:
+    - O
+    - M
+    - I
+    - N
+    - O
+    - U
+    - S
+  - id: en-0420
+    lang: en
+    rank: 7
+    answer: PSEUDONYM
+    clue: A made-up name a writer uses instead of their real one
+    fact: 
+    tiles:
+    - P
+    - S
+    - E
+    - U
+    - D
+    - O
+    - N
+    - Y
+    - M
+  - id: en-0421
+    lang: en
+    rank: 8
+    answer: NEFARIOUS
+    clue: Wicked, villainous or criminal in nature
+    fact: 
+    tiles:
+    - N
+    - E
+    - F
+    - A
+    - R
+    - I
+    - O
+    - U
+    - S
+  - id: en-0422
+    lang: en
+    rank: 8
+    answer: NONCHALANT
+    clue: Coolly relaxed and seeming not to care or worry at all
+    fact: 
+    tiles:
+    - N
+    - O
+    - N
+    - C
+    - H
+    - A
+    - L
+    - A
+    - N
+    - T
+  - id: en-0423
+    lang: en
+    rank: 8
+    answer: NEMESIS
+    clue: A long-standing rival, or the cause of someone's downfall
+    fact: 
+    tiles:
+    - N
+    - E
+    - M
+    - E
+    - S
+    - I
+    - S
+  - id: en-0424
+    lang: en
+    rank: 8
+    answer: OBFUSCATE
+    clue: To make something deliberately unclear or hard to understand
+    fact: 
+    tiles:
+    - O
+    - B
+    - F
+    - U
+    - S
+    - C
+    - A
+    - T
+    - E
+  - id: en-0425
+    lang: en
+    rank: 8
+    answer: OBSEQUIOUS
+    clue: Far too eager to please or obey someone in charge
+    fact: 
+    tiles:
+    - O
+    - B
+    - S
+    - E
+    - Q
+    - U
+    - I
+    - O
+    - U
+    - S
+  - id: en-0426
+    lang: en
+    rank: 8
+    answer: OPAQUE
+    clue: Not letting light pass through, or hard to understand
+    fact: 
+    tiles:
+    - O
+    - P
+    - A
+    - Q
+    - U
+    - E
+  - id: en-0427
+    lang: en
+    rank: 8
+    answer: PALINDROME
+    clue: A word or phrase that reads the same backwards as forwards
+    fact: Level, radar and noon are all examples.
+    tiles:
+    - P
+    - A
+    - L
+    - I
+    - N
+    - D
+    - R
+    - O
+    - M
+    - E
+  - id: en-0428
+    lang: en
+    rank: 8
+    answer: PENCHANT
+    clue: A strong liking or fondness for doing something
+    fact: 
+    tiles:
+    - P
+    - E
+    - N
+    - C
+    - H
+    - A
+    - N
+    - T
+  - id: en-0429
+    lang: en
+    rank: 8
+    answer: PERNICIOUS
+    clue: Harmful in a gradual, sneaky or barely noticeable way
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - N
+    - I
+    - C
+    - I
+    - O
+    - U
+    - S
+  - id: en-0430
+    lang: en
+    rank: 8
+    answer: PLETHORA
+    clue: An excessive amount, far more than is needed
+    fact: 
+    tiles:
+    - P
+    - L
+    - E
+    - T
+    - H
+    - O
+    - R
+    - A
+  - id: en-0431
+    lang: en
+    rank: 8
+    answer: POIGNANT
+    clue: Sharply moving, stirring feelings of sadness or tenderness
+    fact: 
+    tiles:
+    - P
+    - O
+    - I
+    - G
+    - N
+    - A
+    - N
+    - T
+  - id: en-0432
+    lang: en
+    rank: 8
+    answer: PRAGMATIC
+    clue: Dealing with problems in a sensible, realistic and practical way
+    fact: 
+    tiles:
+    - P
+    - R
+    - A
+    - G
+    - M
+    - A
+    - T
+    - I
+    - C
+  - id: en-0433
+    lang: en
+    rank: 8
+    answer: PRECOCIOUS
+    clue: Showing skills or maturity unusually early for one's age
+    fact: 
+    tiles:
+    - P
+    - R
+    - E
+    - C
+    - O
+    - C
+    - I
+    - O
+    - U
+    - S
+  - id: en-0434
+    lang: en
+    rank: 8
+    answer: PROCLIVITY
+    clue: A natural tendency to choose or do a certain thing
+    fact: 
+    tiles:
+    - P
+    - R
+    - O
+    - C
+    - L
+    - I
+    - V
+    - I
+    - T
+    - Y
+  - id: en-0435
+    lang: en
+    rank: 8
+    answer: QUAGMIRE
+    clue: Soft, boggy ground, or a messy situation hard to escape
+    fact: 
+    tiles:
+    - Q
+    - U
+    - A
+    - G
+    - M
+    - I
+    - R
+    - E
+  - id: en-0436
+    lang: en
+    rank: 8
+    answer: QUANDARY
+    clue: A state of puzzled uncertainty about what to do next
+    fact: 
+    tiles:
+    - Q
+    - U
+    - A
+    - N
+    - D
+    - A
+    - R
+    - Y
+  - id: en-0437
+    lang: en
+    rank: 8
+    answer: QUIXOTIC
+    clue: Wildly idealistic and unrealistic in chasing noble dreams
+    fact: 
+    tiles:
+    - Q
+    - U
+    - I
+    - X
+    - O
+    - T
+    - I
+    - C
+  - id: en-0438
+    lang: en
+    rank: 8
+    answer: REMINISCE
+    clue: To think or talk fondly about past experiences
+    fact: 
+    tiles:
+    - R
+    - E
+    - M
+    - I
+    - N
+    - I
+    - S
+    - C
+    - E
+  - id: en-0439
+    lang: en
+    rank: 8
+    answer: REPARTEE
+    clue: Quick, witty conversation full of clever replies
+    fact: 
+    tiles:
+    - R
+    - E
+    - P
+    - A
+    - R
+    - T
+    - E
+    - E
+  - id: en-0440
+    lang: en
+    rank: 8
+    answer: RUMINATE
+    clue: To think deeply over something, or to chew the cud
+    fact: 
+    tiles:
+    - R
+    - U
+    - M
+    - I
+    - N
+    - A
+    - T
+    - E
+  - id: en-0441
+    lang: en
+    rank: 8
+    answer: SAGACIOUS
+    clue: Having keen judgement and deep practical wisdom
+    fact: 
+    tiles:
+    - S
+    - A
+    - G
+    - A
+    - C
+    - I
+    - O
+    - U
+    - S
+  - id: en-0442
+    lang: en
+    rank: 8
+    answer: SANGUINE
+    clue: Cheerfully optimistic, even when things look difficult
+    fact: 
+    tiles:
+    - S
+    - A
+    - N
+    - G
+    - U
+    - I
+    - N
+    - E
+  - id: en-0443
+    lang: en
+    rank: 8
+    answer: SCRUPULOUS
+    clue: Extremely careful to do what is right and accurate
+    fact: 
+    tiles:
+    - S
+    - C
+    - R
+    - U
+    - P
+    - U
+    - L
+    - O
+    - U
+    - S
+  - id: en-0444
+    lang: en
+    rank: 8
+    answer: SOLILOQUY
+    clue: A speech in a play spoken aloud by a character alone
+    fact: 
+    tiles:
+    - S
+    - O
+    - L
+    - I
+    - L
+    - O
+    - Q
+    - U
+    - Y
+  - id: en-0445
+    lang: en
+    rank: 8
+    answer: SOPHISTRY
+    clue: Clever-sounding argument that is actually false or misleading
+    fact: 
+    tiles:
+    - S
+    - O
+    - P
+    - H
+    - I
+    - S
+    - T
+    - R
+    - Y
+  - id: en-0446
+    lang: en
+    rank: 8
+    answer: SPURIOUS
+    clue: False or fake, though appearing to be genuine
+    fact: 
+    tiles:
+    - S
+    - P
+    - U
+    - R
+    - I
+    - O
+    - U
+    - S
+  - id: en-0447
+    lang: en
+    rank: 8
+    answer: SUCCINCT
+    clue: Briefly and clearly expressed, without any wasted words
+    fact: 
+    tiles:
+    - S
+    - U
+    - C
+    - C
+    - I
+    - N
+    - C
+    - T
+  - id: en-0448
+    lang: en
+    rank: 8
+    answer: SYCOPHANT
+    clue: A flatterer who praises powerful people to win favour
+    fact: 
+    tiles:
+    - S
+    - Y
+    - C
+    - O
+    - P
+    - H
+    - A
+    - N
+    - T
+  - id: en-0449
+    lang: en
+    rank: 8
+    answer: TACITURN
+    clue: Saying very little, habitually quiet and reserved
+    fact: 
+    tiles:
+    - T
+    - A
+    - C
+    - I
+    - T
+    - U
+    - R
+    - N
+  - id: en-0450
+    lang: en
+    rank: 8
+    answer: TANTAMOUNT
+    clue: Equivalent in effect or seriousness to something else
+    fact: 
+    tiles:
+    - T
+    - A
+    - N
+    - T
+    - A
+    - M
+    - O
+    - U
+    - N
+    - T
+  - id: en-0451
+    lang: en
+    rank: 8
+    answer: TEMERITY
+    clue: Reckless boldness or nerve that ignores risk or manners
+    fact: 
+    tiles:
+    - T
+    - E
+    - M
+    - E
+    - R
+    - I
+    - T
+    - Y
+  - id: en-0452
+    lang: en
+    rank: 8
+    answer: TRUCULENT
+    clue: Eager to argue or fight, aggressively defiant
+    fact: 
+    tiles:
+    - T
+    - R
+    - U
+    - C
+    - U
+    - L
+    - E
+    - N
+    - T
+  - id: en-0453
+    lang: en
+    rank: 8
+    answer: UBIQUITOUS
+    clue: Seeming to be found everywhere at the same time
+    fact: 
+    tiles:
+    - U
+    - B
+    - I
+    - Q
+    - U
+    - I
+    - T
+    - O
+    - U
+    - S
+  - id: en-0454
+    lang: en
+    rank: 8
+    answer: UNCANNY
+    clue: Strangely mysterious and beyond what seems normal
+    fact: 
+    tiles:
+    - U
+    - N
+    - C
+    - A
+    - N
+    - N
+    - Y
+  - id: en-0455
+    lang: en
+    rank: 8
+    answer: UNDULATE
+    clue: To move or rise and fall in smooth, wavelike curves
+    fact: 
+    tiles:
+    - U
+    - N
+    - D
+    - U
+    - L
+    - A
+    - T
+    - E
+  - id: en-0456
+    lang: en
+    rank: 8
+    answer: USURP
+    clue: To seize power or a position illegally or by force
+    fact: 
+    tiles:
+    - U
+    - S
+    - U
+    - R
+    - P
+  - id: en-0457
+    lang: en
+    rank: 8
+    answer: VACILLATE
+    clue: To keep wavering between different opinions or choices
+    fact: 
+    tiles:
+    - V
+    - A
+    - C
+    - I
+    - L
+    - L
+    - A
+    - T
+    - E
+  - id: en-0458
+    lang: en
+    rank: 8
+    answer: VERBOSE
+    clue: Using far more words than are really needed
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - B
+    - O
+    - S
+    - E
+  - id: en-0459
+    lang: en
+    rank: 8
+    answer: VENERABLE
+    clue: Deserving great respect because of age or wisdom
+    fact: 
+    tiles:
+    - V
+    - E
+    - N
+    - E
+    - R
+    - A
+    - B
+    - L
+    - E
+  - id: en-0460
+    lang: en
+    rank: 8
+    answer: VESTIBULE
+    clue: An entrance hall or lobby just inside a building's door
+    fact: 
+    tiles:
+    - V
+    - E
+    - S
+    - T
+    - I
+    - B
+    - U
+    - L
+    - E
+  - id: en-0461
+    lang: en
+    rank: 8
+    answer: VICARIOUS
+    clue: Felt through imagining someone else's experience rather than your own
+    fact: 
+    tiles:
+    - V
+    - I
+    - C
+    - A
+    - R
+    - I
+    - O
+    - U
+    - S
+  - id: en-0462
+    lang: en
+    rank: 8
+    answer: VINDICATE
+    clue: To clear someone of blame or prove them right
+    fact: 
+    tiles:
+    - V
+    - I
+    - N
+    - D
+    - I
+    - C
+    - A
+    - T
+    - E
+  - id: en-0463
+    lang: en
+    rank: 8
+    answer: VITRIOL
+    clue: Bitter, cruel criticism, or an old name for a strong acid
+    fact: 
+    tiles:
+    - V
+    - I
+    - T
+    - R
+    - I
+    - O
+    - L
+  - id: en-0464
+    lang: en
+    rank: 8
+    answer: VOCIFEROUS
+    clue: Expressing opinions loudly, forcefully and insistently
+    fact: 
+    tiles:
+    - V
+    - O
+    - C
+    - I
+    - F
+    - E
+    - R
+    - O
+    - U
+    - S
+  - id: en-0465
+    lang: en
+    rank: 8
+    answer: WISTFUL
+    clue: Full of a vague, gentle and sad longing
+    fact: 
+    tiles:
+    - W
+    - I
+    - S
+    - T
+    - F
+    - U
+    - L
+  - id: en-0466
+    lang: en
+    rank: 8
+    answer: WINSOME
+    clue: Charming and appealing in a sweet, innocent way
+    fact: 
+    tiles:
+    - W
+    - I
+    - N
+    - S
+    - O
+    - M
+    - E
+  - id: en-0467
+    lang: en
+    rank: 8
+    answer: ZEPHYR
+    clue: A soft, gentle breeze, especially from the west
+    fact: 
+    tiles:
+    - Z
+    - E
+    - P
+    - H
+    - Y
+    - R
+  - id: en-0468
+    lang: en
+    rank: 8
+    answer: ZEITGEIST
+    clue: The general spirit and mood of a particular era
+    fact: Borrowed from German, it literally means time spirit.
+    tiles:
+    - Z
+    - E
+    - I
+    - T
+    - G
+    - E
+    - I
+    - S
+    - T
+  - id: en-0469
+    lang: en
+    rank: 8
+    answer: NEBULOUS
+    clue: Vague, hazy and not clearly defined
+    fact: 
+    tiles:
+    - N
+    - E
+    - B
+    - U
+    - L
+    - O
+    - U
+    - S
+  - id: en-0470
+    lang: en
+    rank: 8
+    answer: OSCILLATE
+    clue: To swing steadily back and forth between two points
+    fact: 
+    tiles:
+    - O
+    - S
+    - C
+    - I
+    - L
+    - L
+    - A
+    - T
+    - E
+  - id: en-0471
+    lang: en
+    rank: 8
+    answer: PARSIMONY
+    clue: Extreme unwillingness to spend money or use resources
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - S
+    - I
+    - M
+    - O
+    - N
+    - Y
+  - id: en-0472
+    lang: en
+    rank: 8
+    answer: PHLEGMATIC
+    clue: Calm and unemotional, very hard to excite or upset
+    fact: 
+    tiles:
+    - P
+    - H
+    - L
+    - E
+    - G
+    - M
+    - A
+    - T
+    - I
+    - C
+  - id: en-0473
+    lang: en
+    rank: 8
+    answer: PRISTINE
+    clue: In original, perfect condition, as clean as new
+    fact: 
+    tiles:
+    - P
+    - R
+    - I
+    - S
+    - T
+    - I
+    - N
+    - E
+  - id: en-0474
+    lang: en
+    rank: 8
+    answer: RAUCOUS
+    clue: Harsh, loud and disorderly in sound
+    fact: 
+    tiles:
+    - R
+    - A
+    - U
+    - C
+    - O
+    - U
+    - S
+  - id: en-0475
+    lang: en
+    rank: 8
+    answer: RHETORIC
+    clue: Persuasive speech or writing, sometimes seen as insincere
+    fact: 
+    tiles:
+    - R
+    - H
+    - E
+    - T
+    - O
+    - R
+    - I
+    - C
+  - id: en-0476
+    lang: en
+    rank: 8
+    answer: STOIC
+    clue: Enduring pain or hardship without showing feelings or complaining
+    fact: 
+    tiles:
+    - S
+    - T
+    - O
+    - I
+    - C
+  - id: en-0477
+    lang: en
+    rank: 8
+    answer: TRANSIENT
+    clue: Lasting only a short time, passing quickly
+    fact: 
+    tiles:
+    - T
+    - R
+    - A
+    - N
+    - S
+    - I
+    - E
+    - N
+    - T
+  - id: en-0478
+    lang: en
+    rank: 8
+    answer: TENUOUS
+    clue: Very weak, thin or slight, easily broken
+    fact: 
+    tiles:
+    - T
+    - E
+    - N
+    - U
+    - O
+    - U
+    - S
+  - id: en-0479
+    lang: en
+    rank: 8
+    answer: UNKEMPT
+    clue: Untidy and messy, especially in hair or appearance
+    fact: 
+    tiles:
+    - U
+    - N
+    - K
+    - E
+    - M
+    - P
+    - T
+  - id: en-0480
+    lang: en
+    rank: 8
+    answer: VERNACULAR
+    clue: The everyday language spoken by ordinary people of a region
+    fact: 
+    tiles:
+    - V
+    - E
+    - R
+    - N
+    - A
+    - C
+    - U
+    - L
+    - A
+    - R

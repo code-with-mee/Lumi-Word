@@ -38,6 +38,8 @@ namespace Lumi.UI
             _root = GetComponent<UIDocument>().rootVisualElement;
             new SafeArea(_root.Need<VisualElement>("safe"));
             ScreenTransition.PlayEnter(_root.Need<VisualElement>("root"));
+            ThemeService.Apply(_root.Need<VisualElement>("root"));
+            LiveBackground.AttachTo(_root.Need<VisualElement>("root"));
             _toast = _root.Need<Label>("toast");
             _toast.Show(false);
             _root.Need<Label>("sparks").text = data.sparks.ToString("N0");

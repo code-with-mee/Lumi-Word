@@ -204,3 +204,147 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .map-play { width: 340px; height: 160px; margin-left: 30px; }
 .bar { flex-shrink: 0; height: 22px; border-radius: 11px; background-color: var(--surface2); margin-top: 16px; overflow: hidden; }
 .bar-fill { height: 100%; border-radius: 11px; background-color: var(--accent); width: 0; transition-property: width; transition-duration: 0.6s; transition-timing-function: ease-out-cubic; }
+
+/* Splash [01] */
+.splash { align-items: stretch; }
+.splash-logo { align-items: center; transition-property: scale; transition-duration: 0.4s; transition-timing-function: ease-out-back; }
+.splash-moon { width: 220px; height: 220px; border-radius: 110px; background-color: var(--accent); border-right-width: 46px; border-color: var(--accent-shadow); }
+.splash-bar { margin: 0 80px; height: 26px; border-radius: 13px; }
+.splash-status { -unity-text-align: middle-center; margin-top: 26px; font-size: 36px; }
+.splash-version { -unity-text-align: middle-center; margin-top: 40px; font-size: 30px; }
+.splash-logo.pop { scale: 1.06 1.06; }
+
+/* Confirm dialog (F-G5) */
+.confirm-title { font-size: 72px; color: var(--text); -unity-text-align: middle-center; white-space: normal; }
+.btn-danger { background-color: #FF8A7A; border-color: #C9604F; color: #2A0E0A; }
+
+/* Tutorial [03] */
+.tutorial { position: absolute; left: 0; right: 0; top: 0; bottom: 0; justify-content: center; padding: 0 50px; opacity: 0;
+    transition-property: opacity; transition-duration: 0.25s; }
+.tutorial.open { opacity: 1; }
+.tutorial.at-top { justify-content: flex-start; padding-top: 330px; }
+.tutorial.at-bottom { justify-content: flex-end; padding-bottom: 300px; }
+.tut-card { flex-direction: row; align-items: flex-start; padding: 40px; border-radius: 56px; background-color: var(--text); color: var(--bg);
+    translate: 0 20px; scale: 0.96 0.96; transition-property: translate, scale; transition-duration: 0.3s, 0.3s; transition-timing-function: ease-out-back, ease-out-back; }
+.tutorial.open .tut-card { translate: 0 0; scale: 1 1; }
+.tut-owl { width: 130px; height: 130px; border-radius: 65px; background-color: #7A5A3A; margin-right: 34px; flex-direction: row; justify-content: center; align-items: center; flex-shrink: 0; }
+.tut-eye { width: 44px; height: 44px; border-radius: 22px; background-color: #FFF4D6; border-width: 10px; border-color: #FFB547; margin: 0 4px; }
+.tut-text { font-size: 44px; white-space: normal; color: var(--bg); -unity-font-style: bold; }
+.tut-foot { flex-direction: row; align-items: center; margin-top: 26px; }
+.tut-dots { flex-direction: row; flex-grow: 1; }
+.tut-dot { width: 22px; height: 22px; border-radius: 11px; margin-right: 12px; background-color: #C9C6BC; transition-property: background-color, scale; transition-duration: 0.2s; }
+.tut-dot.on { background-color: var(--accent-shadow); scale: 1.3 1.3; }
+.tut-btn { height: 104px; padding: 0 44px; border-radius: 52px; background-color: var(--accent); color: var(--on-accent); font-size: 40px; -unity-font-style: bold; margin-left: 14px; }
+.tut-btn.plain { background-color: rgba(0,0,0,0); color: #6B6F86; }
+.tut-dim { opacity: 0.25; transition-property: opacity; transition-duration: 0.25s; }
+.tile.tut-target { border-color: var(--accent); border-width: 6px; border-bottom-width: 12px; scale: 1.08 1.08; }
+/* ================= Home [04] + Pause [15] — append to Lumi.uss =================
+   All new classes use the hp- prefix. Sizes = mockup pt × 2.77 (1080×1920 reference).
+   Icons (LumiIcon) are drawn in the inherited text `color` of their host element (or --icon-color set on .lumi-icon);
+   the owl (LumiOwl) takes --owl-* custom properties on its own element. */
+
+/* ---------- Home layout ---------- */
+.hp-page { padding: 56px 66px 78px 66px; }
+.hp-stack { flex-grow: 1; }
+.hp-stack > .hp-item { margin-bottom: 56px; }
+
+/* Icons */
+.hp-icon { width: 66px; height: 66px; flex-shrink: 0; }
+.hp-icon-small { width: 44px; height: 44px; }
+
+/* Top bar */
+.hp-icon-btn { align-items: center; justify-content: center; }
+.hp-icon-btn:hover { background-color: var(--surface2); }
+.hp-pill { padding: 0 22px 0 30px; color: var(--text); }
+.hp-pill:hover { background-color: var(--surface2); }
+.hp-pill:active { scale: 0.95 0.95; }
+.hp-coin { width: 66px; height: 66px; border-radius: 33px; margin-right: 22px; }
+.hp-pill-count { font-size: 50px; color: var(--text); }
+.hp-pill-plus { width: 78px; height: 78px; border-radius: 39px; margin-left: 22px; background-color: var(--accent);
+    align-items: center; justify-content: center; color: var(--on-accent); }
+
+/* Hero: owl + title + twinkling stars */
+.hp-hero { align-items: center; margin-top: 10px; }
+.hp-owl-slot { width: 332px; height: 332px; }
+.hp-owl { width: 100%; height: 100%;
+    --owl-body: var(--accent2); --owl-face: var(--text); --owl-eye: var(--bg); --owl-beak: var(--accent); }
+.hp-title-row { flex-direction: row; justify-content: center; margin-top: 4px; }
+.hp-title { font-size: 122px; -unity-text-align: middle-center; padding: 0; margin: 0; }
+.hp-title-accent { color: var(--accent); margin-left: 30px; }
+.hp-star { position: absolute; width: 9px; height: 9px; border-radius: 5px; background-color: var(--text);
+    opacity: 0.9; transition-property: opacity, scale; transition-duration: 1.1s, 1.1s; transition-timing-function: ease-in-out, ease-in-out; }
+.hp-star-big { width: 12px; height: 12px; border-radius: 6px; }
+.hp-star-small { width: 7px; height: 7px; border-radius: 4px; }
+.hp-star.hp-dim { opacity: 0.2; scale: 0.6 0.6; }
+
+/* Rank card */
+.hp-rank-card { padding: 50px; border-radius: 61px; background-color: var(--surface); }
+.hp-rank-head { flex-direction: row; justify-content: space-between; align-items: center; }
+.hp-rank-label { font-size: 36px; color: var(--muted); -unity-font-style: bold; letter-spacing: 3px; }
+.hp-rank-count { letter-spacing: 0; }
+.hp-bar { height: 33px; margin: 33px 0; border-radius: 17px; background-color: var(--surface2); overflow: hidden; }
+.hp-bar-fill { height: 100%; width: 0; border-radius: 17px; background-color: var(--accent);
+    transition-property: width; transition-duration: 0.9s; transition-timing-function: ease-out-cubic; }
+.hp-rank-next-row { flex-direction: row; flex-wrap: wrap; align-items: center; }
+.hp-rank-next { font-size: 39px; color: var(--muted); -unity-font-style: bold; white-space: normal; }
+.hp-rank-next-name { color: var(--text); margin-left: 12px; }
+
+/* Play */
+.hp-play { height: 188px; border-radius: 61px; border-bottom-width: 17px; flex-direction: row; align-items: center; justify-content: center; }
+.hp-play:active { border-bottom-width: 4px; translate: 0 13px; }
+.hp-play-icon { width: 66px; height: 66px; margin-right: 26px; color: var(--on-accent); }
+.hp-play-label { font-size: 72px; color: var(--on-accent);
+    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-Variable.ttf"); -unity-font-style: bold; }
+
+/* Grid: Star map / Daily gift / Trophies / Shop */
+.hp-grid { flex-direction: row; flex-wrap: wrap; justify-content: space-between; }
+.hp-stack > .hp-grid { margin-bottom: 0; }
+.hp-tile { width: 48.4%; height: 155px; margin-bottom: 33px; border-radius: 50px; background-color: var(--surface); color: var(--text);
+    flex-direction: row; align-items: center; justify-content: center; overflow: visible; }
+.hp-tile:hover { background-color: var(--surface2); }
+.hp-tile:active { scale: 0.95 0.95; }
+.hp-tile-icon { width: 55px; height: 55px; margin-right: 22px; color: var(--accent2); }
+.hp-tile-label { font-size: 44px; color: var(--text); -unity-font-style: bold; }
+.hp-dot { position: absolute; top: 24px; right: 34px; width: 28px; height: 28px; border-radius: 14px; background-color: #FF7A59; }
+
+/* Staggered entrance (UiUtil.Stagger adds hp-enter then removes it). Uses `top` so it never fights the
+   soft-press scale/translate on buttons. */
+.hp-item, .hp-tile { transition-property: opacity, top, scale, translate, background-color, border-bottom-width;
+    transition-duration: 0.35s, 0.5s, 0.12s, 0.1s, 0.15s, 0.1s;
+    transition-timing-function: ease-out, ease-out-back, ease-out-back, ease-out, ease-out, ease-out; }
+.hp-item.hp-enter, .hp-tile.hp-enter { opacity: 0; top: 70px; transition-duration: 0s, 0s, 0s, 0s, 0s, 0s; }
+
+/* ---------- Confirm exit dialog ---------- */
+.hp-dialog { padding: 60px 60px 66px 60px; }
+.hp-dialog-owl { width: 230px; height: 230px; margin-bottom: 10px; }
+.hp-dialog-title { font-size: 80px; color: var(--text); -unity-text-align: middle-center; }
+.hp-dialog-msg { margin-top: 20px; font-size: 42px; color: var(--muted); white-space: normal; -unity-text-align: middle-center; }
+.hp-dialog-buttons { width: 100%; margin-top: 50px; }
+.overlay-card .hp-dialog-btn { width: 100%; margin-top: 0; }
+.hp-dialog-btn-secondary { margin-top: 26px; height: 144px; background-color: var(--surface2); }
+.hp-dialog-btn-secondary:hover { background-color: #36427A; }
+
+/* ---------- Pause [15] ---------- */
+.hp-pause { padding: 66px; }
+.hp-pause-card { padding: 72px 61px 50px 61px; border-radius: 78px; background-color: var(--text); color: var(--bg); }
+.hp-pause-title { font-size: 90px; color: var(--bg); -unity-text-align: middle-center; }
+.hp-pause-note { margin: 16px 0 44px 0; font-size: 42px; color: var(--bg); opacity: 0.75; -unity-font-style: bold; white-space: normal; -unity-text-align: middle-center; }
+.overlay-card .hp-pause-resume { width: 100%; margin-top: 0; height: 155px; border-radius: 50px; font-size: 54px; }
+.hp-pause-settings { width: 100%; height: 144px; margin-top: 33px; border-radius: 50px; background-color: var(--bg); color: var(--text);
+    flex-direction: row; align-items: center; justify-content: center; }
+.hp-pause-settings:hover { background-color: var(--surface); }
+.hp-pause-btn-icon { width: 55px; height: 55px; margin-right: 22px; color: var(--accent2); }
+.hp-pause-btn-label { font-size: 44px; color: var(--text); -unity-font-style: bold; }
+.hp-pause-quit { width: 100%; height: 133px; margin-top: 16px; border-radius: 44px; background-color: rgba(0, 0, 0, 0); color: #D9472B; font-size: 44px; }
+.hp-pause-quit:hover { background-color: rgba(178, 58, 30, 0.08); }
+.hp-pause-toggles { width: 100%; flex-direction: row; justify-content: center; margin-top: 16px; padding-top: 33px;
+    border-top-width: 3px; border-color: rgba(128, 128, 140, 0.35); }
+.hp-pause-toggle { flex-direction: row; align-items: center; height: 133px; margin: 0 16px; padding: 0 40px; border-radius: 39px;
+    background-color: rgba(128, 128, 140, 0.22); color: var(--bg); }
+.hp-pause-toggle:hover { background-color: #D4D7E4; }
+.hp-pause-toggle:active { scale: 0.94 0.94; }
+.hp-pause-toggle-icon { width: 60px; height: 60px; margin-right: 18px; color: var(--bg); }
+.hp-pause-toggle-label { font-size: 38px; color: var(--bg); -unity-font-style: bold; }
+.hp-pause-toggle.hp-off { background-color: rgba(226, 228, 238, 0.45); }
+.hp-pause-toggle.hp-off .hp-pause-toggle-label { color: var(--bg); opacity: 0.55; }
+.hp-pause-toggle.hp-off .hp-pause-toggle-icon { color: var(--bg); }

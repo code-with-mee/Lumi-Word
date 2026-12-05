@@ -1,6 +1,7 @@
 /* ================= Home [04] + Pause [15] — append to Lumi.uss =================
    All new classes use the hp- prefix. Sizes = mockup pt × 2.77 (1080×1920 reference).
-   Icons (LumiIcon) take --icon-color, the owl (LumiOwl) takes --owl-* custom properties. */
+   Icons (LumiIcon) are drawn in the inherited text `color` of their host element (or --icon-color set on .lumi-icon);
+   the owl (LumiOwl) takes --owl-* custom properties on its own element. */
 
 /* ---------- Home layout ---------- */
 .hp-page { padding: 56px 66px 78px 66px; }
@@ -20,7 +21,7 @@
 .hp-coin { width: 66px; height: 66px; border-radius: 33px; margin-right: 22px; }
 .hp-pill-count { font-size: 50px; color: var(--text); }
 .hp-pill-plus { width: 78px; height: 78px; border-radius: 39px; margin-left: 22px; background-color: var(--accent);
-    align-items: center; justify-content: center; --icon-color: var(--on-accent); }
+    align-items: center; justify-content: center; color: var(--on-accent); }
 
 /* Hero: owl + title + twinkling stars */
 .hp-hero { align-items: center; margin-top: 10px; }
@@ -49,10 +50,9 @@
 .hp-rank-next-name { color: var(--text); margin-left: 12px; }
 
 /* Play */
-.hp-play { height: 188px; border-radius: 61px; border-bottom-width: 17px; flex-direction: row; align-items: center; justify-content: center;
-    --icon-color: var(--on-accent); }
+.hp-play { height: 188px; border-radius: 61px; border-bottom-width: 17px; flex-direction: row; align-items: center; justify-content: center; }
 .hp-play:active { border-bottom-width: 4px; translate: 0 13px; }
-.hp-play-icon { width: 66px; height: 66px; margin-right: 26px; }
+.hp-play-icon { width: 66px; height: 66px; margin-right: 26px; color: var(--on-accent); }
 .hp-play-label { font-size: 72px; color: var(--on-accent);
     -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-Variable.ttf"); -unity-font-style: bold; }
 
@@ -60,10 +60,10 @@
 .hp-grid { flex-direction: row; flex-wrap: wrap; justify-content: space-between; }
 .hp-stack > .hp-grid { margin-bottom: 0; }
 .hp-tile { width: 48.4%; height: 155px; margin-bottom: 33px; border-radius: 50px; background-color: var(--surface); color: var(--text);
-    flex-direction: row; align-items: center; justify-content: center; overflow: visible; --icon-color: var(--accent2); }
+    flex-direction: row; align-items: center; justify-content: center; overflow: visible; }
 .hp-tile:hover { background-color: var(--surface2); }
 .hp-tile:active { scale: 0.95 0.95; }
-.hp-tile-icon { width: 55px; height: 55px; margin-right: 22px; }
+.hp-tile-icon { width: 55px; height: 55px; margin-right: 22px; color: var(--accent2); }
 .hp-tile-label { font-size: 44px; color: var(--text); -unity-font-style: bold; }
 .hp-dot { position: absolute; top: 24px; right: 34px; width: 28px; height: 28px; border-radius: 14px; background-color: #FF7A59; }
 
@@ -91,20 +91,20 @@
 .hp-pause-note { margin: 16px 0 44px 0; font-size: 42px; color: #4A5170; -unity-font-style: bold; white-space: normal; -unity-text-align: middle-center; }
 .overlay-card .hp-pause-resume { width: 100%; margin-top: 0; height: 155px; border-radius: 50px; font-size: 54px; }
 .hp-pause-settings { width: 100%; height: 144px; margin-top: 33px; border-radius: 50px; background-color: var(--bg); color: var(--text);
-    flex-direction: row; align-items: center; justify-content: center; --icon-color: var(--accent2); }
+    flex-direction: row; align-items: center; justify-content: center; }
 .hp-pause-settings:hover { background-color: var(--surface); }
-.hp-pause-btn-icon { width: 55px; height: 55px; margin-right: 22px; }
+.hp-pause-btn-icon { width: 55px; height: 55px; margin-right: 22px; color: var(--accent2); }
 .hp-pause-btn-label { font-size: 44px; color: var(--text); -unity-font-style: bold; }
 .hp-pause-quit { width: 100%; height: 133px; margin-top: 16px; border-radius: 44px; background-color: rgba(0, 0, 0, 0); color: #B23A1E; font-size: 44px; }
 .hp-pause-quit:hover { background-color: rgba(178, 58, 30, 0.08); }
 .hp-pause-toggles { width: 100%; flex-direction: row; justify-content: center; margin-top: 16px; padding-top: 33px;
     border-top-width: 3px; border-color: #E2E4EE; }
 .hp-pause-toggle { flex-direction: row; align-items: center; height: 133px; margin: 0 16px; padding: 0 40px; border-radius: 39px;
-    background-color: #E2E4EE; color: var(--bg); --icon-color: var(--bg); }
+    background-color: #E2E4EE; color: var(--bg); }
 .hp-pause-toggle:hover { background-color: #D4D7E4; }
 .hp-pause-toggle:active { scale: 0.94 0.94; }
-.hp-pause-toggle-icon { width: 60px; height: 60px; margin-right: 18px; }
+.hp-pause-toggle-icon { width: 60px; height: 60px; margin-right: 18px; color: var(--bg); }
 .hp-pause-toggle-label { font-size: 38px; color: var(--bg); -unity-font-style: bold; }
 .hp-pause-toggle.hp-off { background-color: rgba(226, 228, 238, 0.45); }
 .hp-pause-toggle.hp-off .hp-pause-toggle-label { color: #6B7290; }
-.hp-pause-toggle.hp-off { --icon-color: #6B7290; }
+.hp-pause-toggle.hp-off .hp-pause-toggle-icon { color: #6B7290; }

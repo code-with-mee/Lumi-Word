@@ -1,5 +1,6 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
     <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
+    <Style src="project://database/Assets/_Project/UI/Themes.uss" />
     <ui:VisualElement name="root" class="lumi-root theme-night-sky">
         <ui:VisualElement name="safe" class="safe">
             <ui:VisualElement class="page">
@@ -29,6 +30,19 @@
                     <ui:Button name="erase" text="Erase" class="action" />
                     <ui:Button name="shuffle" text="Shuffle" class="action" />
                     <ui:Button name="check" text="Check" class="action check" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="tutorial" class="tutorial" picking-mode="Ignore">
+            <ui:VisualElement class="tut-card">
+                <ui:VisualElement class="tut-owl" picking-mode="Ignore"><ui:VisualElement class="tut-eye" /><ui:VisualElement class="tut-eye" /></ui:VisualElement>
+                <ui:VisualElement style="flex-grow: 1; flex-shrink: 1;">
+                    <ui:Label name="tut-text" text="Read the clue." class="tut-text" />
+                    <ui:VisualElement class="tut-foot">
+                        <ui:VisualElement name="tut-dots" class="tut-dots"><ui:VisualElement class="tut-dot" /><ui:VisualElement class="tut-dot" /><ui:VisualElement class="tut-dot" /></ui:VisualElement>
+                        <ui:Button name="tut-skip" text="Skip" class="tut-btn plain" />
+                        <ui:Button name="tut-next" text="Next" class="tut-btn" />
+                    </ui:VisualElement>
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:VisualElement>
@@ -103,6 +117,30 @@
                 <ui:Label text="All words solved!" class="overlay-title display" style="font-size: 80px;" />
                 <ui:Label text="More words are coming soon." class="solved-fact" />
                 <ui:Button name="done-home" text="Back to home" class="btn btn-primary" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <!-- Pause [15]: paste inside <ui:VisualElement name="root" ...> of GameScreen.uxml, AFTER the "done" overlay
+             (last child = drawn on top). Driven by Lumi.UI.PauseController. Icons are drawn in code. -->
+        <ui:VisualElement name="pause-overlay" class="overlay hp-pause">
+            <ui:VisualElement class="overlay-card hp-pause-card">
+                <ui:Label text="Paused" class="display hp-pause-title" />
+                <ui:Label name="pause-note" text="Your letters are saved. Hints you used stay used." class="hp-pause-note" />
+                <ui:Button name="pause-resume" text="Resume" class="btn btn-primary hp-pause-resume" />
+                <ui:Button name="pause-settings" class="btn hp-pause-settings">
+                    <ui:VisualElement name="pause-settings-icon" class="hp-icon hp-pause-btn-icon" picking-mode="Ignore" />
+                    <ui:Label text="Settings" class="hp-pause-btn-label" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="pause-quit" text="Quit to star map" class="btn hp-pause-quit" />
+                <ui:VisualElement class="hp-pause-toggles">
+                    <ui:Button name="pause-music" class="hp-pause-toggle">
+                        <ui:VisualElement name="pause-music-icon" class="hp-icon hp-pause-toggle-icon" picking-mode="Ignore" />
+                        <ui:Label name="pause-music-label" text="Music on" class="hp-pause-toggle-label" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:Button name="pause-sound" class="hp-pause-toggle">
+                        <ui:VisualElement name="pause-sound-icon" class="hp-icon hp-pause-toggle-icon" picking-mode="Ignore" />
+                        <ui:Label name="pause-sound-label" text="Sound on" class="hp-pause-toggle-label" picking-mode="Ignore" />
+                    </ui:Button>
+                </ui:VisualElement>
             </ui:VisualElement>
         </ui:VisualElement>
     </ui:VisualElement>

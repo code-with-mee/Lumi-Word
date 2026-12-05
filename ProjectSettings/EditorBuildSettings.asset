@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/Settings.unity
     guid: fc21caf01819143d8a119d865e5fe15e
+  - enabled: 1
+    path: Assets/_Project/Scenes/StarMap.unity
+    guid: b3c7d61025a5c4f3e9f86631f2c78ffd
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

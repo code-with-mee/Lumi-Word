@@ -15,7 +15,9 @@ namespace Lumi.UI
     [RequireComponent(typeof(UIDocument))]
     public sealed class GameScreen : MonoBehaviour
     {
-        VisualElement _rankUp;
+        VisualElement _rankUp, _tutorial;
+        PauseController _pause;
+        int _tutStep = -1;
         Button _nextBtn;
         VisualElement _root, _slots, _dock, _clueCard, _solved, _done, _sheet, _sheetPanel, _noHints;
         Label _badge, _hintFree, _hintBalance, _noHintsMsg, _noHintsTimer, _noHintsEarn;
@@ -48,6 +50,8 @@ namespace Lumi.UI
             _root = GetComponent<UIDocument>().rootVisualElement;
             new SafeArea(_root.Need<VisualElement>("safe"));
             ScreenTransition.PlayEnter(_root.Need<VisualElement>("root"));
+            ThemeService.Apply(_root.Need<VisualElement>("root"));
+            LiveBackground.AttachTo(_root.Need<VisualElement>("root"));
             _slots = _root.Need<VisualElement>("slots");
             _dock = _root.Need<VisualElement>("dock");
             _clueCard = _root.Need<VisualElement>("clue-card");
@@ -64,6 +68,9 @@ namespace Lumi.UI
             _solvedFact = _root.Need<Label>("solved-fact");
             _done = _root.Need<VisualElement>("done");
             _rankUp = _root.Need<VisualElement>("rankup");
+            _tutorial = _root.Need<VisualElement>("tutorial");
+            _root.Need<Button>("tut-next").clicked += NextTutorialStep;
+            _root.Need<Button>("tut-skip").clicked += EndTutorial;
             _nextBtn = _root.Need<Button>("next");
             _root.Need<Button>("rankup-claim").clicked += ClaimRankUp;
             _root.Need<Button>("solved-map").clicked += () => { GameLaunch.Next(); GoToMap(); };
@@ -77,8 +84,11 @@ namespace Lumi.UI
             _noHintsTimer = _root.Need<Label>("nohints-timer");
             _noHintsEarn = _root.Need<Label>("nohints-earn");
             _noHintsBuy = _root.Need<Button>("nohints-buy");
+            _pause = new PauseController(_root,
+                onQuit: () => { GameLaunch.Next(); GoToMap(); },
+                onSettings: () => { SettingsScreen.ReturnScene = GameBootstrap.GameScene; ScreenTransition.Go(_root.Need<VisualElement>("root"), GameBootstrap.SettingsScene); });
 
-            _root.Need<Button>("pause").clicked += GoBack;
+            _root.Need<Button>("pause").clicked += OpenPause;
             _root.Need<Button>("erase").clicked += () => _session?.Erase();
             _root.Need<Button>("shuffle").clicked += () => { if (_session == null) return; _session.Shuffle(_rng); UiUtil.Stagger(_dock, "enter", 18); };
             _root.Need<Button>("check").clicked += () => Evaluate(true);
@@ -99,7 +109,10 @@ namespace Lumi.UI
             _sheet.Show(false);
             _noHints.Show(false);
             _rankUp.Show(false);
+            _tutorial.Show(false);
             StartWord();
+            if (!Data.flags.tutorialDone && !_replay && _session != null)
+                _root.schedule.Execute(StartTutorial).StartingIn(600);
         }
 
         void OnDisable()
@@ -302,6 +315,55 @@ namespace Lumi.UI
             StartWord();
         }
 
+        // ---------- Tutorial [03]: 3 steps, skippable, once only (F-D3) ----------
+
+        static readonly string[] TutorialText =
+        {
+            "Hi, I'm Lumi! Read the clue. It describes one word.",
+            "Tap letters to fill the slots. Tap a slot to send its letter back. The glowing tile is a good start!",
+            "Stuck? Hints reveal letters or clear wrong ones. You get 5 free hints every day.",
+        };
+
+        void StartTutorial()
+        {
+            if (_session == null) return;
+            _tutStep = -1;
+            _tutorial.Open();
+            NextTutorialStep();
+        }
+
+        void NextTutorialStep()
+        {
+            _tutStep++;
+            if (_tutStep >= TutorialText.Length) { EndTutorial(); return; }
+            _root.Q<Label>("tut-text").text = TutorialText[_tutStep];
+            _root.Q<Button>("tut-next").text = _tutStep == TutorialText.Length - 1 ? "Let's play" : "Next";
+            int d = 0;
+            foreach (var dot in _root.Q("tut-dots").Children()) dot.EnableInClassList("on", d++ == _tutStep);
+            var page = _slots.parent;
+            VisualElement focus = _tutStep switch { 0 => _clueCard, 1 => _dock, _ => _root.Q(className: "actions") };
+            foreach (var c in page.Children()) c.EnableInClassList("tut-dim", c != focus && !(c == _slots && _tutStep == 1));
+            _tutorial.EnableInClassList("at-bottom", _tutStep == 0);
+            _tutorial.EnableInClassList("at-top", _tutStep != 0);
+            foreach (var t in _dock.Children()) t.RemoveFromClassList("tut-target");
+            if (_tutStep == 1 && _session != null)
+            {
+                for (int i = 0; i < _session.Dock.Count; i++)
+                    if (_session.Dock[i] == _session.Word.tiles[0] && !_session.IsDockUsed(i)) { _dock[i].AddToClassList("tut-target"); break; }
+            }
+            UiUtil.Pop(_root.Q(className: "tut-card"));
+        }
+
+        void EndTutorial()
+        {
+            _tutStep = -1;
+            Data.flags.tutorialDone = true;
+            _save.Save();
+            foreach (var c in _slots.parent.Children()) c.RemoveFromClassList("tut-dim");
+            foreach (var t in _dock.Children()) t.RemoveFromClassList("tut-target");
+            _tutorial.Close(250);
+        }
+
         void GoToMap() => ScreenTransition.Go(_root.Need<VisualElement>("root"), GameBootstrap.StarMapScene, back: true);
 
         // ---------- Hints sheet [07] and Out of hints [10] ----------
@@ -391,10 +453,29 @@ namespace Lumi.UI
 
         void OnBack()
         {
-            if (_rankUp.IsOpen()) ClaimRankUp();
+            if (_pause.IsOpen) _pause.Close();
+            else if (ConfirmDialog.CloseIfOpen(_root.Need<VisualElement>("root"))) { }
+            else if (_tutorial.IsOpen()) EndTutorial();
+            else if (_rankUp.IsOpen()) ClaimRankUp();
             else if (_noHints.IsOpen()) _noHints.Close();
             else if (_sheet.IsOpen()) CloseHintSheet();
-            else GoBack();
+            else if (_solved.IsOpen()) NextWord();
+            else if (_done.IsOpen()) GoBack();
+            else OpenPause();
+        }
+
+        /// <summary>Pause [15] (F-D5): from the button, Android back, or the app going to the background.</summary>
+        void OpenPause()
+        {
+            if (_pause == null || _pause.IsOpen || _solved.IsOpen() || _done.IsOpen() || _rankUp.IsOpen()) return;
+            if (_noHints.IsOpen()) _noHints.Close();
+            if (_sheet.IsOpen()) CloseHintSheet();
+            _pause.Open(_wordIndex + 1);
+        }
+
+        void OnApplicationPause(bool paused)
+        {
+            if (paused && _session != null) OpenPause();
         }
 
         void GoBack() => ScreenTransition.Go(_root.Need<VisualElement>("root"), GameBootstrap.MainScene, back: true);
@@ -402,6 +483,7 @@ namespace Lumi.UI
         void Update()
         {
             BackButton.Poll(OnBack);
+            if (_pause.IsOpen) return;
             if (_rankUp.IsOpen()) { if (EnterPressed()) ClaimRankUp(); return; }
             if (_noHints.IsOpen()) { UpdateRefillTimer(); return; }
             if (_sheet.IsOpen()) return;

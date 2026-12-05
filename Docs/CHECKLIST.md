@@ -145,13 +145,13 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 
 ## Phase 6 — Onboarding & menus
 
-- [ ] Splash / loading [01] with progress (F-D1)
+- [x] Splash / loading [01] with progress (F-D1)
 - [x] Language switch in Settings, English by default (D16, F-D2)
-- [ ] Tutorial with Lumi, 3 steps, skippable, once only [03] (F-D3)
-- [ ] Home [04] with all buttons & gift badge (F-D4)
-- [ ] Pause [15] + quick audio toggles (F-D5)
-- [ ] Back-navigation rules checked on every screen (F-D6)
-- [ ] Confirm dialog prefab (F-G5)
+- [x] Tutorial with Lumi, 3 steps, skippable, once only [03] (F-D3)
+- [x] Home [04] with all buttons (gift badge comes with Daily gift, Phase 8) (F-D4)
+- [x] Pause [15] + quick audio toggles (F-D5)
+- [x] Back-navigation rules on every screen built so far (F-D6)
+- [x] Confirm dialog (F-G5)
 
 **Exit criteria:** fresh install → language → tutorial → home → play works end to end.
 
@@ -159,15 +159,15 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 
 ## Phase 7 — Themes & live backgrounds
 
-- [ ] `ThemeData` ScriptableObject + 3 assets: Night Sky, Daybreak, Aurora (F-E1)
-- [ ] `ThemeManager` (current theme, save, `OnThemeChanged`) (F-E1)
-- [ ] `ThemedGraphic` for Image / TMP with token + 0.5 s colour tween (F-E2)
-- [ ] Replace every hard-coded UI colour with tokens (F-E1)
-- [ ] Settings theme picker with previews — all 3 themes free (F-E2, D9)
-- [ ] Background scene prefabs: Twinkle, Drift, Aurora, Comets, Letters (F-E3)
-- [ ] `BackgroundDirector`: random scene per screen open, no repeats, 0.8 s cross-fade, reseed (F-E4)
-- [ ] Scenes read theme particle palette (F-E5)
-- [ ] Live background toggle + battery-saver fallback (F-E6)
+- [x] 3 themes as USS variable sets: Night Sky, Daybreak, Aurora (F-E1, D13)
+- [x] `ThemeService` (current theme, save, `ThemeChangedEvent`) (F-E1)
+- [x] Theme colour tween 0.5 s via USS transitions (F-E2)
+- [x] Replace every hard-coded UI colour with tokens (F-E1)
+- [x] Settings theme picker with previews — all 3 themes free (F-E2, D9)
+- [x] Live background scenes: Twinkle, Drift, Aurora, Comets, Letters (F-E3)
+- [x] `LiveBackground`: random scene per screen open, no repeats, 0.8 s fade, reseed (F-E4)
+- [x] Scenes read theme particle palette (F-E5)
+- [x] Live background toggle (static gradient when off) (F-E6) — battery-saver hook later
 - [ ] Profile on low-end device: 60 fps with backgrounds on (F-E3)
 - [ ] Contrast check for all 3 themes (F-L3)
 
@@ -207,7 +207,7 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 
 ## Phase 10 — Content production
 
-- [ ] Write/license 480 EN words (8 ranks) (F-H5)
+- [x] Write 480 EN words (8 ranks, original) (F-H5)
 - [ ] Write/license 480 FR words (F-H5)
 - [ ] Write/license 480 ES words (F-H5)
 - [ ] Write/license 480 Khmer words as cluster tiles (F-H5, F-H6)
@@ -242,7 +242,7 @@ Free game: no ads, IAP, Remove Ads, rewarded video, consent or receipt validatio
 ## Phase 13 — Offline data & backup (D10)
 
 - [ ] Android Auto Backup rules for the save file (F-K2)
-- [ ] Reset progress with confirm dialog (F-K3)
+- [x] Reset progress with confirm dialog (F-K3)
 - [ ] Local debug log for testers (F-K4)
 - [ ] Revisit online services before beta: crash reporting? (F-K5)
 

@@ -62,7 +62,7 @@ namespace Lumi.UI
             // navigation
             _root.Need<Button>("settings").clicked += () => Go(GameBootstrap.SettingsScene);
             _play.clicked += OnPlay;
-            _root.Need<Button>("starmap").clicked += () => Go(GameBootstrap.StarMapScene);
+            _root.Need<Button>("starmap").clicked += OpenStarMap;
             _root.Need<Button>("gift").clicked += () => ComingSoon("Daily gift");      // [12] not built yet
             _root.Need<Button>("trophies").clicked += () => ComingSoon("Trophies");    // [14] not built yet
             _root.Need<Button>("shop").clicked += () => ComingSoon("Rewards shop");    // [11] not built yet
@@ -160,6 +160,13 @@ namespace Lumi.UI
             if (_finished) { ShowToast("More words are coming soon"); return; }
             GameLaunch.Next();
             Go(GameBootstrap.GameScene);
+        }
+
+        void OpenStarMap()
+        {
+            // Until the StarMap scene is in Build Settings, LoadSceneAsync would fail after the page has faded out.
+            if (Application.CanStreamedLevelBeLoaded(GameBootstrap.StarMapScene)) Go(GameBootstrap.StarMapScene);
+            else ComingSoon("Star map");
         }
 
         void Go(string scene) => ScreenTransition.Go(_lumiRoot, scene);
