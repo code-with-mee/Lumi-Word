@@ -1,6 +1,7 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
     <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
     <Style src="project://database/Assets/_Project/UI/Themes.uss" />
+    <Style src="project://database/Assets/_Project/UI/Meta.uss" />
     <!-- Home [04]. Icons and the Lumi owl are drawn in code (LumiIcon / LumiOwl) into the *-icon and owl-slot elements. -->
     <ui:VisualElement name="root" class="lumi-root theme-night-sky">
         <ui:VisualElement name="safe" class="safe">
@@ -63,6 +64,7 @@
                         <ui:Button name="trophies" class="hp-tile">
                             <ui:VisualElement name="trophies-icon" class="hp-icon hp-tile-icon" picking-mode="Ignore" />
                             <ui:Label text="Trophies" class="hp-tile-label" picking-mode="Ignore" />
+                            <ui:VisualElement name="trophies-dot" class="hp-dot" picking-mode="Ignore" />
                         </ui:Button>
                         <ui:Button name="shop" class="hp-tile">
                             <ui:VisualElement name="shop-icon" class="hp-icon hp-tile-icon" picking-mode="Ignore" />
@@ -70,6 +72,22 @@
                         </ui:Button>
                     </ui:VisualElement>
                 </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <!-- Daily gift [12] (F-F1). Paste into HomeScreen.uxml as a child of "root", just BEFORE <ui:Label name="toast" .../>.
+             Controller: DailyGiftPopup. The 7 day cells are built in code inside "gift-grid". -->
+        <ui:VisualElement name="daily-gift" class="overlay">
+            <ui:VisualElement class="overlay-card dg-card">
+                <ui:VisualElement class="dg-head">
+                    <ui:Button name="gift-close" text="×" class="dg-close" />
+                </ui:VisualElement>
+                <ui:VisualElement name="gift-art" class="dg-art" picking-mode="Ignore" />
+                <ui:Label text="Daily gift" class="display dg-title" />
+                <ui:Label name="gift-sub" text="Come back every day. Day 7 is the big one." class="dg-sub" />
+                <ui:VisualElement name="gift-grid" class="dg-grid" />
+                <ui:Button name="gift-claim" text="Claim 20 sparks" class="btn btn-primary dg-claim" />
+                <ui:Label name="gift-reward" text="" class="display dg-reward" picking-mode="Ignore" />
+                <ui:Label name="gift-next" text="Next gift in 14h 22m" class="dg-next-label" />
             </ui:VisualElement>
         </ui:VisualElement>
 

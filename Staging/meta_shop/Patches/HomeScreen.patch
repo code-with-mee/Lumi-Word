@@ -1,0 +1,59 @@
+--- /Users/kingly/Desktop/M14/1WordM14/Assets/_Project/Scripts/UI/HomeScreen.cs	2026-12-05 10:42:40
++++ lb/HomeScreen.cs	2026-12-05 10:54:34
+@@ -18,6 +18,7 @@
+         Label _sparks, _rankName, _rankCount, _rankNext, _rankNextName, _playLabel, _toast;
+         Button _play;
+         LumiOwl _owl;
++        DailyGiftPopup _gift;
+         IVisualElementScheduledItem _toastJob, _twinkleJob;
+         float _fillTarget;
+         bool _finished;
+@@ -65,10 +66,11 @@
+             _root.Need<Button>("settings").clicked += () => Go(GameBootstrap.SettingsScene);
+             _play.clicked += OnPlay;
+             _root.Need<Button>("starmap").clicked += OpenStarMap;
+-            _root.Need<Button>("gift").clicked += () => ComingSoon("Daily gift");      // [12] not built yet
++            _gift = new DailyGiftPopup(_root);
++            _root.Need<Button>("gift").clicked += _gift.Open;
+             _root.Need<Button>("trophies").clicked += () => ComingSoon("Trophies");    // [14] not built yet
+-            _root.Need<Button>("shop").clicked += () => ComingSoon("Rewards shop");    // [11] not built yet
+-            _root.Need<Button>("sparks-pill").clicked += () => ComingSoon("Rewards shop");
++            _root.Need<Button>("shop").clicked += OpenShop;
++            _root.Need<Button>("sparks-pill").clicked += OpenShop;
+             _root.Need<VisualElement>("hero").RegisterCallback<PointerDownEvent>(_ => _owl.Blink());
+ 
+             // exit dialog
+@@ -78,7 +80,7 @@
+ 
+             _toast.Show(false);
+             _exit.Show(false);
+-            _giftDot.Show(false);       // Daily gift [12] not built yet: no claimable state to show
++            _giftDot.Show(DailyGiftPopup.ShouldShowBadge());
+ 
+             Refresh();
+ 
+@@ -94,6 +96,7 @@
+         {
+             _toastJob?.Pause();
+             _twinkleJob?.Pause();
++            _gift?.Stop();
+         }
+ 
+         static SaveService Save => Services.Get<SaveService>();
+@@ -171,6 +174,8 @@
+ 
+         void Go(string scene) => ScreenTransition.Go(_lumiRoot, scene);
+ 
++        void OpenShop() => ShopScreen.Open(_lumiRoot, GameBootstrap.MainScene);
++
+         void ComingSoon(string what) => ShowToast($"{what} · coming soon");
+ 
+         void ShowToast(string text)
+@@ -196,6 +201,7 @@
+ 
+         void OnBack()
+         {
++            if (_gift != null && _gift.HandleBack()) return;
+             if (_exit.IsOpen()) _exit.Close();
+             else _exit.Open();
+         }

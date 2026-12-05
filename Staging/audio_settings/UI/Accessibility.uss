@@ -1,0 +1,37 @@
+/* ===== Text size + reduced motion (audio_settings pass) =====
+   APPEND this whole file to the END of Assets/_Project/UI/Lumi.uss so every screen gets it (order matters: these rules
+   must come after the base rules so equal-specificity overrides win). Applied by TextScale.Apply / ReducedMotion.Apply
+   (or DisplayPrefs.Apply) on the .lumi-root element. */
+
+/* ---- Text size (TextScale.Apply → .text-s / .text-m / .text-l on .lumi-root). Normal = base sizes. ---- */
+.lumi-root.text-s { font-size: 40px; }
+.lumi-root.text-l { font-size: 51px; }
+.text-s .clue { font-size: 54px; }               .text-l .clue { font-size: 69px; }
+.text-s .solved-fact { font-size: 36px; }        .text-l .solved-fact { font-size: 46px; }
+.text-s .settings-row-title { font-size: 45px; } .text-l .settings-row-title { font-size: 58px; }
+.text-s .settings-row-sub { font-size: 31px; }   .text-l .settings-row-sub { font-size: 39px; }
+.text-s .section-help { font-size: 31px; }       .text-l .section-help { font-size: 39px; }
+.text-s .toast { font-size: 38px; }              .text-l .toast { font-size: 48px; }
+.text-s .btn { font-size: 40px; }                .text-l .btn { font-size: 51px; }
+.text-s .hint-row-title { font-size: 43px; }     .text-l .hint-row-title { font-size: 55px; }
+.text-s .hint-row-sub { font-size: 31px; }       .text-l .hint-row-sub { font-size: 39px; }
+.text-s .hint-note { font-size: 32px; }          .text-l .hint-note { font-size: 41px; }
+.text-s .sheet-sub { font-size: 34px; }          .text-l .sheet-sub { font-size: 44px; }
+.text-s .tut-text { font-size: 40px; }           .text-l .tut-text { font-size: 51px; }
+.text-s .hp-dialog-msg { font-size: 38px; }      .text-l .hp-dialog-msg { font-size: 48px; }
+.text-s .hp-rank-next { font-size: 35px; }       .text-l .hp-rank-next { font-size: 45px; }
+.text-s .cr-body { font-size: 34px; }            .text-l .cr-body { font-size: 44px; }
+.text-s .cr-role, .text-s .cr-name { font-size: 36px; }
+.text-l .cr-role, .text-l .cr-name { font-size: 46px; }
+.text-s .cr-licence-text { font-size: 27px; }    .text-l .cr-licence-text { font-size: 35px; }
+.text-s .st-seg-btn { font-size: 31px; }         .text-l .st-seg-btn { font-size: 39px; }
+
+/* ---- Reduced motion (ReducedMotion.Apply → .reduce-motion on .lumi-root): every USS transition snaps. ----
+   The two-class selectors cover base rules that set their own durations with two classes. */
+.reduce-motion * { transition-duration: 0s; }
+.reduce-motion .screen-exit .safe, .reduce-motion.screen-exit .safe, .reduce-motion .screen-enter .safe,
+.reduce-motion .overlay.open, .reduce-motion .overlay .overlay-card, .reduce-motion .overlay.open .overlay-card,
+.reduce-motion .toast.open, .reduce-motion .sheet-scrim, .reduce-motion .sheet,
+.reduce-motion .st-toggle .st-knob, .reduce-motion .st-toggle .st-switch,
+.reduce-motion #settings-stack > *, .reduce-motion #credits-stack > * { transition-duration: 0s; }
+.reduce-motion .pop { scale: 1 1; }

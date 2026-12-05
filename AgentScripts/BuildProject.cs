@@ -39,6 +39,8 @@ public static class BuildProject
         MakeScene("Main", $"{Root}/UI/HomeScreen.uxml", go => go.AddComponent<HomeScreen>(), ps);
         MakeScene("Game", $"{Root}/UI/GameScreen.uxml", go => go.AddComponent<GameScreen>(), ps);
         MakeScene("StarMap", $"{Root}/UI/StarMapScreen.uxml", go => go.AddComponent<StarMapScreen>(), ps);
+        MakeScene("Shop", $"{Root}/UI/ShopScreen.uxml", go => go.AddComponent<ShopScreen>(), ps);
+        MakeScene("Trophies", $"{Root}/UI/TrophiesScreen.uxml", go => go.AddComponent<TrophiesScreen>(), ps);
         MakeScene("Settings", $"{Root}/UI/SettingsScreen.uxml", go => go.AddComponent<SettingsScreen>(), ps);
 
         EditorBuildSettings.scenes = new[]
@@ -48,6 +50,8 @@ public static class BuildProject
             new EditorBuildSettingsScene($"{Root}/Scenes/Game.unity", true),
             new EditorBuildSettingsScene($"{Root}/Scenes/Settings.unity", true),
             new EditorBuildSettingsScene($"{Root}/Scenes/StarMap.unity", true),
+            new EditorBuildSettingsScene($"{Root}/Scenes/Shop.unity", true),
+            new EditorBuildSettingsScene($"{Root}/Scenes/Trophies.unity", true),
         };
         EditorSceneManager.OpenScene($"{Root}/Scenes/Boot.unity");
         log.Add("Scenes Boot/Main/Game/Settings built and added to Build Settings");

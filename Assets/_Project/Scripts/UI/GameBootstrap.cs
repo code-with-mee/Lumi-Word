@@ -16,6 +16,7 @@ namespace Lumi.UI
         public const string GameScene = "Game";
         public const string SettingsScene = "Settings";
         public const string StarMapScene = "StarMap";
+        public const string ShopScene = "Shop";
 
         /// <summary>Splash [01]: animated progress while services load, then a smooth transition to Home (D16: no language screen).</summary>
         void Start()
@@ -69,7 +70,13 @@ namespace Lumi.UI
             Services.Register(cfg);
             Services.Register(db);
             Services.Register(save);
-            Services.Register<ITimeProvider>(new SystemTimeProvider());
+            var time = new SystemTimeProvider();
+            Services.Register<ITimeProvider>(time);
+            var stats = new Lumi.Gameplay.StatsService(save, time, cfg.wordsPerRank);
+            stats.Attach();                          // listens to the EventBus for the whole session
+            Services.Register(stats);
+            Services.Register(new Lumi.Gameplay.AchievementService(save, cfg.wordsPerRank));
+            LiveBackground.SceneFilter = ShopScenes.IsUnlocked;      // Rewards shop: locked scenes are skipped
         }
 
         public static void OpenScene(string name) => SceneManager.LoadScene(name);

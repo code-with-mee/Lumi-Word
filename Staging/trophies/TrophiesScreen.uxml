@@ -1,0 +1,53 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
+    <Style src="project://database/Assets/_Project/UI/Themes.uss" />
+    <!-- Trophies [14] (F-F2, F-F3). Achievement rows, stat cards and language bars are built in TrophiesScreen.cs. -->
+    <ui:VisualElement name="root" class="lumi-root theme-night-sky">
+        <ui:VisualElement name="safe" class="safe">
+            <ui:VisualElement class="page tr-page">
+                <ui:VisualElement class="top-bar">
+                    <ui:Button name="back" text="&lt;" class="icon-btn" />
+                    <ui:Label text="Trophies" class="display screen-title" />
+                    <ui:VisualElement class="pill tr-pill">
+                        <ui:VisualElement class="coin" />
+                        <ui:Label name="sparks" text="0" class="display" style="font-size: 50px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement name="tabs" class="tr-tabs">
+                    <ui:VisualElement name="tab-indicator" class="tr-tab-indicator" picking-mode="Ignore" />
+                    <ui:Button name="tab-ach" class="tr-tab selected">
+                        <ui:Label text="Achievements" class="tr-tab-label" picking-mode="Ignore" />
+                        <ui:Label name="tab-badge" text="0" class="tr-tab-badge" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:Button name="tab-stats" class="tr-tab">
+                        <ui:Label text="My stats" class="tr-tab-label" picking-mode="Ignore" />
+                    </ui:Button>
+                </ui:VisualElement>
+
+                <ui:Label name="summary" text="0 of 16 unlocked" class="tr-summary" />
+
+                <ui:VisualElement class="tr-panes">
+                    <ui:ScrollView name="ach-pane" class="tr-pane" vertical-scroller-visibility="Hidden" horizontal-scroller-visibility="Hidden">
+                        <ui:VisualElement name="ach-empty" class="tr-empty">
+                            <ui:VisualElement name="empty-icon" class="tr-empty-icon" picking-mode="Ignore" />
+                            <ui:VisualElement class="tr-empty-text">
+                                <ui:Label text="No trophies yet" class="display tr-empty-title" />
+                                <ui:Label text="Solve your first word to light up First Light. Every trophy below pays out sparks." class="tr-empty-msg" />
+                                <ui:Button name="empty-play" text="Play now" class="btn btn-primary tr-empty-btn" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="ach-list" class="tr-list" />
+                    </ui:ScrollView>
+
+                    <ui:ScrollView name="stats-pane" class="tr-pane" vertical-scroller-visibility="Hidden" horizontal-scroller-visibility="Hidden">
+                        <ui:VisualElement name="stats-grid" class="tr-grid" />
+                        <ui:Label text="PROGRESS BY LANGUAGE" class="section-label tr-section" />
+                        <ui:VisualElement name="lang-list" class="tr-list" />
+                    </ui:ScrollView>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="toast" text="" class="toast" />
+    </ui:VisualElement>
+</ui:UXML>

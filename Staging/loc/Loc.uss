@@ -1,0 +1,12 @@
+/* ---- Localisation (F-L2): Khmer UI. Loc.Apply(root) adds .km-font to the screen root when the language is Khmer.
+   Append at the END of Lumi.uss so these rules win over single-class font rules (.display, .btn-primary, .hp-*).
+   Two-class selectors so they also beat ".x Label"-style rules declared earlier. */
+.km-font Label, .km-font Button, .km-font TextElement,
+.km-font .display, .km-font .btn, .km-font .btn-primary, .km-font .action, .km-font .icon-btn {
+    -unity-font: url("project://database/Assets/_Project/Fonts/NotoSansKhmer/NotoSansKhmer-Variable.ttf");
+    -unity-font-style: normal;
+}
+/* letter-spacing splits Khmer clusters apart: always 0 in Khmer */
+.km-font .section-label, .km-font .map-banner, .km-font .hp-rank-label, .km-font .clue-tag, .km-font .solved-word { letter-spacing: 0; }
+/* Khmer words are longer than the English button labels */
+.km-font .action { font-size: 34px; }

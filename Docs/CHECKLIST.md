@@ -178,10 +178,10 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 ## Phase 8 — Meta, settings & system screens
 
 - [ ] Settings [13]: all toggles persist and apply live (F-G1)
-- [ ] Daily gift [12]: 7-day ladder (sparks + bonus hints), clock-cheat guard, reset on miss (F-F1)
-- [ ] Achievements list + progress [14] (F-F2)
-- [ ] Personal stats tab [14] (replaces online leaderboard, D10) (F-F3)
-- [ ] Rewards shop [11]: extra hints, hint bundles, background scenes for sparks (F-B9)
+- [x] Daily gift [12]: 7-day ladder (sparks + bonus hints), clock-cheat guard, reset on miss (F-F1)
+- [x] Achievements list + progress [14] (F-F2)
+- [x] Personal stats tab [14] (replaces online leaderboard, D10) (F-F3)
+- [x] Rewards shop [11]: extra hints, hint bundles, background scenes for sparks (F-B9)
 - [ ] Local notifications: reminder + gift ready, opt-in (F-F4)
 - [ ] Share rank / word image (F-F5)
 - [ ] Credits [17] with licences (F-G3)

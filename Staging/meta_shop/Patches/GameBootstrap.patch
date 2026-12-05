@@ -1,0 +1,18 @@
+--- /Users/kingly/Desktop/M14/1WordM14/Assets/_Project/Scripts/UI/GameBootstrap.cs	2026-12-05 10:48:54
++++ lb/GameBootstrap.cs	2026-12-05 10:54:34
+@@ -16,6 +16,7 @@
+         public const string GameScene = "Game";
+         public const string SettingsScene = "Settings";
+         public const string StarMapScene = "StarMap";
++        public const string ShopScene = "Shop";
+ 
+         /// <summary>Splash [01]: animated progress while services load, then a smooth transition to Home (D16: no language screen).</summary>
+         void Start()
+@@ -70,6 +71,7 @@
+             Services.Register(db);
+             Services.Register(save);
+             Services.Register<ITimeProvider>(new SystemTimeProvider());
++            LiveBackground.SceneFilter = ShopScenes.IsUnlocked;      // Rewards shop: locked scenes are skipped
+         }
+ 
+         public static void OpenScene(string name) => SceneManager.LoadScene(name);

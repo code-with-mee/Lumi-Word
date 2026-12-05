@@ -16,7 +16,7 @@
     align-items: center; justify-content: center; border-width: 5px; border-color: rgba(0,0,0,0);
     transition-property: scale, opacity, background-color, border-color, top; transition-duration: 0.25s, 0.2s, 0.2s, 0.2s, 0.3s;
     transition-timing-function: ease-out-back, ease-out, ease-out, ease-out, ease-out-cubic; }
-.dg-day.dg-big { width: 48.6%; border-style: dashed; border-color: var(--accent); }
+.dg-day.dg-big { width: 48.6%; border-color: var(--accent); }
 .dg-day-label { font-size: 30px; color: var(--muted); -unity-font-style: bold; letter-spacing: 2px; }
 .dg-day-value { font-size: 52px; color: var(--accent); margin: 2px 0; }
 .dg-day-note { font-size: 28px; color: var(--muted); -unity-font-style: bold; }
@@ -26,10 +26,10 @@
 .dg-day.dg-claimed { opacity: 0.62; }
 .dg-day.dg-claimed .dg-day-value { color: var(--muted); }
 /* today, claimable */
-.dg-day.dg-today { background-color: var(--accent); border-color: var(--text); border-style: solid; }
+.dg-day.dg-today { background-color: var(--accent); border-color: var(--text); }
 .dg-day.dg-today .dg-day-label, .dg-day.dg-today .dg-day-value, .dg-day.dg-today .dg-day-note { color: var(--on-accent); }
 /* the next gift (already claimed today) */
-.dg-day.dg-next { border-color: var(--accent2); border-style: solid; }
+.dg-day.dg-next { border-color: var(--accent2); }
 /* entrance + claim */
 .dg-day.dg-enter { opacity: 0; scale: 0.6 0.6; transition-duration: 0s, 0s, 0s, 0s, 0s; }
 .dg-day.dg-burst { scale: 1.16 1.16; }

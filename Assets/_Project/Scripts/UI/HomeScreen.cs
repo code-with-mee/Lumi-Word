@@ -18,6 +18,7 @@ namespace Lumi.UI
         Label _sparks, _rankName, _rankCount, _rankNext, _rankNextName, _playLabel, _toast;
         Button _play;
         LumiOwl _owl;
+        DailyGiftPopup _gift;
         IVisualElementScheduledItem _toastJob, _twinkleJob;
         float _fillTarget;
         bool _finished;
@@ -65,10 +66,11 @@ namespace Lumi.UI
             _root.Need<Button>("settings").clicked += () => Go(GameBootstrap.SettingsScene);
             _play.clicked += OnPlay;
             _root.Need<Button>("starmap").clicked += OpenStarMap;
-            _root.Need<Button>("gift").clicked += () => ComingSoon("Daily gift");      // [12] not built yet
-            _root.Need<Button>("trophies").clicked += () => ComingSoon("Trophies");    // [14] not built yet
-            _root.Need<Button>("shop").clicked += () => ComingSoon("Rewards shop");    // [11] not built yet
-            _root.Need<Button>("sparks-pill").clicked += () => ComingSoon("Rewards shop");
+            _gift = new DailyGiftPopup(_root);
+            _root.Need<Button>("gift").clicked += _gift.Open;
+            _root.Need<Button>("trophies").clicked += () => Go(TrophiesScreen.SceneName);
+            _root.Need<Button>("shop").clicked += OpenShop;
+            _root.Need<Button>("sparks-pill").clicked += OpenShop;
             _root.Need<VisualElement>("hero").RegisterCallback<PointerDownEvent>(_ => _owl.Blink());
 
             // exit dialog
@@ -78,7 +80,7 @@ namespace Lumi.UI
 
             _toast.Show(false);
             _exit.Show(false);
-            _giftDot.Show(false);       // Daily gift [12] not built yet: no claimable state to show
+            _giftDot.Show(DailyGiftPopup.ShouldShowBadge());
 
             Refresh();
 
@@ -94,6 +96,7 @@ namespace Lumi.UI
         {
             _toastJob?.Pause();
             _twinkleJob?.Pause();
+            _gift?.Stop();
         }
 
         static SaveService Save => Services.Get<SaveService>();
@@ -102,6 +105,7 @@ namespace Lumi.UI
         void Refresh()
         {
             _sparks.text = Data.sparks.ToString("N0");
+            _root.Need<VisualElement>("trophies-dot").Show(AchievementService.AnyClaimable(Data, Services.Get<GameConfig>().wordsPerRank));
 
             var cfg = Services.Get<GameConfig>();
             int perRank = Mathf.Max(1, cfg.wordsPerRank);
@@ -171,6 +175,8 @@ namespace Lumi.UI
 
         void Go(string scene) => ScreenTransition.Go(_lumiRoot, scene);
 
+        void OpenShop() => ShopScreen.Open(_lumiRoot, GameBootstrap.MainScene);
+
         void ComingSoon(string what) => ShowToast($"{what} · coming soon");
 
         void ShowToast(string text)
@@ -196,6 +202,7 @@ namespace Lumi.UI
 
         void OnBack()
         {
+            if (_gift != null && _gift.HandleBack()) return;
             if (_exit.IsOpen()) _exit.Close();
             else _exit.Open();
         }

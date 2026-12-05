@@ -69,6 +69,9 @@ namespace Lumi.Core
             d.hints ??= new();
             d.settings ??= new();
             d.flags ??= new();
+            d.gift ??= new();
+            d.shop ??= new();
+            d.shop.ownedScenes ??= new();
             foreach (var p in d.progress) p.current ??= new CurrentWord();
             d.version = PlayerData.CurrentVersion;
         }

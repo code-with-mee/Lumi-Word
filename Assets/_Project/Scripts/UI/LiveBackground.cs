@@ -259,10 +259,23 @@ namespace Lumi.UI
         static float Frac(float v) => v - Mathf.Floor(v);
         const float Tau = Mathf.PI * 2f;
 
+        /// <summary>
+        /// Which scenes may be picked at random (Rewards shop: locked scenes are skipped until bought).
+        /// Null = every scene. Set once at boot: <c>LiveBackground.SceneFilter = ShopScenes.IsUnlocked;</c>
+        /// </summary>
+        public static Func<Scene, bool> SceneFilter;
+
+        static readonly int[] s_Pool = new int[SceneCount];
+
         static Scene PickScene()
         {
-            int n;
-            do n = Rng.Next(SceneCount); while (n == s_LastScene);
+            int count = 0;
+            for (int i = 0; i < SceneCount; i++)
+                if (SceneFilter == null || SceneFilter((Scene)i)) s_Pool[count++] = i;
+            if (count == 0) s_Pool[count++] = (int)Scene.Twinkle;      // always keep one scene
+            int n = s_Pool[Rng.Next(count)];
+            if (count > 1)
+                while (n == s_LastScene) n = s_Pool[Rng.Next(count)];  // never the same twice in a row
             s_LastScene = n;
             return (Scene)n;
         }

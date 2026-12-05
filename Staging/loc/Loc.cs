@@ -21,7 +21,7 @@ namespace Lumi.UI
         public const string ResourcePath = "Loc/strings";
         public const string KhmerFontClass = "km-font";
 
-        [Serializable] sealed class Entry { public string en, fr, es, km; }
+        [Serializable] sealed class Entry { public string en = "", fr = "", es = "", km = ""; }
         [Serializable] sealed class Table { public List<Entry> entries = new(); }
 
         /// <summary>Remembers the English source of a text element translated by Apply (kept in userData).</summary>
