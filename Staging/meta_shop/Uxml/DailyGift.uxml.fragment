@@ -1,0 +1,16 @@
+        <!-- Daily gift [12] (F-F1). Paste into HomeScreen.uxml as a child of "root", just BEFORE <ui:Label name="toast" .../>.
+             Controller: DailyGiftPopup. The 7 day cells are built in code inside "gift-grid". -->
+        <ui:VisualElement name="daily-gift" class="overlay">
+            <ui:VisualElement class="overlay-card dg-card">
+                <ui:VisualElement class="dg-head">
+                    <ui:Button name="gift-close" text="×" class="dg-close" />
+                </ui:VisualElement>
+                <ui:VisualElement name="gift-art" class="dg-art" picking-mode="Ignore" />
+                <ui:Label text="Daily gift" class="display dg-title" />
+                <ui:Label name="gift-sub" text="Come back every day. Day 7 is the big one." class="dg-sub" />
+                <ui:VisualElement name="gift-grid" class="dg-grid" />
+                <ui:Button name="gift-claim" text="Claim 20 sparks" class="btn btn-primary dg-claim" />
+                <ui:Label name="gift-reward" text="" class="display dg-reward" picking-mode="Ignore" />
+                <ui:Label name="gift-next" text="Next gift in 14h 22m" class="dg-next-label" />
+            </ui:VisualElement>
+        </ui:VisualElement>

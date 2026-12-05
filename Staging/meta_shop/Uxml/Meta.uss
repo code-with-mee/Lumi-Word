@@ -1,0 +1,93 @@
+/* Lumi Words: Daily gift popup [12] (dg-*) and Rewards shop [11] (sh-*). Theme variables only.
+   Units are reference px at 1080x1920. Popup motion reuses .overlay / .overlay-card from Lumi.uss. */
+
+/* ================= Daily gift [12] ================= */
+.dg-card { padding: 44px 54px 60px 54px; }
+.dg-head { width: 100%; flex-direction: row; justify-content: flex-start; }
+.dg-close { width: 104px; height: 104px; border-radius: 34px; background-color: var(--surface2); color: var(--text);
+    font-size: 56px; -unity-font-style: bold; -unity-text-align: middle-center; padding: 0 0 6px 0; margin: 0; border-width: 0; }
+.dg-close:active { scale: 0.92 0.92; }
+.dg-art { width: 230px; height: 230px; margin-top: -40px; color: var(--accent); }
+.dg-title { font-size: 92px; color: var(--text); -unity-text-align: middle-center; margin-top: 6px; }
+.dg-sub { font-size: 38px; color: var(--muted); -unity-text-align: middle-center; white-space: normal; margin-top: 4px; -unity-font-style: bold; }
+
+.dg-grid { width: 100%; flex-direction: row; flex-wrap: wrap; justify-content: space-between; margin-top: 44px; }
+.dg-day { width: 23.4%; height: 230px; margin-bottom: 22px; border-radius: 44px; background-color: var(--surface2);
+    align-items: center; justify-content: center; border-width: 5px; border-color: rgba(0,0,0,0);
+    transition-property: scale, opacity, background-color, border-color, top; transition-duration: 0.25s, 0.2s, 0.2s, 0.2s, 0.3s;
+    transition-timing-function: ease-out-back, ease-out, ease-out, ease-out, ease-out-cubic; }
+.dg-day.dg-big { width: 48.6%; border-style: dashed; border-color: var(--accent); }
+.dg-day-label { font-size: 30px; color: var(--muted); -unity-font-style: bold; letter-spacing: 2px; }
+.dg-day-value { font-size: 52px; color: var(--accent); margin: 2px 0; }
+.dg-day-note { font-size: 28px; color: var(--muted); -unity-font-style: bold; }
+.dg-check { width: 64px; height: 64px; border-radius: 32px; background-color: var(--accent2); margin: 6px 0; }
+
+/* claimed */
+.dg-day.dg-claimed { opacity: 0.62; }
+.dg-day.dg-claimed .dg-day-value { color: var(--muted); }
+/* today, claimable */
+.dg-day.dg-today { background-color: var(--accent); border-color: var(--text); border-style: solid; }
+.dg-day.dg-today .dg-day-label, .dg-day.dg-today .dg-day-value, .dg-day.dg-today .dg-day-note { color: var(--on-accent); }
+/* the next gift (already claimed today) */
+.dg-day.dg-next { border-color: var(--accent2); border-style: solid; }
+/* entrance + claim */
+.dg-day.dg-enter { opacity: 0; scale: 0.6 0.6; transition-duration: 0s, 0s, 0s, 0s, 0s; }
+.dg-day.dg-burst { scale: 1.16 1.16; }
+
+.dg-claim { width: 100%; margin-top: 30px; }
+.dg-claim:disabled { opacity: 0.45; }
+.dg-reward { font-size: 54px; color: var(--accent); -unity-text-align: middle-center; margin-top: 18px; height: 70px; opacity: 0;
+    translate: 0 20px; transition-property: opacity, translate; transition-duration: 0.25s, 0.35s; transition-timing-function: ease-out, ease-out-back; }
+.dg-reward.dg-show { opacity: 1; translate: 0 0; }
+.dg-next-label { font-size: 36px; color: var(--muted); -unity-text-align: middle-center; margin-top: 14px; -unity-font-style: bold; white-space: normal; }
+
+/* ================= Rewards shop [11] ================= */
+.sh-pill { padding: 0 40px 0 26px; }
+.sh-pill-count { font-size: 50px; color: var(--text); }
+.sh-pill.pop { scale: 1.12 1.12; }
+.sh-pill { transition-property: scale; transition-duration: 0.18s; transition-timing-function: ease-out-back; }
+.sh-scroll { flex-grow: 1; margin-top: 20px; }
+.sh-section { margin-top: 44px; font-size: 34px; color: var(--accent2); -unity-font-style: bold; letter-spacing: 4px; }
+.sh-help { font-size: 34px; color: var(--muted); white-space: normal; margin: 8px 0 22px 0; }
+.sh-list { border-radius: 50px; background-color: var(--surface); padding: 12px; }
+
+.sh-row { flex-direction: row; align-items: center; min-height: 190px; padding: 18px 30px; margin: 6px 0; border-radius: 40px;
+    transition-property: opacity, top, background-color; transition-duration: 0.3s, 0.35s, 0.15s; transition-timing-function: ease-out, ease-out-cubic, ease-out; }
+.sh-row.sh-enter { opacity: 0; top: 60px; transition-duration: 0s, 0s, 0s; }
+.sh-row:hover { background-color: var(--surface2); }
+.sh-row-text { flex-grow: 1; flex-shrink: 1; margin: 0 24px; }
+.sh-row-title { font-size: 48px; color: var(--text); -unity-font-style: bold; -unity-text-align: middle-left; }
+.sh-row-sub { font-size: 33px; color: var(--muted); -unity-text-align: middle-left; white-space: normal; }
+.sh-row-sub.sh-short { color: var(--accent2); -unity-font-style: bold; }
+
+.sh-price { min-width: 230px; height: 112px; border-radius: 56px; background-color: var(--accent); color: var(--on-accent);
+    flex-direction: row; align-items: center; justify-content: center; padding: 0 30px; margin: 0; border-width: 0;
+    border-bottom-width: 8px; border-color: var(--accent-shadow); flex-shrink: 0; }
+.sh-price:active { border-bottom-width: 2px; translate: 0 6px; }
+.sh-price-coin { width: 40px; height: 40px; border-radius: 20px; background-color: var(--on-accent); opacity: 0.85; margin-right: 14px; }
+.sh-price-label { font-size: 42px; color: var(--on-accent); -unity-font-style: bold; }
+.sh-price.sh-cant { opacity: 0.42; border-bottom-width: 0; }
+.sh-price.sh-owned { background-color: var(--surface2); border-bottom-width: 0; }
+.sh-price.sh-owned .sh-price-label { color: var(--text); }
+.sh-price.sh-owned .sh-price-coin { display: none; }
+
+/* Hint pack icon: a tile with a letter */
+.sh-hint-icon { width: 120px; height: 120px; border-radius: 34px; background-color: var(--accent2); align-items: center; justify-content: center; flex-shrink: 0; }
+.sh-hint-letter { font-size: 64px; color: var(--bg); }
+.sh-hint-count { position: absolute; right: -14px; bottom: -14px; min-width: 56px; height: 56px; border-radius: 28px; padding: 0 10px;
+    background-color: var(--accent); color: var(--on-accent); font-size: 30px; -unity-font-style: bold; -unity-text-align: middle-center; }
+
+/* Scene swatch: a tiny drawn motif per scene (ShopScreen.BuildSwatch) */
+.sh-swatch { width: 150px; height: 120px; border-radius: 34px; background-color: var(--bg); overflow: hidden; flex-shrink: 0;
+    border-width: 3px; border-color: var(--surface2); }
+.sh-swatch.sh-current { border-color: var(--accent); }
+.sh-dot { position: absolute; border-radius: 50%; background-color: var(--text); }
+.sh-dot.sh-a { background-color: var(--accent); }
+.sh-dot.sh-b { background-color: var(--accent2); }
+.sh-band { position: absolute; height: 26px; border-radius: 13px; background-color: var(--accent2); opacity: 0.6; rotate: -14deg; }
+.sh-band.sh-a { background-color: var(--accent); opacity: 0.5; }
+.sh-streak { position: absolute; height: 5px; border-radius: 3px; background-color: var(--accent); rotate: 28deg; opacity: 0.8; }
+.sh-glyph { position: absolute; font-size: 40px; color: var(--muted); -unity-font-style: bold; }
+.sh-lock { position: absolute; right: 8px; top: 8px; width: 30px; height: 30px; border-radius: 9px; background-color: var(--surface2); }
+
+.sh-foot { font-size: 32px; color: var(--muted); -unity-text-align: middle-center; white-space: normal; margin: 50px 20px 80px 20px; }
