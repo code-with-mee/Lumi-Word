@@ -60,6 +60,7 @@ namespace Lumi.UI
         {
             if (Services.Has<SaveService>()) return;
             Application.targetFrameRate = 60;
+            LocalLog.Start();
             var cfg = GameConfig.LoadDefault();
             var db = WordDatabase.LoadDefault();
             if (db == null) Debug.LogError("[Lumi] Resources/WordDatabase missing. Run Lumi > Import Word Packs.");

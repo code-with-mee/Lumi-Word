@@ -243,7 +243,7 @@ Free game: no ads, IAP, Remove Ads, rewarded video, consent or receipt validatio
 
 - [ ] Android Auto Backup rules for the save file (F-K2)
 - [x] Reset progress with confirm dialog (F-K3)
-- [ ] Local debug log for testers (F-K4)
+- [x] Local debug log for testers (F-K4)
 - [ ] Revisit online services before beta: crash reporting? (F-K5)
 
 **Exit criteria:** progress survives reinstall via backup; reset works.
@@ -263,7 +263,7 @@ Free game: no ads, IAP, Remove Ads, rewarded video, consent or receipt validatio
 - [ ] Android back button on every screen behaves as in SCREENS.md (F-D6)
 - [ ] App to background & return on every screen (Pause opens in game)
 - [ ] All 3 themes × all screens visual pass (F-E1)
-- [ ] Confirm app makes no network calls (offline game)
+- [x] Confirm app makes no network calls (offline game)
 - [ ] Save corruption / kill-during-save test (F-K1)
 - [ ] Time-cheat test on daily gift (F-F1)
 - [ ] Localisation screenshot review (F-L1)

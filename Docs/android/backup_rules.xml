@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lumi Words — Android Auto Backup rules (F-K2). Used in Phase 15 via a custom AndroidManifest:
+     android:fullBackupContent="@xml/backup_rules" (API 23–30) and android:dataExtractionRules (API 31+).
+     Backs up only the save files; skips the tester log. -->
+<full-backup-content>
+    <include domain="file" path="save.json" />
+    <include domain="file" path="save.bak" />
+    <exclude domain="file" path="lumi_log.txt" />
+    <exclude domain="file" path="lumi_log.old.txt" />
+</full-backup-content>
