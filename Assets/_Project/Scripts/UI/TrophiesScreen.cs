@@ -45,6 +45,8 @@ namespace Lumi.UI
             _lumiRoot = _root.Need<VisualElement>("root");
             new SafeArea(_root.Need<VisualElement>("safe"));
             ScreenTransition.PlayEnter(_lumiRoot);
+            DisplayPrefs.Apply(_lumiRoot);
+            AudioService.HookButtons(GetComponent<UIDocument>().rootVisualElement);
             ThemeService.Apply(_lumiRoot);
             LiveBackground.AttachTo(_lumiRoot);
 

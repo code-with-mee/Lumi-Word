@@ -1,6 +1,8 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
     <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
     <Style src="project://database/Assets/_Project/UI/Themes.uss" />
+    <Style src="project://database/Assets/_Project/UI/SettingsCredits.uss" />
+    <!-- Settings [13] (F-G1). Toggle rows use .st-toggle + .st-on (switch drawn by .st-switch/.st-knob, see SettingsCredits.uss). -->
     <ui:VisualElement name="root" class="lumi-root theme-night-sky">
         <ui:VisualElement name="safe" class="safe">
             <ui:VisualElement class="page">
@@ -9,31 +11,112 @@
                     <ui:Label text="Settings" class="display screen-title" />
                     <ui:VisualElement style="width: 122px;" />
                 </ui:VisualElement>
-                <ui:ScrollView class="settings-scroll" vertical-scroller-visibility="Hidden" horizontal-scroller-visibility="Hidden">
-                    <ui:Label text="THEME" class="section-label" />
-                    <ui:VisualElement name="theme-list" class="settings-card" />
-                    <ui:Label text="SOUND &amp; FEEL" class="section-label" />
-                    <ui:VisualElement class="settings-card">
-                        <ui:Button name="live-bg" class="settings-row">
-                            <ui:Label text="Live background" class="settings-row-title" picking-mode="Ignore" />
-                            <ui:VisualElement class="check" picking-mode="Ignore" />
-                        </ui:Button>
-                        <ui:Button name="bg-shuffle" class="settings-row">
-                            <ui:Label text="New background scene" class="settings-row-title" picking-mode="Ignore" />
-                            <ui:Label text="Tap to change" class="settings-row-sub" picking-mode="Ignore" />
-                        </ui:Button>
+                <ui:ScrollView name="settings-scroll" class="settings-scroll" vertical-scroller-visibility="Hidden" horizontal-scroller-visibility="Hidden">
+                    <ui:VisualElement name="settings-stack">
+                        <ui:VisualElement class="st-section">
+                            <ui:Label text="THEME" class="section-label" />
+                            <ui:VisualElement name="theme-list" class="settings-card" />
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="st-section">
+                            <ui:Label text="SOUND &amp; FEEL" class="section-label" />
+                            <ui:VisualElement class="settings-card">
+                                <ui:Button name="music" class="settings-row st-toggle">
+                                    <ui:VisualElement class="st-row-text" picking-mode="Ignore">
+                                        <ui:Label text="Music" class="settings-row-title" picking-mode="Ignore" />
+                                        <ui:Label text="Calm background music" class="settings-row-sub st-sub" picking-mode="Ignore" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="st-switch" picking-mode="Ignore"><ui:VisualElement class="st-knob" picking-mode="Ignore" /></ui:VisualElement>
+                                </ui:Button>
+                                <ui:Button name="sfx" class="settings-row st-toggle">
+                                    <ui:VisualElement class="st-row-text" picking-mode="Ignore">
+                                        <ui:Label text="Sound effects" class="settings-row-title" picking-mode="Ignore" />
+                                        <ui:Label text="Taps, tiles and celebrations" class="settings-row-sub st-sub" picking-mode="Ignore" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="st-switch" picking-mode="Ignore"><ui:VisualElement class="st-knob" picking-mode="Ignore" /></ui:VisualElement>
+                                </ui:Button>
+                                <ui:Button name="vibration" class="settings-row st-toggle">
+                                    <ui:VisualElement class="st-row-text" picking-mode="Ignore">
+                                        <ui:Label text="Vibration" class="settings-row-title" picking-mode="Ignore" />
+                                        <ui:Label text="Gentle buzz on right and wrong answers" class="settings-row-sub st-sub" picking-mode="Ignore" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="st-switch" picking-mode="Ignore"><ui:VisualElement class="st-knob" picking-mode="Ignore" /></ui:VisualElement>
+                                </ui:Button>
+                                <ui:Button name="live-bg" class="settings-row st-toggle">
+                                    <ui:VisualElement class="st-row-text" picking-mode="Ignore">
+                                        <ui:Label text="Live background" class="settings-row-title" picking-mode="Ignore" />
+                                        <ui:Label text="Softly moving sky behind every screen" class="settings-row-sub st-sub" picking-mode="Ignore" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="st-switch" picking-mode="Ignore"><ui:VisualElement class="st-knob" picking-mode="Ignore" /></ui:VisualElement>
+                                </ui:Button>
+                                <ui:Button name="bg-shuffle" class="settings-row">
+                                    <ui:Label text="New background scene" class="settings-row-title" picking-mode="Ignore" />
+                                    <ui:Label text="Tap to change" class="settings-row-sub" picking-mode="Ignore" />
+                                </ui:Button>
+                                <ui:Button name="reminder" class="settings-row st-toggle">
+                                    <ui:VisualElement class="st-row-text" picking-mode="Ignore">
+                                        <ui:Label text="Daily reminder" class="settings-row-title" picking-mode="Ignore" />
+                                        <ui:Label text="A gentle nudge once a day" class="settings-row-sub st-sub" picking-mode="Ignore" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="st-switch" picking-mode="Ignore"><ui:VisualElement class="st-knob" picking-mode="Ignore" /></ui:VisualElement>
+                                </ui:Button>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="st-section">
+                            <ui:Label text="LANGUAGE" class="section-label" />
+                            <ui:Label text="Words, clues and letters change to the language you pick. Progress is kept for each language." class="muted section-help" />
+                            <ui:VisualElement name="lang-list" class="settings-card" />
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="st-section">
+                            <ui:Label text="GAME" class="section-label" />
+                            <ui:VisualElement class="settings-card">
+                                <ui:Button name="how-to-play" class="settings-row">
+                                    <ui:Label text="How to play" class="settings-row-title" picking-mode="Ignore" />
+                                    <ui:Label text="Replay the tutorial" class="settings-row-sub" picking-mode="Ignore" />
+                                </ui:Button>
+                                <ui:VisualElement class="settings-row st-static st-text-size">
+                                    <ui:Label text="Text size" class="settings-row-title" />
+                                    <ui:VisualElement name="text-size" class="st-seg">
+                                        <ui:Button name="ts-small" text="Small" class="st-seg-btn" />
+                                        <ui:Button name="ts-normal" text="Normal" class="st-seg-btn" />
+                                        <ui:Button name="ts-large" text="Large" class="st-seg-btn" />
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                                <ui:Button name="reduced-motion" class="settings-row st-toggle">
+                                    <ui:VisualElement class="st-row-text" picking-mode="Ignore">
+                                        <ui:Label text="Reduced motion" class="settings-row-title" picking-mode="Ignore" />
+                                        <ui:Label text="Fewer slides and bounces" class="settings-row-sub st-sub" picking-mode="Ignore" />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement class="st-switch" picking-mode="Ignore"><ui:VisualElement class="st-knob" picking-mode="Ignore" /></ui:VisualElement>
+                                </ui:Button>
+                                <ui:Button name="reset" class="settings-row danger">
+                                    <ui:Label text="Reset progress" class="settings-row-title" picking-mode="Ignore" />
+                                    <ui:Label name="reset-note" text="All languages, sparks and hints" class="settings-row-sub" picking-mode="Ignore" />
+                                </ui:Button>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <ui:VisualElement class="st-section">
+                            <ui:Label text="ABOUT" class="section-label" />
+                            <ui:VisualElement class="settings-card">
+                                <ui:Button name="credits" class="settings-row">
+                                    <ui:Label text="Credits" class="settings-row-title" picking-mode="Ignore" />
+                                    <ui:Label text="&gt;" class="settings-row-sub st-chevron" picking-mode="Ignore" />
+                                </ui:Button>
+                                <ui:Button name="privacy-row" class="settings-row">
+                                    <ui:Label text="Privacy policy" class="settings-row-title" picking-mode="Ignore" />
+                                    <ui:Label text="No data collected" class="settings-row-sub" picking-mode="Ignore" />
+                                </ui:Button>
+                                <ui:VisualElement class="settings-row st-static">
+                                    <ui:Label text="Version" class="settings-row-title" />
+                                    <ui:Label name="version" text="v1.0" class="settings-row-sub" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:Label text="Lumi Words · free, offline, no ads" class="muted section-help st-footer" />
+                        </ui:VisualElement>
                     </ui:VisualElement>
-                    <ui:Label text="LANGUAGE" class="section-label" />
-                    <ui:Label text="Words, clues and letters change to the language you pick. Progress is kept for each language." class="muted section-help" />
-                    <ui:VisualElement name="lang-list" class="settings-card" />
-                    <ui:Label text="GAME" class="section-label" />
-                    <ui:VisualElement class="settings-card">
-                        <ui:Button name="reset" class="settings-row">
-                            <ui:Label text="Reset progress" class="settings-row-title" picking-mode="Ignore" />
-                            <ui:Label name="reset-note" text="All languages, sparks and hints" class="settings-row-sub" picking-mode="Ignore" />
-                        </ui:Button>
-                    </ui:VisualElement>
-                    <ui:Label text="Music, sound effects and vibration arrive with the audio pass." class="muted section-help" style="margin-top: 40px; -unity-text-align: middle-center;" />
                 </ui:ScrollView>
             </ui:VisualElement>
         </ui:VisualElement>

@@ -1,0 +1,53 @@
+/* ===== Settings [13] + Credits [17] styles (audio_settings pass). Loaded as a third <Style> line by
+   SettingsScreen.uxml and CreditsScreen.uxml, after Lumi.uss and Themes.uss. Theme variables only. */
+
+/* ---- Settings: switch rows ---- */
+.st-row-text { flex-shrink: 1; flex-grow: 1; padding: 22px 0; }
+.settings-row-sub.st-sub { -unity-text-align: middle-left; white-space: normal; margin-top: 4px; }
+.st-switch { width: 132px; height: 76px; border-radius: 38px; background-color: var(--surface2); margin-left: 30px; flex-shrink: 0;
+    padding: 8px; justify-content: center;
+    transition-property: background-color, scale; transition-duration: 0.2s, 0.12s; transition-timing-function: ease-out, ease-out-back; }
+.st-knob { width: 60px; height: 60px; border-radius: 30px; background-color: var(--muted); translate: 0 0;
+    transition-property: translate, background-color; transition-duration: 0.22s, 0.2s; transition-timing-function: ease-out-back, ease-out; }
+.st-toggle.st-on .st-switch { background-color: var(--accent); }
+.st-toggle.st-on .st-knob { translate: 56px 0; background-color: var(--on-accent); }
+.st-static:hover { background-color: rgba(0, 0, 0, 0); }
+.st-chevron { font-size: 50px; color: var(--muted); }
+.st-footer { -unity-text-align: middle-center; margin-top: 40px; margin-bottom: 60px; }
+.st-privacy-line { margin-top: 18px; }
+
+/* ---- Settings: text size segmented control ---- */
+.st-text-size { flex-wrap: wrap; padding-top: 20px; padding-bottom: 20px; }
+.st-seg { flex-direction: row; border-radius: 34px; background-color: var(--surface2); padding: 6px; }
+.st-seg-btn { height: 92px; padding: 0 26px; border-radius: 30px; background-color: rgba(0, 0, 0, 0); color: var(--muted);
+    font-size: 34px; -unity-font-style: bold; }
+.st-seg-btn:hover { background-color: var(--surface); }
+.st-seg-btn.st-seg-on { background-color: var(--accent); color: var(--on-accent); }
+
+/* ---- staggered entrance for Settings sections and Credits cards (UiUtil.Stagger "st-enter") ---- */
+#settings-stack > *, #credits-stack > * { transition-property: opacity, translate; transition-duration: 0.3s, 0.35s;
+    transition-timing-function: ease-out, ease-out-back; }
+#settings-stack > .st-enter, #credits-stack > .st-enter { opacity: 0; translate: 0 50px; transition-duration: 0s, 0s; }
+
+/* ---- Credits ---- */
+.cr-hero { align-items: center; margin-top: 10px; }
+.cr-owl-slot { width: 260px; height: 260px; }
+.cr-title { font-size: 110px; -unity-text-align: middle-center; color: var(--text); }
+.cr-small { font-size: 34px; -unity-text-align: middle-center; }
+.cr-card { margin-top: 36px; padding: 30px 48px 40px 48px; }
+.cr-label { margin-top: 10px; margin-bottom: 14px; }
+.cr-studio { font-size: 70px; color: var(--accent); margin-bottom: 16px; }
+.cr-role-row { flex-direction: row; justify-content: space-between; align-items: center; min-height: 80px; }
+.cr-role { font-size: 40px; color: var(--muted); }
+.cr-name { font-size: 40px; color: var(--text); -unity-font-style: bold; }
+.cr-body { font-size: 38px; color: var(--text); white-space: normal; margin-bottom: 10px; }
+.cr-font-name { font-size: 46px; color: var(--accent2); -unity-font-style: bold; margin-top: 14px; }
+.cr-licence { margin-top: 24px; color: var(--muted); }
+.cr-unity { font-size: 64px; color: var(--text); margin-bottom: 10px; }
+.cr-actions { margin-top: 50px; }
+.cr-btn { width: 100%; margin-top: 24px; }
+.cr-ofl-btn { height: 120px; font-size: 38px; background-color: var(--surface2); }
+.cr-thanks { margin-top: 40px; margin-bottom: 70px; }
+.cr-licence-card { max-height: 85%; padding: 60px 48px; }
+.cr-licence-scroll { flex-shrink: 1; width: 100%; margin-top: 20px; }
+.cr-licence-text { font-size: 30px; color: var(--muted); white-space: normal; }

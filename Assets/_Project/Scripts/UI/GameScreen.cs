@@ -50,6 +50,8 @@ namespace Lumi.UI
             _root = GetComponent<UIDocument>().rootVisualElement;
             new SafeArea(_root.Need<VisualElement>("safe"));
             ScreenTransition.PlayEnter(_root.Need<VisualElement>("root"));
+            DisplayPrefs.Apply(_root.Need<VisualElement>("root"));
+            AudioService.HookButtons(GetComponent<UIDocument>().rootVisualElement);
             ThemeService.Apply(_root.Need<VisualElement>("root"));
             LiveBackground.AttachTo(_root.Need<VisualElement>("root"));
             _slots = _root.Need<VisualElement>("slots");
@@ -89,8 +91,8 @@ namespace Lumi.UI
                 onSettings: () => { SettingsScreen.ReturnScene = GameBootstrap.GameScene; ScreenTransition.Go(_root.Need<VisualElement>("root"), GameBootstrap.SettingsScene); });
 
             _root.Need<Button>("pause").clicked += OpenPause;
-            _root.Need<Button>("erase").clicked += () => _session?.Erase();
-            _root.Need<Button>("shuffle").clicked += () => { if (_session == null) return; _session.Shuffle(_rng); UiUtil.Stagger(_dock, "enter", 18); };
+            _root.Need<Button>("erase").clicked += () => { if (_session != null && _session.Erase()) EventBus.Publish(new UiCueEvent("erase")); };
+            _root.Need<Button>("shuffle").clicked += () => { if (_session == null) return; _session.Shuffle(_rng); UiUtil.Stagger(_dock, "enter", 18); EventBus.Publish(new UiCueEvent("shuffle")); };
             _root.Need<Button>("check").clicked += () => Evaluate(true);
             _root.Need<Button>("hints").clicked += OpenHintSheet;
             _root.Need<Button>("hint-close").clicked += CloseHintSheet;

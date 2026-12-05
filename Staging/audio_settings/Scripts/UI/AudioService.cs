@@ -27,6 +27,9 @@ namespace Lumi.UI
         const float SettingsPollSeconds = 0.25f;
         const string HookedClass = "audio-hooked";
 
+        /// <summary>Buttons with this USS class are skipped by <see cref="HookButtons"/> (they play their own cue, e.g. erase / shuffle / tiles).</summary>
+        public const string NoTapClass = "no-tap";
+
         static AudioService _instance;
 
         readonly Dictionary<string, AudioClip> _clips = new();
@@ -61,6 +64,7 @@ namespace Lumi.UI
         /// <summary>
         /// Plays "tap" for every Button click under <paramref name="root"/> (one TrickleDown ClickEvent callback on the
         /// root; safe to call more than once). Call once per screen in OnEnable with the UIDocument root.
+        /// Add the class "no-tap" (<see cref="NoTapClass"/>) to buttons that publish their own cue.
         /// </summary>
         public static void HookButtons(VisualElement root)
         {
@@ -70,11 +74,14 @@ namespace Lumi.UI
             {
                 for (var el = e.target as VisualElement; el != null; el = el.parent)
                 {
-                    if (el is Button b) { if (b.enabledInHierarchy) Play("tap"); return; }
+                    if (el is Button b) { if (b.enabledInHierarchy && !SkipsTap(b)) Play("tap"); return; }
                     if (el == root) return;
                 }
             }, TrickleDown.TrickleDown);
         }
+
+        /// <summary>Game tiles and slots play "place" / "erase" from GameScreen instead of "tap".</summary>
+        static bool SkipsTap(Button b) => b.ClassListContains(NoTapClass) || b.ClassListContains("tile") || b.ClassListContains("slot");
 
         static Settings CurrentSettings =>
             Services.TryGet<SaveService>(out var save) && save.Data != null ? save.Data.settings : null;

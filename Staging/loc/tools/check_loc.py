@@ -14,7 +14,14 @@ Paths default to Assets/_Project/UI and Assets/_Project/Scripts. Directories are
 import argparse, html, json, os, re, sys
 
 # Never translated: product name / logo parts, version label.
-IGNORE = {"Lumi", "Words", "Lumi Words"}
+IGNORE = {
+    "Lumi", "Words", "Lumi Words", "v1.0",
+    # Credits: font names, copyright notices (legal text stays as written) and credit-name placeholders
+    "Baloo 2", "Nunito", "Noto Sans Khmer", "[Name]", "[Studio name]",
+    "Copyright 2014 The Nunito Project Authors (github.com/googlefonts/nunito)",
+    "Copyright 2019 The Baloo 2 Project Authors (github.com/EkType/Baloo2)",
+    "Copyright 2022 The Noto Project Authors (github.com/notofonts/khmer)",
+}
 
 # UXML placeholder texts that the screen's C# always replaces (with Loc.T / Loc.F) before the player sees them.
 PLACEHOLDERS = {
@@ -23,6 +30,7 @@ PLACEHOLDERS = {
     "New free hints in 05:12:40", "Buy 1 hint for 60 sparks", "+25 sparks", "+300 sparks",
     "You are now a Moonwatcher", "Stargazer complete",
     "RANK 1 · STARGAZER", "Word 1 of 60", "60 words until you reach", "Play word 1", "v0.1.0",
+    "Claim 20 sparks", "Next gift in 14h 22m", "0 of 16 unlocked",
 }
 
 TEXT_ATTR = re.compile(r'\btext="([^"]*)"')

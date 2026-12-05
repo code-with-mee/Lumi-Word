@@ -38,6 +38,8 @@ namespace Lumi.UI
             _root = GetComponent<UIDocument>().rootVisualElement;
             new SafeArea(_root.Need<VisualElement>("safe"));
             ScreenTransition.PlayEnter(_root.Need<VisualElement>("root"));
+            DisplayPrefs.Apply(_root.Need<VisualElement>("root"));
+            AudioService.HookButtons(GetComponent<UIDocument>().rootVisualElement);
             ThemeService.Apply(_root.Need<VisualElement>("root"));
             LiveBackground.AttachTo(_root.Need<VisualElement>("root"));
             _toast = _root.Need<Label>("toast");

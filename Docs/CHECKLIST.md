@@ -177,14 +177,14 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 
 ## Phase 8 — Meta, settings & system screens
 
-- [ ] Settings [13]: all toggles persist and apply live (F-G1)
+- [x] Settings [13]: all toggles persist and apply live (F-G1)
 - [x] Daily gift [12]: 7-day ladder (sparks + bonus hints), clock-cheat guard, reset on miss (F-F1)
 - [x] Achievements list + progress [14] (F-F2)
 - [x] Personal stats tab [14] (replaces online leaderboard, D10) (F-F3)
 - [x] Rewards shop [11]: extra hints, hint bundles, background scenes for sparks (F-B9)
 - [ ] Local notifications: reminder + gift ready, opt-in (F-F4)
 - [ ] Share rank / word image (F-F5)
-- [ ] Credits [17] with licences (F-G3)
+- [x] Credits [17] with licences (F-G3)
 
 **Exit criteria:** all 17 mocked screens exist in game and are reachable.
 
@@ -195,10 +195,10 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 - [ ] Final Lumi character art + poses (idle, blink, happy, thinking, sad) (F-I4)
 - [ ] UI sprite set: tiles, slots, buttons, icons, panels (9-slice)
 - [ ] App icon & splash art
-- [ ] Music loop(s) with cross-fade (F-I1)
-- [ ] SFX set wired to events (F-I2)
-- [ ] Haptics (F-I3)
-- [ ] Motion pass: transitions, tile pop, shake, coin fly, star burst (F-I5)
+- [x] Music loop(s) with cross-fade (F-I1)
+- [x] SFX set wired to events (F-I2)
+- [x] Haptics (F-I3)
+- [x] Motion pass: transitions, tile pop, shake, coin fly, star burst (F-I5)
 - [ ] Audio mixer with Music / SFX groups bound to Settings
 
 **Exit criteria:** game feels finished with sound on/off, all animations consistent.
@@ -225,7 +225,7 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 - [ ] Move all UI strings to Localization tables (F-L1)
 - [ ] Translate UI to FR, ES & Khmer (F-L1)
 - [ ] Verify fonts render all accented letters and every Khmer cluster (F-L2)
-- [ ] Text-size option & reduced-motion setting (F-L3)
+- [x] Text-size option & reduced-motion setting (F-L3)
 - [ ] Safe-area test on notch, punch-hole, tablet (F-L4)
 - [ ] Touch targets ≥ 44 px everywhere (F-L3)
 

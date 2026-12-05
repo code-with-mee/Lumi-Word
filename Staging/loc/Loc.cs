@@ -122,6 +122,17 @@ namespace Lumi.UI
         /// <summary>Translated rank name (Ranks lives in Lumi.Gameplay, which cannot see Loc).</summary>
         public static string Rank(int rank) => T(Ranks.Name(rank));
 
+        /// <summary>Short translated countdown ("3d 4h", "5h 07m", "2m 09s", "8s", "now"); same rules as DailyGiftService.FormatCountdown.</summary>
+        public static string Countdown(TimeSpan t)
+        {
+            if (t <= TimeSpan.Zero) return T("now");
+            int h = (int)t.TotalHours;
+            if (h >= 24) return F("{0}d {1}h", h / 24, h % 24);
+            if (h > 0) return F("{0}h {1:00}m", h, t.Minutes);
+            if (t.Minutes > 0) return F("{0}m {1:00}s", t.Minutes, t.Seconds);
+            return F("{0}s", Math.Max(1, t.Seconds));
+        }
+
         /// <summary>
         /// Number formatting per language. Invariant digits and patterns with a custom group separator only,
         /// so every glyph exists in Nunito / Baloo 2 / Noto Sans Khmer (no narrow no-break space).

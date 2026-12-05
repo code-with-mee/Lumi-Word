@@ -29,6 +29,7 @@ namespace Lumi.UI
             EnsureBooted();
             ThemeService.Apply(lumiRoot);
             LiveBackground.AttachTo(lumiRoot);
+            DisplayPrefs.Apply(lumiRoot);
             var fill = root.Q("splash-fill");
             var status = root.Q<UnityEngine.UIElements.Label>("splash-status");
             var retry = root.Q<UnityEngine.UIElements.Button>("splash-retry");
@@ -76,6 +77,7 @@ namespace Lumi.UI
             stats.Attach();                          // listens to the EventBus for the whole session
             Services.Register(stats);
             Services.Register(new Lumi.Gameplay.AchievementService(save, cfg.wordsPerRank));
+            AudioService.Ensure();
             LiveBackground.SceneFilter = ShopScenes.IsUnlocked;      // Rewards shop: locked scenes are skipped
         }
 

@@ -827,6 +827,1050 @@
    "fr": "Son : non",
    "es": "Sonido: no",
    "km": "សំឡេង៖ បិទ"
+  },
+  {
+   "en": "DAY {0}",
+   "fr": "JOUR {0}",
+   "es": "DÍA {0}",
+   "km": "ថ្ងៃទី {0}"
+  },
+  {
+   "en": "Sparks",
+   "fr": "Étincelles",
+   "es": "Chispas",
+   "km": "ផ្កាភ្លើង"
+  },
+  {
+   "en": "Sparks + hint",
+   "fr": "Étincelles + indice",
+   "es": "Chispas + ayuda",
+   "km": "ផ្កាភ្លើង + ជំនួយ"
+  },
+  {
+   "en": "Sparks + hints",
+   "fr": "Étincelles + indices",
+   "es": "Chispas + ayudas",
+   "km": "ផ្កាភ្លើង + ជំនួយច្រើន"
+  },
+  {
+   "en": "Claimed",
+   "fr": "Récupéré",
+   "es": "Recogido",
+   "km": "បានទទួល"
+  },
+  {
+   "en": "Today",
+   "fr": "Aujourd'hui",
+   "es": "Hoy",
+   "km": "ថ្ងៃនេះ"
+  },
+  {
+   "en": "Tomorrow",
+   "fr": "Demain",
+   "es": "Mañana",
+   "km": "ថ្ងៃស្អែក"
+  },
+  {
+   "en": "Come back tomorrow",
+   "fr": "Reviens demain",
+   "es": "Vuelve mañana",
+   "km": "ត្រឡប់មកវិញថ្ងៃស្អែក"
+  },
+  {
+   "en": "Your device clock looks earlier than your last gift. The next gift unlocks when the date catches up.",
+   "fr": "L'horloge de ton appareil semble en retard sur ton dernier cadeau. Le prochain se débloquera quand la date l'aura rattrapé.",
+   "es": "El reloj de tu dispositivo parece anterior a tu último regalo. El siguiente se desbloqueará cuando la fecha lo alcance.",
+   "km": "នាឡិកាឧបករណ៍របស់អ្នក ហាក់ដូចជាថយក្រោយជាងកាដូចុងក្រោយ។ កាដូបន្ទាប់នឹងបើក នៅពេលកាលបរិច្ឆេទតាមទាន់។"
+  },
+  {
+   "en": "Come back every day. Day 7 is the big one.",
+   "fr": "Reviens chaque jour. Le jour 7 est le gros lot.",
+   "es": "Vuelve cada día. El día 7 es el gran premio.",
+   "km": "ត្រឡប់មកវិញរាល់ថ្ងៃ។ ថ្ងៃទី 7 មានរង្វាន់ធំ។"
+  },
+  {
+   "en": "Come back every day. Day 7 is the big one. Missing a day starts again at day 1.",
+   "fr": "Reviens chaque jour. Le jour 7 est le gros lot. Un jour manqué et tout recommence au jour 1.",
+   "es": "Vuelve cada día. El día 7 es el gran premio. Si faltas un día, vuelves al día 1.",
+   "km": "ត្រឡប់មកវិញរាល់ថ្ងៃ។ ថ្ងៃទី 7 មានរង្វាន់ធំ។ បើខកខានមួយថ្ងៃ នឹងចាប់ផ្ដើមពីថ្ងៃទី 1 ឡើងវិញ។"
+  },
+  {
+   "en": "Claim {0} sparks",
+   "fr": "Récupérer {0} étincelles",
+   "es": "Recoger {0} chispas",
+   "km": "ទទួលផ្កាភ្លើង {0}"
+  },
+  {
+   "en": "Claim {0} sparks + 1 hint",
+   "fr": "Récupérer {0} étincelles + 1 indice",
+   "es": "Recoger {0} chispas + 1 ayuda",
+   "km": "ទទួលផ្កាភ្លើង {0} + ជំនួយ 1"
+  },
+  {
+   "en": "Claim {0} sparks + {1} hints",
+   "fr": "Récupérer {0} étincelles + {1} indices",
+   "es": "Recoger {0} chispas + {1} ayudas",
+   "km": "ទទួលផ្កាភ្លើង {0} + ជំនួយ {1}"
+  },
+  {
+   "en": "Your gift is ready!",
+   "fr": "Ton cadeau est prêt !",
+   "es": "¡Tu regalo está listo!",
+   "km": "កាដូរបស់អ្នករួចរាល់ហើយ!"
+  },
+  {
+   "en": "Next gift in {0}",
+   "fr": "Prochain cadeau dans {0}",
+   "es": "Próximo regalo en {0}",
+   "km": "កាដូបន្ទាប់ក្នុងរយៈពេល {0}"
+  },
+  {
+   "en": "+{0} sparks",
+   "fr": "+{0} étincelles",
+   "es": "+{0} chispas",
+   "km": "+{0} ផ្កាភ្លើង"
+  },
+  {
+   "en": "+{0} sparks  +1 hint",
+   "fr": "+{0} étincelles  +1 indice",
+   "es": "+{0} chispas  +1 ayuda",
+   "km": "+{0} ផ្កាភ្លើង  +1 ជំនួយ"
+  },
+  {
+   "en": "+{0} sparks  +{1} hints",
+   "fr": "+{0} étincelles  +{1} indices",
+   "es": "+{0} chispas  +{1} ayudas",
+   "km": "+{0} ផ្កាភ្លើង  +{1} ជំនួយ"
+  },
+  {
+   "en": "now",
+   "fr": "maintenant",
+   "es": "ahora",
+   "km": "ឥឡូវនេះ"
+  },
+  {
+   "en": "{0}d {1}h",
+   "fr": "{0} j {1} h",
+   "es": "{0} d {1} h",
+   "km": "{0}ថ្ងៃ {1}ម៉ោង"
+  },
+  {
+   "en": "{0}h {1:00}m",
+   "fr": "{0} h {1:00}",
+   "es": "{0} h {1:00} min",
+   "km": "{0}ម៉ោង {1:00}នាទី"
+  },
+  {
+   "en": "{0}m {1:00}s",
+   "fr": "{0} min {1:00} s",
+   "es": "{0} min {1:00} s",
+   "km": "{0}នាទី {1:00}វិនាទី"
+  },
+  {
+   "en": "{0}s",
+   "fr": "{0} s",
+   "es": "{0} s",
+   "km": "{0}វិនាទី"
+  },
+  {
+   "en": "BACKGROUND SCENES",
+   "fr": "SCÈNES DE FOND",
+   "es": "ESCENAS DE FONDO",
+   "km": "ទេសភាពផ្ទៃខាងក្រោយ"
+  },
+  {
+   "en": "EXTRA HINTS",
+   "fr": "INDICES EN PLUS",
+   "es": "AYUDAS EXTRA",
+   "km": "ជំនួយបន្ថែម"
+  },
+  {
+   "en": "Earn sparks by solving words, keeping your streak, ranking up and opening your daily gift.",
+   "fr": "Gagne des étincelles en résolvant des mots, en gardant ta série, en montant de rang et en ouvrant ton cadeau du jour.",
+   "es": "Gana chispas resolviendo palabras, manteniendo tu racha, subiendo de rango y abriendo tu regalo diario.",
+   "km": "ទទួលបានផ្កាភ្លើង ដោយដោះស្រាយពាក្យ ឆ្លើយត្រូវជាប់ៗគ្នា ឡើងកម្រិត និងបើកកាដូប្រចាំថ្ងៃ។"
+  },
+  {
+   "en": "Unlocked scenes join the live background. A different one appears on every screen.",
+   "fr": "Les scènes débloquées rejoignent le fond animé. Une scène différente apparaît sur chaque écran.",
+   "es": "Las escenas desbloqueadas se suman al fondo animado. En cada pantalla aparece una distinta.",
+   "km": "ទេសភាពដែលបានដោះសោ នឹងបង្ហាញក្នុងផ្ទៃខាងក្រោយមានចលនា។ អេក្រង់នីមួយៗបង្ហាញទេសភាពខុសៗគ្នា។"
+  },
+  {
+   "en": "Used after your free daily hints. They never expire.",
+   "fr": "Utilisés après tes indices gratuits du jour. Ils n'expirent jamais.",
+   "es": "Se usan después de tus ayudas gratis diarias. Nunca caducan.",
+   "km": "ប្រើបន្ទាប់ពីជំនួយឥតគិតថ្លៃប្រចាំថ្ងៃ។ វាមិនផុតកំណត់ទេ។"
+  },
+  {
+   "en": "You have 1 extra hint. It is used after your free daily hints and never expires.",
+   "fr": "Tu as 1 indice en plus. Il sert après tes indices gratuits du jour et n'expire jamais.",
+   "es": "Tienes 1 ayuda extra. Se usa después de tus ayudas gratis diarias y nunca caduca.",
+   "km": "អ្នកមានជំនួយបន្ថែម 1។ វាត្រូវប្រើបន្ទាប់ពីជំនួយឥតគិតថ្លៃប្រចាំថ្ងៃ ហើយមិនផុតកំណត់ទេ។"
+  },
+  {
+   "en": "You have {0} extra hints. They are used after your free daily hints and never expire.",
+   "fr": "Tu as {0} indices en plus. Ils servent après tes indices gratuits du jour et n'expirent jamais.",
+   "es": "Tienes {0} ayudas extra. Se usan después de tus ayudas gratis diarias y nunca caducan.",
+   "km": "អ្នកមានជំនួយបន្ថែម {0}។ វាត្រូវប្រើបន្ទាប់ពីជំនួយឥតគិតថ្លៃប្រចាំថ្ងៃ ហើយមិនផុតកំណត់ទេ។"
+  },
+  {
+   "en": "Owned",
+   "fr": "Débloqué",
+   "es": "Desbloqueado",
+   "km": "មានហើយ"
+  },
+  {
+   "en": "{0} · tap to preview",
+   "fr": "{0} · touche pour voir",
+   "es": "{0} · toca para ver",
+   "km": "{0} · ប៉ះដើម្បីមើល"
+  },
+  {
+   "en": "Earn {0:N0} more",
+   "fr": "Encore {0:N0} à gagner",
+   "es": "Faltan {0:N0}",
+   "km": "ត្រូវការ {0:N0} ទៀត"
+  },
+  {
+   "en": "Earn {0:N0} more sparks by solving words",
+   "fr": "Gagne encore {0:N0} étincelles en résolvant des mots",
+   "es": "Gana {0:N0} chispas más resolviendo palabras",
+   "km": "ដោះស្រាយពាក្យ ដើម្បីទទួលបានផ្កាភ្លើង {0:N0} ទៀត"
+  },
+  {
+   "en": "1 extra hint added",
+   "fr": "1 indice en plus ajouté",
+   "es": "1 ayuda extra añadida",
+   "km": "បានបន្ថែមជំនួយ 1"
+  },
+  {
+   "en": "{0} extra hints added",
+   "fr": "{0} indices en plus ajoutés",
+   "es": "{0} ayudas extra añadidas",
+   "km": "បានបន្ថែមជំនួយ {0}"
+  },
+  {
+   "en": "{0} unlocked!",
+   "fr": "{0} débloqué !",
+   "es": "¡{0} desbloqueado!",
+   "km": "បានដោះសោ {0}!"
+  },
+  {
+   "en": "Unlock {0} for {1:N0} sparks",
+   "fr": "Débloquer {0} pour {1:N0} étincelles",
+   "es": "Desbloquear {0} por {1:N0} chispas",
+   "km": "ដោះសោ {0} ដោយផ្កាភ្លើង {1:N0}"
+  },
+  {
+   "en": "Live background is off in Settings",
+   "fr": "Le fond animé est désactivé dans les paramètres",
+   "es": "El fondo animado está desactivado en Ajustes",
+   "km": "ផ្ទៃខាងក្រោយមានចលនា ត្រូវបានបិទក្នុងការកំណត់"
+  },
+  {
+   "en": "1 extra hint",
+   "fr": "1 indice en plus",
+   "es": "1 ayuda extra",
+   "km": "ជំនួយបន្ថែម 1"
+  },
+  {
+   "en": "5 extra hints",
+   "fr": "5 indices en plus",
+   "es": "5 ayudas extra",
+   "km": "ជំនួយបន្ថែម 5"
+  },
+  {
+   "en": "10 extra hints",
+   "fr": "10 indices en plus",
+   "es": "10 ayudas extra",
+   "km": "ជំនួយបន្ថែម 10"
+  },
+  {
+   "en": "Use it any time",
+   "fr": "Quand tu veux",
+   "es": "Úsala cuando quieras",
+   "km": "ប្រើបានគ្រប់ពេល"
+  },
+  {
+   "en": "Save 10%",
+   "fr": "10 % d'économie",
+   "es": "Ahorra un 10%",
+   "km": "សន្សំ 10%"
+  },
+  {
+   "en": "Best value · save 17%",
+   "fr": "Meilleure offre · 17 % d'économie",
+   "es": "La mejor opción · ahorra un 17%",
+   "km": "តម្លៃល្អបំផុត · សន្សំ 17%"
+  },
+  {
+   "en": "Twinkle",
+   "fr": "Scintillement",
+   "es": "Destellos",
+   "km": "ភ្លឺភ្លែតៗ"
+  },
+  {
+   "en": "Soft stars that glow and fade",
+   "fr": "Des étoiles douces qui brillent et s'effacent",
+   "es": "Estrellas suaves que brillan y se apagan",
+   "km": "ផ្កាយទន់ៗ ដែលភ្លឺ ហើយរសាត់បាត់"
+  },
+  {
+   "en": "Drift",
+   "fr": "Dérive",
+   "es": "Deriva",
+   "km": "អណ្ដែត"
+  },
+  {
+   "en": "Slow lights floating upward",
+   "fr": "Des lumières qui montent lentement",
+   "es": "Luces lentas que flotan hacia arriba",
+   "km": "ពន្លឺអណ្ដែតឡើងលើយឺតៗ"
+  },
+  {
+   "en": "Ribbons of northern light",
+   "fr": "Rubans de lumière boréale",
+   "es": "Cintas de luz boreal",
+   "km": "ខ្សែពន្លឺប៉ូលខាងជើង"
+  },
+  {
+   "en": "Comets",
+   "fr": "Comètes",
+   "es": "Cometas",
+   "km": "ផ្កាយដុះកន្ទុយ"
+  },
+  {
+   "en": "Shooting stars across the sky",
+   "fr": "Des étoiles filantes dans le ciel",
+   "es": "Estrellas fugaces cruzando el cielo",
+   "km": "ផ្កាយធ្លាក់ឆ្លងកាត់មេឃ"
+  },
+  {
+   "en": "Letters",
+   "fr": "Lettres",
+   "es": "Letras",
+   "km": "អក្សរ"
+  },
+  {
+   "en": "Letters drifting like snowflakes",
+   "fr": "Des lettres qui volent comme des flocons",
+   "es": "Letras que caen como copos de nieve",
+   "km": "អក្សររសាត់ដូចផ្កាព្រិល"
+  },
+  {
+   "en": "Achievements",
+   "fr": "Succès",
+   "es": "Logros",
+   "km": "សមិទ្ធផល"
+  },
+  {
+   "en": "My stats",
+   "fr": "Mes stats",
+   "es": "Mis estadísticas",
+   "km": "ស្ថិតិរបស់ខ្ញុំ"
+  },
+  {
+   "en": "No trophies yet",
+   "fr": "Pas encore de trophée",
+   "es": "Aún no hay trofeos",
+   "km": "មិនទាន់មានពានរង្វាន់នៅឡើយ"
+  },
+  {
+   "en": "PROGRESS BY LANGUAGE",
+   "fr": "PROGRESSION PAR LANGUE",
+   "es": "PROGRESO POR IDIOMA",
+   "km": "វឌ្ឍនភាពតាមភាសា"
+  },
+  {
+   "en": "Play now",
+   "fr": "Jouer",
+   "es": "Jugar ahora",
+   "km": "លេងឥឡូវនេះ"
+  },
+  {
+   "en": "Solve your first word to light up First Light. Every trophy below pays out sparks.",
+   "fr": "Résous ton premier mot pour allumer Première lueur. Chaque trophée ci-dessous rapporte des étincelles.",
+   "es": "Resuelve tu primera palabra para encender Primera luz. Cada trofeo de abajo da chispas.",
+   "km": "ដោះស្រាយពាក្យដំបូងរបស់អ្នក ដើម្បីបំភ្លឺ «ពន្លឺដំបូង»។ ពានរង្វាន់នីមួយៗខាងក្រោម ផ្ដល់ផ្កាភ្លើង។"
+  },
+  {
+   "en": "{0} of {1} unlocked",
+   "fr": "{0} sur {1} débloqués",
+   "es": "{0} de {1} desbloqueados",
+   "km": "បានដោះសោ {0}/{1}"
+  },
+  {
+   "en": "{0} of {1} unlocked · {2} to claim",
+   "fr": "{0} sur {1} débloqués · {2} à récupérer",
+   "es": "{0} de {1} desbloqueados · {2} por recoger",
+   "km": "បានដោះសោ {0}/{1} · {2} រង់ចាំទទួល"
+  },
+  {
+   "en": "Your personal records",
+   "fr": "Tes records personnels",
+   "es": "Tus récords personales",
+   "km": "កំណត់ត្រាផ្ទាល់ខ្លួនរបស់អ្នក"
+  },
+  {
+   "en": "Claim",
+   "fr": "Récupérer",
+   "es": "Recoger",
+   "km": "ទទួល"
+  },
+  {
+   "en": "DONE",
+   "fr": "FAIT",
+   "es": "HECHO",
+   "km": "រួចរាល់"
+  },
+  {
+   "en": "+{0} sparks · {1}",
+   "fr": "+{0} étincelles · {1}",
+   "es": "+{0} chispas · {1}",
+   "km": "+{0} ផ្កាភ្លើង · {1}"
+  },
+  {
+   "en": "Words solved",
+   "fr": "Mots résolus",
+   "es": "Palabras resueltas",
+   "km": "ពាក្យដែលបានដោះស្រាយ"
+  },
+  {
+   "en": "1 without hints",
+   "fr": "1 sans indice",
+   "es": "1 sin ayudas",
+   "km": "1 ដោយគ្មានជំនួយ"
+  },
+  {
+   "en": "{0} without hints",
+   "fr": "{0} sans indice",
+   "es": "{0} sin ayudas",
+   "km": "{0} ដោយគ្មានជំនួយ"
+  },
+  {
+   "en": "Best streak",
+   "fr": "Meilleure série",
+   "es": "Mejor racha",
+   "km": "ជាប់គ្នាល្អបំផុត"
+  },
+  {
+   "en": "in a row, no hints",
+   "fr": "d'affilée, sans indice",
+   "es": "seguidas, sin ayudas",
+   "km": "ជាប់គ្នា គ្មានជំនួយ"
+  },
+  {
+   "en": "Days played",
+   "fr": "Jours joués",
+   "es": "Días jugados",
+   "km": "ថ្ងៃដែលបានលេង"
+  },
+  {
+   "en": "1 day under the stars",
+   "fr": "1 jour sous les étoiles",
+   "es": "1 día bajo las estrellas",
+   "km": "1 ថ្ងៃក្រោមពន្លឺផ្កាយ"
+  },
+  {
+   "en": "under the stars",
+   "fr": "sous les étoiles",
+   "es": "bajo las estrellas",
+   "km": "ក្រោមពន្លឺផ្កាយ"
+  },
+  {
+   "en": "Day streak",
+   "fr": "Jours d'affilée",
+   "es": "Racha de días",
+   "km": "ថ្ងៃជាប់គ្នា"
+  },
+  {
+   "en": "best {0} in a row",
+   "fr": "record : {0} d'affilée",
+   "es": "récord: {0} seguidos",
+   "km": "ល្អបំផុត {0} ជាប់គ្នា"
+  },
+  {
+   "en": "Hints used",
+   "fr": "Indices utilisés",
+   "es": "Ayudas usadas",
+   "km": "ជំនួយដែលបានប្រើ"
+  },
+  {
+   "en": "{0} reveal · {1} clear · {2} solve",
+   "fr": "{0} révéler · {1} retirer · {2} résoudre",
+   "es": "{0} revelar · {1} quitar · {2} resolver",
+   "km": "{0} បង្ហាញ · {1} សម្អាត · {2} ដោះស្រាយ"
+  },
+  {
+   "en": "Ranks completed",
+   "fr": "Rangs terminés",
+   "es": "Rangos completados",
+   "km": "កម្រិតដែលបានបញ្ចប់"
+  },
+  {
+   "en": "best: {0}",
+   "fr": "meilleur : {0}",
+   "es": "mejor: {0}",
+   "km": "ល្អបំផុត៖ {0}"
+  },
+  {
+   "en": "first rank ahead",
+   "fr": "premier rang en vue",
+   "es": "primer rango a la vista",
+   "km": "កម្រិតដំបូងនៅខាងមុខ"
+  },
+  {
+   "en": "of {0} unlocked",
+   "fr": "sur {0} débloqués",
+   "es": "de {0} desbloqueados",
+   "km": "ក្នុងចំណោម {0} បានដោះសោ"
+  },
+  {
+   "en": "Wrong guesses",
+   "fr": "Erreurs",
+   "es": "Fallos",
+   "km": "ការទាយខុស"
+  },
+  {
+   "en": "every miss is a lesson",
+   "fr": "chaque erreur fait grandir",
+   "es": "cada fallo enseña algo",
+   "km": "កំហុសនីមួយៗ គឺជាមេរៀន"
+  },
+  {
+   "en": "This word pack is on its way",
+   "fr": "Ce pack de mots arrive bientôt",
+   "es": "Este paquete de palabras está en camino",
+   "km": "កញ្ចប់ពាក្យនេះកំពុងមកដល់"
+  },
+  {
+   "en": "Every star lit!",
+   "fr": "Toutes les étoiles brillent !",
+   "es": "¡Todas las estrellas encendidas!",
+   "km": "ផ្កាយទាំងអស់ភ្លឺហើយ!"
+  },
+  {
+   "en": "Rank {0} · {1}",
+   "fr": "Rang {0} · {1}",
+   "es": "Rango {0} · {1}",
+   "km": "កម្រិត {0} · {1}"
+  },
+  {
+   "en": "Rank {0} · {1} · playing now",
+   "fr": "Rang {0} · {1} · en cours",
+   "es": "Rango {0} · {1} · jugando ahora",
+   "km": "កម្រិត {0} · {1} · កំពុងលេង"
+  },
+  {
+   "en": "First Light",
+   "fr": "Première lueur",
+   "es": "Primera luz",
+   "km": "ពន្លឺដំបូង"
+  },
+  {
+   "en": "Solve your first word",
+   "fr": "Résous ton premier mot",
+   "es": "Resuelve tu primera palabra",
+   "km": "ដោះស្រាយពាក្យដំបូងរបស់អ្នក"
+  },
+  {
+   "en": "Night Owl",
+   "fr": "Oiseau de nuit",
+   "es": "Ave nocturna",
+   "km": "សត្វទីទុយពេលយប់"
+  },
+  {
+   "en": "Solve 10 words",
+   "fr": "Résous 10 mots",
+   "es": "Resuelve 10 palabras",
+   "km": "ដោះស្រាយពាក្យ 10"
+  },
+  {
+   "en": "Stardust Collector",
+   "fr": "Collectionneur de poussière d'étoiles",
+   "es": "Coleccionista de polvo estelar",
+   "km": "អ្នកប្រមូលធូលីផ្កាយ"
+  },
+  {
+   "en": "Solve 50 words",
+   "fr": "Résous 50 mots",
+   "es": "Resuelve 50 palabras",
+   "km": "ដោះស្រាយពាក្យ 50"
+  },
+  {
+   "en": "Galaxy Brain",
+   "fr": "Cerveau galactique",
+   "es": "Cerebro galáctico",
+   "km": "ខួរក្បាលកាឡាក់ស៊ី"
+  },
+  {
+   "en": "Solve 200 words",
+   "fr": "Résous 200 mots",
+   "es": "Resuelve 200 palabras",
+   "km": "ដោះស្រាយពាក្យ 200"
+  },
+  {
+   "en": "Clear Skies",
+   "fr": "Ciel dégagé",
+   "es": "Cielo despejado",
+   "km": "មេឃស្រឡះ"
+  },
+  {
+   "en": "Solve 10 words without any hints",
+   "fr": "Résous 10 mots sans aucun indice",
+   "es": "Resuelve 10 palabras sin ninguna ayuda",
+   "km": "ដោះស្រាយពាក្យ 10 ដោយគ្មានជំនួយសោះ"
+  },
+  {
+   "en": "On a Roll",
+   "fr": "Sur une lancée",
+   "es": "En racha",
+   "km": "កំពុងឡើងដៃ"
+  },
+  {
+   "en": "Solve 3 words in a row without hints",
+   "fr": "Résous 3 mots d'affilée sans indice",
+   "es": "Resuelve 3 palabras seguidas sin ayudas",
+   "km": "ដោះស្រាយពាក្យ 3 ជាប់គ្នា ដោយគ្មានជំនួយ"
+  },
+  {
+   "en": "Shooting Star",
+   "fr": "Étoile filante",
+   "es": "Estrella fugaz",
+   "km": "ផ្កាយធ្លាក់"
+  },
+  {
+   "en": "Solve 5 words in a row without hints",
+   "fr": "Résous 5 mots d'affilée sans indice",
+   "es": "Resuelve 5 palabras seguidas sin ayudas",
+   "km": "ដោះស្រាយពាក្យ 5 ជាប់គ្នា ដោយគ្មានជំនួយ"
+  },
+  {
+   "en": "Supernova",
+   "fr": "Supernova",
+   "es": "Supernova",
+   "km": "ស៊ុបពែណូវ៉ា"
+  },
+  {
+   "en": "Solve 10 words in a row without hints",
+   "fr": "Résous 10 mots d'affilée sans indice",
+   "es": "Resuelve 10 palabras seguidas sin ayudas",
+   "km": "ដោះស្រាយពាក្យ 10 ជាប់គ្នា ដោយគ្មានជំនួយ"
+  },
+  {
+   "en": "Guiding Lights",
+   "fr": "Lumières guides",
+   "es": "Luces guía",
+   "km": "ពន្លឺនាំផ្លូវ"
+  },
+  {
+   "en": "Use each kind of hint once",
+   "fr": "Utilise chaque type d'indice une fois",
+   "es": "Usa cada tipo de ayuda una vez",
+   "km": "ប្រើជំនួយគ្រប់ប្រភេទម្ដង"
+  },
+  {
+   "en": "First Constellation",
+   "fr": "Première constellation",
+   "es": "Primera constelación",
+   "km": "ក្រុមផ្កាយដំបូង"
+  },
+  {
+   "en": "Complete rank 1",
+   "fr": "Termine le rang 1",
+   "es": "Completa el rango 1",
+   "km": "បញ្ចប់កម្រិត 1"
+  },
+  {
+   "en": "Halfway to the Heavens",
+   "fr": "À mi-chemin des cieux",
+   "es": "A medio camino del cielo",
+   "km": "ពាក់កណ្ដាលផ្លូវទៅឋានសួគ៌"
+  },
+  {
+   "en": "Complete rank 4",
+   "fr": "Termine le rang 4",
+   "es": "Completa el rango 4",
+   "km": "បញ្ចប់កម្រិត 4"
+  },
+  {
+   "en": "Legend of the Sky",
+   "fr": "Légende du ciel",
+   "es": "Leyenda del cielo",
+   "km": "វីរជនលើមេឃ"
+  },
+  {
+   "en": "Complete all 8 ranks",
+   "fr": "Termine les 8 rangs",
+   "es": "Completa los 8 rangos",
+   "km": "បញ្ចប់កម្រិតទាំង 8"
+  },
+  {
+   "en": "Rising Moon",
+   "fr": "Lune montante",
+   "es": "Luna creciente",
+   "km": "ព្រះចន្ទរះ"
+  },
+  {
+   "en": "Play 3 days in a row",
+   "fr": "Joue 3 jours d'affilée",
+   "es": "Juega 3 días seguidos",
+   "km": "លេង 3 ថ្ងៃជាប់គ្នា"
+  },
+  {
+   "en": "Seven Sisters",
+   "fr": "Les Pléiades",
+   "es": "Las Pléyades",
+   "km": "ផ្កាយកូនមាន់"
+  },
+  {
+   "en": "Play 7 days in a row",
+   "fr": "Joue 7 jours d'affilée",
+   "es": "Juega 7 días seguidos",
+   "km": "លេង 7 ថ្ងៃជាប់គ្នា"
+  },
+  {
+   "en": "Steady Orbit",
+   "fr": "Orbite stable",
+   "es": "Órbita estable",
+   "km": "គន្លងមានស្ថិរភាព"
+  },
+  {
+   "en": "Play on 14 different days",
+   "fr": "Joue 14 jours différents",
+   "es": "Juega 14 días distintos",
+   "km": "លេងក្នុង 14 ថ្ងៃផ្សេងៗគ្នា"
+  },
+  {
+   "en": "Star Traveller",
+   "fr": "Voyageur des étoiles",
+   "es": "Viajero estelar",
+   "km": "អ្នកធ្វើដំណើរតាមផ្កាយ"
+  },
+  {
+   "en": "Solve a word in every language",
+   "fr": "Résous un mot dans chaque langue",
+   "es": "Resuelve una palabra en cada idioma",
+   "km": "ដោះស្រាយពាក្យមួយក្នុងគ្រប់ភាសា"
+  },
+  {
+   "en": "ABOUT",
+   "fr": "À PROPOS",
+   "es": "ACERCA DE",
+   "km": "អំពី"
+  },
+  {
+   "en": "Music",
+   "fr": "Musique",
+   "es": "Música",
+   "km": "តន្ត្រី"
+  },
+  {
+   "en": "Calm background music",
+   "fr": "Musique de fond apaisante",
+   "es": "Música de fondo tranquila",
+   "km": "តន្ត្រីផ្ទៃខាងក្រោយស្ងប់ស្ងាត់"
+  },
+  {
+   "en": "Sound effects",
+   "fr": "Effets sonores",
+   "es": "Efectos de sonido",
+   "km": "បែបផែនសំឡេង"
+  },
+  {
+   "en": "Taps, tiles and celebrations",
+   "fr": "Touches, tuiles et célébrations",
+   "es": "Toques, fichas y celebraciones",
+   "km": "ការប៉ះ ប្លុក និងការអបអរ"
+  },
+  {
+   "en": "Vibration",
+   "fr": "Vibrations",
+   "es": "Vibración",
+   "km": "ការញ័រ"
+  },
+  {
+   "en": "Gentle buzz on right and wrong answers",
+   "fr": "Légère vibration aux bonnes et mauvaises réponses",
+   "es": "Vibración suave en aciertos y fallos",
+   "km": "ញ័រស្រាលៗពេលឆ្លើយត្រូវ និងខុស"
+  },
+  {
+   "en": "Daily reminder",
+   "fr": "Rappel quotidien",
+   "es": "Recordatorio diario",
+   "km": "ការរំលឹកប្រចាំថ្ងៃ"
+  },
+  {
+   "en": "A gentle nudge once a day",
+   "fr": "Un petit rappel par jour",
+   "es": "Un suave recordatorio al día",
+   "km": "ការរំលឹកស្រាលៗម្ដងក្នុងមួយថ្ងៃ"
+  },
+  {
+   "en": "Daily reminder on",
+   "fr": "Rappel quotidien activé",
+   "es": "Recordatorio diario activado",
+   "km": "ការរំលឹកប្រចាំថ្ងៃ៖ បើក"
+  },
+  {
+   "en": "Daily reminder off",
+   "fr": "Rappel quotidien désactivé",
+   "es": "Recordatorio diario desactivado",
+   "km": "ការរំលឹកប្រចាំថ្ងៃ៖ បិទ"
+  },
+  {
+   "en": "Softly moving sky behind every screen",
+   "fr": "Un ciel qui bouge doucement derrière chaque écran",
+   "es": "Un cielo en suave movimiento tras cada pantalla",
+   "km": "មេឃរំកិលថ្នមៗ នៅពីក្រោយគ្រប់អេក្រង់"
+  },
+  {
+   "en": "Reduced motion",
+   "fr": "Animations réduites",
+   "es": "Movimiento reducido",
+   "km": "កាត់បន្ថយចលនា"
+  },
+  {
+   "en": "Fewer slides and bounces",
+   "fr": "Moins de glissements et de rebonds",
+   "es": "Menos deslizamientos y rebotes",
+   "km": "កាត់បន្ថយចលនារំកិល និងលោត"
+  },
+  {
+   "en": "Text size",
+   "fr": "Taille du texte",
+   "es": "Tamaño del texto",
+   "km": "ទំហំអក្សរ"
+  },
+  {
+   "en": "Text size: {0}",
+   "fr": "Taille du texte : {0}",
+   "es": "Tamaño del texto: {0}",
+   "km": "ទំហំអក្សរ៖ {0}"
+  },
+  {
+   "en": "Small",
+   "fr": "Petit",
+   "es": "Pequeño",
+   "km": "តូច"
+  },
+  {
+   "en": "Normal",
+   "fr": "Normal",
+   "es": "Normal",
+   "km": "ធម្មតា"
+  },
+  {
+   "en": "Large",
+   "fr": "Grand",
+   "es": "Grande",
+   "km": "ធំ"
+  },
+  {
+   "en": "How to play",
+   "fr": "Comment jouer",
+   "es": "Cómo jugar",
+   "km": "របៀបលេង"
+  },
+  {
+   "en": "Replay the tutorial",
+   "fr": "Revoir le tutoriel",
+   "es": "Repetir el tutorial",
+   "km": "មើលការណែនាំម្ដងទៀត"
+  },
+  {
+   "en": "The tutorial will show on your next word",
+   "fr": "Le tutoriel s'affichera au prochain mot",
+   "es": "El tutorial aparecerá en tu próxima palabra",
+   "km": "ការណែនាំនឹងបង្ហាញនៅពាក្យបន្ទាប់របស់អ្នក"
+  },
+  {
+   "en": "Credits",
+   "fr": "Crédits",
+   "es": "Créditos",
+   "km": "អ្នករួមចំណែក"
+  },
+  {
+   "en": "Privacy policy",
+   "fr": "Confidentialité",
+   "es": "Privacidad",
+   "km": "គោលការណ៍ឯកជនភាព"
+  },
+  {
+   "en": "No data collected",
+   "fr": "Aucune donnée collectée",
+   "es": "No se recopilan datos",
+   "km": "មិនប្រមូលទិន្នន័យទេ"
+  },
+  {
+   "en": "Version",
+   "fr": "Version",
+   "es": "Versión",
+   "km": "កំណែ"
+  },
+  {
+   "en": "Lumi Words · free, offline, no ads",
+   "fr": "Lumi Words · gratuit, hors ligne, sans pub",
+   "es": "Lumi Words · gratis, sin conexión, sin anuncios",
+   "km": "Lumi Words · ឥតគិតថ្លៃ ក្រៅបណ្ដាញ គ្មានពាណិជ្ជកម្ម"
+  },
+  {
+   "en": "MADE BY",
+   "fr": "CRÉÉ PAR",
+   "es": "CREADO POR",
+   "km": "បង្កើតដោយ"
+  },
+  {
+   "en": "Game design",
+   "fr": "Conception du jeu",
+   "es": "Diseño del juego",
+   "km": "ការរចនាហ្គេម"
+  },
+  {
+   "en": "Programming",
+   "fr": "Programmation",
+   "es": "Programación",
+   "km": "ការសរសេរកម្មវិធី"
+  },
+  {
+   "en": "Art & animation",
+   "fr": "Graphismes et animation",
+   "es": "Arte y animación",
+   "km": "សិល្បៈ និងចលនា"
+  },
+  {
+   "en": "Sound & music",
+   "fr": "Son et musique",
+   "es": "Sonido y música",
+   "km": "សំឡេង និងតន្ត្រី"
+  },
+  {
+   "en": "Words & clues",
+   "fr": "Mots et définitions",
+   "es": "Palabras y pistas",
+   "km": "ពាក្យ និងតម្រុយ"
+  },
+  {
+   "en": "Sounds and music are generated by the game itself.",
+   "fr": "Les sons et la musique sont créés par le jeu lui-même.",
+   "es": "Los sonidos y la música los genera el propio juego.",
+   "km": "សំឡេង និងតន្ត្រី ត្រូវបានបង្កើតដោយហ្គេមផ្ទាល់។"
+  },
+  {
+   "en": "WORDS",
+   "fr": "MOTS",
+   "es": "PALABRAS",
+   "km": "ពាក្យ"
+  },
+  {
+   "en": "Word lists and clues in English, French, Spanish and Khmer were written for Lumi Words.",
+   "fr": "Les listes de mots et les définitions en anglais, français, espagnol et khmer ont été écrites pour Lumi Words.",
+   "es": "Las listas de palabras y pistas en inglés, francés, español y jemer se escribieron para Lumi Words.",
+   "km": "បញ្ជីពាក្យ និងតម្រុយជាភាសាអង់គ្លេស បារាំង អេស្ប៉ាញ និងខ្មែរ ត្រូវបានសរសេរសម្រាប់ Lumi Words។"
+  },
+  {
+   "en": "FONTS",
+   "fr": "POLICES",
+   "es": "FUENTES",
+   "km": "ពុម្ពអក្សរ"
+  },
+  {
+   "en": "These fonts are licensed under the SIL Open Font License, Version 1.1 (openfontlicense.org).",
+   "fr": "Ces polices sont distribuées sous licence SIL Open Font License, version 1.1 (openfontlicense.org).",
+   "es": "Estas fuentes tienen licencia SIL Open Font License, versión 1.1 (openfontlicense.org).",
+   "km": "ពុម្ពអក្សរទាំងនេះ ប្រើក្រោមអាជ្ញាប័ណ្ណ SIL Open Font License កំណែ 1.1 (openfontlicense.org)។"
+  },
+  {
+   "en": "These fonts are licensed under the SIL Open Font License, Version 1.1. The full licence is available at openfontlicense.org.",
+   "fr": "Ces polices sont distribuées sous licence SIL Open Font License, version 1.1. Le texte complet de la licence est sur openfontlicense.org.",
+   "es": "Estas fuentes tienen licencia SIL Open Font License, versión 1.1. La licencia completa está en openfontlicense.org.",
+   "km": "ពុម្ពអក្សរទាំងនេះ ប្រើក្រោមអាជ្ញាប័ណ្ណ SIL Open Font License កំណែ 1.1។ អាជ្ញាប័ណ្ណពេញលេញ មាននៅ openfontlicense.org។"
+  },
+  {
+   "en": "Read the font licence",
+   "fr": "Lire la licence des polices",
+   "es": "Leer la licencia de fuentes",
+   "km": "អានអាជ្ញាប័ណ្ណពុម្ពអក្សរ"
+  },
+  {
+   "en": "Font licence",
+   "fr": "Licence des polices",
+   "es": "Licencia de fuentes",
+   "km": "អាជ្ញាប័ណ្ណពុម្ពអក្សរ"
+  },
+  {
+   "en": "ENGINE",
+   "fr": "MOTEUR",
+   "es": "MOTOR",
+   "km": "ម៉ាស៊ីនហ្គេម"
+  },
+  {
+   "en": "Made with Unity",
+   "fr": "Créé avec Unity",
+   "es": "Hecho con Unity",
+   "km": "បង្កើតដោយប្រើ Unity"
+  },
+  {
+   "en": "Thank you for playing!",
+   "fr": "Merci d'avoir joué !",
+   "es": "¡Gracias por jugar!",
+   "km": "សូមអរគុណដែលបានលេង!"
+  },
+  {
+   "en": "Back to playing",
+   "fr": "Retour au jeu",
+   "es": "Volver a jugar",
+   "km": "ត្រឡប់ទៅលេង"
+  },
+  {
+   "en": "Close",
+   "fr": "Fermer",
+   "es": "Cerrar",
+   "km": "បិទ"
+  },
+  {
+   "en": "Privacy",
+   "fr": "Confidentialité",
+   "es": "Privacidad",
+   "km": "ឯកជនភាព"
+  },
+  {
+   "en": "Lumi Words does not collect any personal data.",
+   "fr": "Lumi Words ne collecte aucune donnée personnelle.",
+   "es": "Lumi Words no recopila ningún dato personal.",
+   "km": "Lumi Words មិនប្រមូលទិន្នន័យផ្ទាល់ខ្លួនណាមួយឡើយ។"
+  },
+  {
+   "en": "The game works fully offline and never connects to the internet.",
+   "fr": "Le jeu fonctionne entièrement hors ligne et ne se connecte jamais à Internet.",
+   "es": "El juego funciona totalmente sin conexión y nunca se conecta a internet.",
+   "km": "ហ្គេមនេះដំណើរការក្រៅបណ្ដាញទាំងស្រុង ហើយមិនដែលភ្ជាប់អ៊ីនធឺណិតទេ។"
+  },
+  {
+   "en": "There are no ads, no purchases, no accounts and no tracking.",
+   "fr": "Pas de pub, pas d'achats, pas de compte et aucun suivi.",
+   "es": "No hay anuncios, ni compras, ni cuentas, ni seguimiento.",
+   "km": "គ្មានពាណិជ្ជកម្ម គ្មានការទិញ គ្មានគណនី និងគ្មានការតាមដានទេ។"
+  },
+  {
+   "en": "Your progress and settings are saved only on this device. Android may include them in your own device backup.",
+   "fr": "Ta progression et tes réglages sont enregistrés uniquement sur cet appareil. Android peut les inclure dans ta propre sauvegarde.",
+   "es": "Tu progreso y tus ajustes se guardan solo en este dispositivo. Android puede incluirlos en tu propia copia de seguridad.",
+   "km": "វឌ្ឍនភាព និងការកំណត់របស់អ្នក ត្រូវបានរក្សាទុកតែនៅលើឧបករណ៍នេះប៉ុណ្ណោះ។ Android អាចបញ្ចូលវាក្នុងការបម្រុងទុករបស់ឧបករណ៍អ្នក។"
+  },
+  {
+   "en": "Reset progress in Settings erases everything the game has saved.",
+   "fr": "« Réinitialiser » dans les paramètres efface tout ce que le jeu a enregistré.",
+   "es": "«Reiniciar progreso» en Ajustes borra todo lo que el juego ha guardado.",
+   "km": "«កំណត់វឌ្ឍនភាពឡើងវិញ» ក្នុងការកំណត់ នឹងលុបអ្វីៗទាំងអស់ដែលហ្គេមបានរក្សាទុក។"
+  },
+  {
+   "en": "Got it",
+   "fr": "Compris",
+   "es": "Entendido",
+   "km": "យល់ហើយ"
   }
  ]
 }

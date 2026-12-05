@@ -23,5 +23,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/Shop.unity
     guid: 3b3d05623f604498db470a7fba04b555
+  - enabled: 1
+    path: Assets/_Project/Scenes/Trophies.unity
+    guid: 6c194a11b3b7942bc8bbea77354a4ddf
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

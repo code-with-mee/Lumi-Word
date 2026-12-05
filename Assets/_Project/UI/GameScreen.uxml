@@ -27,8 +27,8 @@
                     <ui:Button name="hints" text="Hint" class="action">
                         <ui:Label name="hints-badge" text="5" class="badge" picking-mode="Ignore" />
                     </ui:Button>
-                    <ui:Button name="erase" text="Erase" class="action" />
-                    <ui:Button name="shuffle" text="Shuffle" class="action" />
+                    <ui:Button name="erase" text="Erase" class="action no-tap" />
+                    <ui:Button name="shuffle" text="Shuffle" class="action no-tap" />
                     <ui:Button name="check" text="Check" class="action check" />
                 </ui:VisualElement>
             </ui:VisualElement>
