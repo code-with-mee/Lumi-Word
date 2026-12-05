@@ -18,11 +18,11 @@ namespace Lumi.Core
 
         [Header("Hints (D5)")]
         public int freeHintsPerDay = 5;
-        public int revealCostSparks = 60;
-        public int clearWrongCostSparks = 90;
-        public int solveCostSparks = 200;
+        public int revealCostSparks = 30;
+        public int clearWrongCostSparks = 45;
+        public int solveCostSparks = 100;
         [Tooltip("Free hints a Solve uses (F-B5)")] public int solveFreeHintCost = 2;
-        [Tooltip("Price of one extra hint in the Out of hints popup [10]")] public int buyHintCostSparks = 60;
+        [Tooltip("Price of one extra hint in the Out of hints popup [10]")] public int buyHintCostSparks = 30;
 
         [Header("Editor demo")]
         [Tooltip("When playing in the Unity Editor, hints are free and never run out. Builds always use the daily limit.")]

@@ -14,6 +14,7 @@ namespace Lumi.UI
         public const string MainScene = "Main";
         public const string GameScene = "Game";
         public const string SettingsScene = "Settings";
+        public const string StarMapScene = "StarMap";
 
         void Start()
         {

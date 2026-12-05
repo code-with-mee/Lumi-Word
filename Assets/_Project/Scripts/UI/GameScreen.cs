@@ -15,6 +15,8 @@ namespace Lumi.UI
     [RequireComponent(typeof(UIDocument))]
     public sealed class GameScreen : MonoBehaviour
     {
+        VisualElement _rankUp;
+        Button _nextBtn;
         VisualElement _root, _slots, _dock, _clueCard, _solved, _done, _sheet, _sheetPanel, _noHints;
         Label _badge, _hintFree, _hintBalance, _noHintsMsg, _noHintsTimer, _noHintsEarn;
         Button _noHintsBuy;
@@ -61,6 +63,10 @@ namespace Lumi.UI
             _solvedReward = _root.Need<Label>("solved-reward");
             _solvedFact = _root.Need<Label>("solved-fact");
             _done = _root.Need<VisualElement>("done");
+            _rankUp = _root.Need<VisualElement>("rankup");
+            _nextBtn = _root.Need<Button>("next");
+            _root.Need<Button>("rankup-claim").clicked += ClaimRankUp;
+            _root.Need<Button>("solved-map").clicked += () => { GameLaunch.Next(); GoToMap(); };
             _sheet = _root.Need<VisualElement>("hint-sheet");
             _sheetPanel = _root.Need<VisualElement>("hint-sheet-panel");
             _noHints = _root.Need<VisualElement>("nohints");
@@ -92,6 +98,7 @@ namespace Lumi.UI
             _toast.Show(false);
             _sheet.Show(false);
             _noHints.Show(false);
+            _rankUp.Show(false);
             StartWord();
         }
 
@@ -101,32 +108,39 @@ namespace Lumi.UI
         }
 
         string[] _lastSlots = new string[0];
+        int _wordIndex;            // index of the word being played in its pack
+        bool _replay;              // replaying a solved word: no rewards, nothing saved (F-C3)
+        bool _pendingRankUp;       // show Rank up [09] after the solved overlay
+        int _rankUpRank;
 
         void StartWord()
         {
             if (_session != null) _session.Changed -= OnChanged;
-            var word = _progress.CurrentWord;
+            _replay = GameLaunch.ReplayIndex >= 0 && GameLaunch.ReplayIndex < _progress.Progress.solved;
+            _wordIndex = _replay ? GameLaunch.ReplayIndex : _progress.Progress.solved;
+            var word = _replay ? _progress.Pack.Get(_wordIndex) : _progress.CurrentWord;
             if (word == null)
             {
                 _session = null;
                 _done.Open();
                 return;
             }
-            _session = GameSession.Start(word, _progress.Progress.current, _cfg, _rng, _progress.Pack.words);
+            _session = GameSession.Start(word, _replay ? new CurrentWord() : _progress.Progress.current, _cfg, _rng, _progress.Pack.words);
             _session.Changed += OnChanged;
             bool km = TileSplitter.IsKhmer(word.lang);
             _root.EnableInClassList("lang-km", km);
             _clue.text = word.clue;
             _clueTag.text = km ? $"CLUE · {word.tiles.Count} TILES" : $"CLUE · {word.tiles.Count} LETTERS";
-            _wordNo.text = $"Word {_progress.Progress.solved + 1}";
-            _rank.text = $"{word.lang.ToUpper()} · RANK {Mathf.Max(1, word.rank)}";
+            _wordNo.text = _replay ? $"Word {_wordIndex + 1} · replay" : $"Word {_wordIndex + 1}";
+            _rank.text = $"{word.lang.ToUpper()} · {Ranks.Name(Ranks.RankOfIndex(_wordIndex, _cfg.wordsPerRank)).ToUpper()}";
+            _nextBtn.text = _replay ? "Back to star map" : "Next word";
             BuildSlots();
             _lastSlots = new string[_session.SlotCount];
             Render();
             UiUtil.Stagger(_slots, "enter", 40);
             UiUtil.Stagger(_dock, "enter", 30, 120);
             UiUtil.Pop(_clueCard);
-            _save.Save();
+            if (!_replay) _save.Save();
         }
 
         void BuildSlots()
@@ -159,7 +173,7 @@ namespace Lumi.UI
         void OnChanged()
         {
             Render();
-            _save.Save();
+            if (!_replay) _save.Save();
         }
 
         void Render()
@@ -224,18 +238,29 @@ namespace Lumi.UI
         {
             var word = _session.Word;
             int hints = _session.State.hintsUsed;
-            if (hints == 0) Data.streak = Mathf.Min(Data.streak + 1, _cfg.maxStreakMultiplier);
-            else Data.streak = 0;
-            int reward = hints == 0 ? _cfg.solveReward * Mathf.Max(1, Data.streak) : 0;
-            _eco.Add(reward);
-            _progress.MarkSolved();
-            _save.Save();                                    // reward saved before any animation
-            EventBus.Publish(new WordSolvedEvent(word.id, hints));
+            int reward = 0;
+            _pendingRankUp = false;
+            if (!_replay)
+            {
+                if (hints == 0) Data.streak = Mathf.Min(Data.streak + 1, _cfg.maxStreakMultiplier);
+                else Data.streak = 0;
+                reward = hints == 0 ? _cfg.solveReward * Mathf.Max(1, Data.streak) : 0;
+                _eco.Add(reward);
+                if (Ranks.CompletesRank(_wordIndex, _cfg.wordsPerRank, _progress.TotalWords))
+                {
+                    _pendingRankUp = true;
+                    _rankUpRank = Ranks.RankOfIndex(_wordIndex, _cfg.wordsPerRank);
+                    RewardRules.GrantRankUp(Data, _cfg, _eco);
+                }
+                _progress.MarkSolved();
+                _save.Save();                                // every reward saved before any animation (exactly once)
+                EventBus.Publish(new WordSolvedEvent(word.id, hints));
+            }
 
             _session.Changed -= OnChanged;
             _session = null;                                 // board is finished: buttons do nothing until Next
             _solvedWord.text = word.answer;
-            _solvedReward.text = reward > 0 ? $"+{reward} sparks · streak ×{Data.streak}" : "Solved with a hint · no sparks this time";
+            _solvedReward.text = _replay ? "Replay · no sparks" : reward > 0 ? $"+{reward} sparks · streak ×{Data.streak}" : "Solved with a hint · no sparks this time";
             _solvedFact.text = word.fact;
             _solvedFact.Show(!string.IsNullOrEmpty(word.fact));
             // celebrate: wave across the slots, then the overlay (reward is already saved above)
@@ -253,9 +278,31 @@ namespace Lumi.UI
 
         void NextWord()
         {
+            if (_replay) { GameLaunch.Next(); GoToMap(); return; }
             _solved.Close(150);
+            if (_pendingRankUp) { ShowRankUp(); return; }
             StartWord();
         }
+
+        void ShowRankUp()
+        {
+            _pendingRankUp = false;
+            int next = Mathf.Min(_rankUpRank + 1, Ranks.Count);
+            bool lastRank = _progress.Finished;
+            _root.Q<Label>("rankup-title").text = lastRank ? "All constellations lit!" : $"You are now a {Ranks.Name(next)}";
+            _root.Q<Label>("rankup-sub").text = $"{Ranks.Name(_rankUpRank)} complete · rank {_rankUpRank} of {Ranks.Count}";
+            _root.Q<Label>("rankup-reward").text = $"+{_cfg.rankUpReward} sparks   ·   +{RewardRules.RankUpExtraHints} hints";
+            _rankUp.Open();
+            UiUtil.Stagger(_root.Q("rankup-stars"), "enter", 70, 250);
+        }
+
+        void ClaimRankUp()
+        {
+            _rankUp.Close();
+            StartWord();
+        }
+
+        void GoToMap() => ScreenTransition.Go(_root.Need<VisualElement>("root"), GameBootstrap.StarMapScene, back: true);
 
         // ---------- Hints sheet [07] and Out of hints [10] ----------
 
@@ -344,7 +391,8 @@ namespace Lumi.UI
 
         void OnBack()
         {
-            if (_noHints.IsOpen()) _noHints.Close();
+            if (_rankUp.IsOpen()) ClaimRankUp();
+            else if (_noHints.IsOpen()) _noHints.Close();
             else if (_sheet.IsOpen()) CloseHintSheet();
             else GoBack();
         }
@@ -354,6 +402,7 @@ namespace Lumi.UI
         void Update()
         {
             BackButton.Poll(OnBack);
+            if (_rankUp.IsOpen()) { if (EnterPressed()) ClaimRankUp(); return; }
             if (_noHints.IsOpen()) { UpdateRefillTimer(); return; }
             if (_sheet.IsOpen()) return;
             if (_session == null || _solved.IsOpen()) { if (_solved.IsOpen() && EnterPressed()) NextWord(); return; }

@@ -82,6 +82,20 @@
                 <ui:Label name="solved-reward" text="+25 sparks" class="solved-reward" />
                 <ui:Label name="solved-fact" text="" class="solved-fact" />
                 <ui:Button name="next" text="Next word" class="btn btn-primary" />
+                <ui:Button name="solved-map" text="Star map" class="btn btn-plain" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="rankup" class="overlay">
+            <ui:VisualElement class="overlay-card">
+                <ui:Label text="CONSTELLATION COMPLETE" class="clue-tag" style="align-self: center;" />
+                <ui:VisualElement name="rankup-stars" class="rankup-stars">
+                    <ui:VisualElement class="rk-star" /><ui:VisualElement class="rk-star big" /><ui:VisualElement class="rk-star" />
+                    <ui:VisualElement class="rk-star big" /><ui:VisualElement class="rk-star" />
+                </ui:VisualElement>
+                <ui:Label name="rankup-title" text="You are now a Moonwatcher" class="overlay-title display rankup-title" />
+                <ui:Label name="rankup-sub" text="Stargazer complete" class="solved-fact" />
+                <ui:Label name="rankup-reward" text="+300 sparks" class="solved-reward" style="font-size: 52px; margin-top: 40px;" />
+                <ui:Button name="rankup-claim" text="Claim &amp; continue" class="btn btn-primary" />
             </ui:VisualElement>
         </ui:VisualElement>
         <ui:VisualElement name="done" class="overlay">

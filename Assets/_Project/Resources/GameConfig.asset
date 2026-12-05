@@ -17,9 +17,9 @@ MonoBehaviour:
   khmerDistractors: 4
   khmerDockMax: 10
   freeHintsPerDay: 5
-  revealCostSparks: 60
-  clearWrongCostSparks: 90
-  solveCostSparks: 200
+  revealCostSparks: 30
+  clearWrongCostSparks: 45
+  solveCostSparks: 100
   solveReward: 25
   maxStreakMultiplier: 3
   rankUpReward: 300

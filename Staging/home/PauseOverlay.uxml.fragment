@@ -1,0 +1,24 @@
+        <!-- Pause [15]: paste inside <ui:VisualElement name="root" ...> of GameScreen.uxml, AFTER the "done" overlay
+             (last child = drawn on top). Driven by Lumi.UI.PauseController. Icons are drawn in code. -->
+        <ui:VisualElement name="pause" class="overlay hp-pause">
+            <ui:VisualElement class="overlay-card hp-pause-card">
+                <ui:Label text="Paused" class="display hp-pause-title" />
+                <ui:Label name="pause-note" text="Your letters are saved. Hints you used stay used." class="hp-pause-note" />
+                <ui:Button name="pause-resume" text="Resume" class="btn btn-primary hp-pause-resume" />
+                <ui:Button name="pause-settings" class="btn hp-pause-settings">
+                    <ui:VisualElement name="pause-settings-icon" class="hp-icon hp-pause-btn-icon" picking-mode="Ignore" />
+                    <ui:Label text="Settings" class="hp-pause-btn-label" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="pause-quit" text="Quit to home" class="btn hp-pause-quit" />
+                <ui:VisualElement class="hp-pause-toggles">
+                    <ui:Button name="pause-music" class="hp-pause-toggle">
+                        <ui:VisualElement name="pause-music-icon" class="hp-icon hp-pause-toggle-icon" picking-mode="Ignore" />
+                        <ui:Label name="pause-music-label" text="Music on" class="hp-pause-toggle-label" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:Button name="pause-sound" class="hp-pause-toggle">
+                        <ui:VisualElement name="pause-sound-icon" class="hp-icon hp-pause-toggle-icon" picking-mode="Ignore" />
+                        <ui:Label name="pause-sound-label" text="Sound on" class="hp-pause-toggle-label" picking-mode="Ignore" />
+                    </ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>

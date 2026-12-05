@@ -131,13 +131,13 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 
 ## Phase 5 — Progression
 
-- [ ] Rank model: 8 ranks × 60 words (F-C1)
-- [ ] Star map [05]: vertical path, node states, auto-scroll to current (F-C2)
-- [ ] Node pooling for 480+ nodes (F-C2)
-- [ ] Replay solved words without rewards (F-C3)
-- [ ] Rank up screen [09] + rewards (+300, +3 letters) (F-C4)
+- [x] Rank model: 8 ranks × 60 words (F-C1)
+- [x] Star map [05]: vertical path, node states, auto-scroll to current (F-C2)
+- [x] Node pooling for 480+ nodes (F-C2)
+- [x] Replay solved words without rewards (F-C3)
+- [x] Rank up screen [09] + rewards (+300, +3 letters) (F-C4)
 - [ ] Difficulty tags per word/rank (F-C5)
-- [ ] End-of-content screen (F-C6)
+- [x] End-of-content screen (F-C6)
 
 **Exit criteria:** in the Editor, play through 2 ranks with rank-up; map reflects progress. ✅ **Editor gameplay milestone complete.**
 

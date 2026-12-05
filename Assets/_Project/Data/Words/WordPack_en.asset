@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: WordPack_en
   m_EditorClassIdentifier: Lumi.Data::Lumi.Data.WordPack
   language: en
-  source: en_test_rank1.csv, en_test_rank2.csv
+  source: en_test_rank1.csv, en_test_rank2.csv, en_test_rank3.csv, en_test_rank4.csv
   words:
   - id: en-0001
     lang: en
@@ -1647,3 +1647,1751 @@ MonoBehaviour:
     - T
     - L
     - E
+  - id: en-0121
+    lang: en
+    rank: 3
+    answer: SUMMIT
+    clue: The very highest point at the top of a mountain
+    fact: 
+    tiles:
+    - S
+    - U
+    - M
+    - M
+    - I
+    - T
+  - id: en-0122
+    lang: en
+    rank: 3
+    answer: LAGOON
+    clue: A shallow stretch of water cut off from the sea by sand or reef
+    fact: 
+    tiles:
+    - L
+    - A
+    - G
+    - O
+    - O
+    - N
+  - id: en-0123
+    lang: en
+    rank: 3
+    answer: CANYON
+    clue: A deep, narrow valley with steep rocky sides carved by a river
+    fact: 
+    tiles:
+    - C
+    - A
+    - N
+    - Y
+    - O
+    - N
+  - id: en-0124
+    lang: en
+    rank: 3
+    answer: GRAVITY
+    clue: The invisible pull that makes dropped things fall to the ground
+    fact: On the Moon it is only about one sixth as strong as on Earth.
+    tiles:
+    - G
+    - R
+    - A
+    - V
+    - I
+    - T
+    - Y
+  - id: en-0125
+    lang: en
+    rank: 3
+    answer: ANTLER
+    clue: One of the branching bony horns that grow on a deer's head
+    fact: Most deer shed theirs and grow a brand-new set every year.
+    tiles:
+    - A
+    - N
+    - T
+    - L
+    - E
+    - R
+  - id: en-0126
+    lang: en
+    rank: 3
+    answer: BARREL
+    clue: A large round wooden container with curved sides and flat ends
+    fact: 
+    tiles:
+    - B
+    - A
+    - R
+    - R
+    - E
+    - L
+  - id: en-0127
+    lang: en
+    rank: 3
+    answer: CARNIVAL
+    clue: A lively public festival with parades, costumes, music and dancing
+    fact: 
+    tiles:
+    - C
+    - A
+    - R
+    - N
+    - I
+    - V
+    - A
+    - L
+  - id: en-0128
+    lang: en
+    rank: 3
+    answer: DRIZZLE
+    clue: Very light rain falling in fine, tiny drops
+    fact: 
+    tiles:
+    - D
+    - R
+    - I
+    - Z
+    - Z
+    - L
+    - E
+  - id: en-0129
+    lang: en
+    rank: 3
+    answer: EMERALD
+    clue: A precious bright green gemstone often set in rings
+    fact: 
+    tiles:
+    - E
+    - M
+    - E
+    - R
+    - A
+    - L
+    - D
+  - id: en-0130
+    lang: en
+    rank: 3
+    answer: FALCON
+    clue: A fast bird of prey with long, pointed wings
+    fact: The peregrine can pass 300 km/h when diving after prey.
+    tiles:
+    - F
+    - A
+    - L
+    - C
+    - O
+    - N
+  - id: en-0131
+    lang: en
+    rank: 3
+    answer: GOBLET
+    clue: A drinking cup with a stem and a base, often fancy
+    fact: 
+    tiles:
+    - G
+    - O
+    - B
+    - L
+    - E
+    - T
+  - id: en-0132
+    lang: en
+    rank: 3
+    answer: HAMMOCK
+    clue: A hanging bed of cloth or netting strung between two supports
+    fact: 
+    tiles:
+    - H
+    - A
+    - M
+    - M
+    - O
+    - C
+    - K
+  - id: en-0133
+    lang: en
+    rank: 3
+    answer: ICEBERG
+    clue: A huge floating chunk of frozen fresh water broken off a glacier
+    fact: About nine tenths of its bulk is hidden below the waterline.
+    tiles:
+    - I
+    - C
+    - E
+    - B
+    - E
+    - R
+    - G
+  - id: en-0134
+    lang: en
+    rank: 3
+    answer: KEYHOLE
+    clue: The small slot in a door lock where you push the metal opener
+    fact: 
+    tiles:
+    - K
+    - E
+    - Y
+    - H
+    - O
+    - L
+    - E
+  - id: en-0135
+    lang: en
+    rank: 3
+    answer: LOCKET
+    clue: A small hinged pendant worn on a chain, holding a tiny photo
+    fact: 
+    tiles:
+    - L
+    - O
+    - C
+    - K
+    - E
+    - T
+  - id: en-0136
+    lang: en
+    rank: 3
+    answer: MARBLE
+    clue: A small glass ball used in games, or a polished veined stone
+    fact: 
+    tiles:
+    - M
+    - A
+    - R
+    - B
+    - L
+    - E
+  - id: en-0137
+    lang: en
+    rank: 3
+    answer: NECTAR
+    clue: Sweet liquid inside flowers that bees collect to make honey
+    fact: 
+    tiles:
+    - N
+    - E
+    - C
+    - T
+    - A
+    - R
+  - id: en-0138
+    lang: en
+    rank: 3
+    answer: ORBIT
+    clue: The curved path one object follows around another in space
+    fact: The Earth takes about 365 days to complete one around the Sun.
+    tiles:
+    - O
+    - R
+    - B
+    - I
+    - T
+  - id: en-0139
+    lang: en
+    rank: 3
+    answer: PADDLE
+    clue: A short oar with a flat blade used to move a canoe
+    fact: 
+    tiles:
+    - P
+    - A
+    - D
+    - D
+    - L
+    - E
+  - id: en-0140
+    lang: en
+    rank: 3
+    answer: QUARTZ
+    clue: A hard, common mineral that forms clear or cloudy crystals
+    fact: Tiny vibrating pieces of it keep time in many watches.
+    tiles:
+    - Q
+    - U
+    - A
+    - R
+    - T
+    - Z
+  - id: en-0141
+    lang: en
+    rank: 3
+    answer: RIDDLE
+    clue: A puzzling question with a clever or surprising answer
+    fact: 
+    tiles:
+    - R
+    - I
+    - D
+    - D
+    - L
+    - E
+  - id: en-0142
+    lang: en
+    rank: 3
+    answer: SADDLE
+    clue: A padded leather seat strapped onto a horse's back for a rider
+    fact: 
+    tiles:
+    - S
+    - A
+    - D
+    - D
+    - L
+    - E
+  - id: en-0143
+    lang: en
+    rank: 3
+    answer: TROPHY
+    clue: A cup or statue awarded to the winner of a contest
+    fact: 
+    tiles:
+    - T
+    - R
+    - O
+    - P
+    - H
+    - Y
+  - id: en-0144
+    lang: en
+    rank: 3
+    answer: VELVET
+    clue: A soft fabric with a thick, short, smooth pile on one side
+    fact: 
+    tiles:
+    - V
+    - E
+    - L
+    - V
+    - E
+    - T
+  - id: en-0145
+    lang: en
+    rank: 3
+    answer: WAGON
+    clue: A four-wheeled cart pulled by horses or oxen for carrying loads
+    fact: 
+    tiles:
+    - W
+    - A
+    - G
+    - O
+    - N
+  - id: en-0146
+    lang: en
+    rank: 3
+    answer: ZIPPER
+    clue: A fastener with two rows of interlocking teeth and a slider
+    fact: 
+    tiles:
+    - Z
+    - I
+    - P
+    - P
+    - E
+    - R
+  - id: en-0147
+    lang: en
+    rank: 3
+    answer: ACORN
+    clue: The small oval nut of an oak tree, sitting in a little cup
+    fact: 
+    tiles:
+    - A
+    - C
+    - O
+    - R
+    - N
+  - id: en-0148
+    lang: en
+    rank: 3
+    answer: BAMBOO
+    clue: A tall woody grass with hollow stems that grows very quickly
+    fact: Some kinds can grow nearly a metre in a single day.
+    tiles:
+    - B
+    - A
+    - M
+    - B
+    - O
+    - O
+  - id: en-0149
+    lang: en
+    rank: 3
+    answer: CANOPY
+    clue: The thick upper layer of leaves and branches in a forest
+    fact: 
+    tiles:
+    - C
+    - A
+    - N
+    - O
+    - P
+    - Y
+  - id: en-0150
+    lang: en
+    rank: 3
+    answer: DUNGEON
+    clue: A dark underground prison cell beneath a castle
+    fact: 
+    tiles:
+    - D
+    - U
+    - N
+    - G
+    - E
+    - O
+    - N
+  - id: en-0151
+    lang: en
+    rank: 3
+    answer: ESTUARY
+    clue: The wide mouth of a river where it meets the tide of the sea
+    fact: 
+    tiles:
+    - E
+    - S
+    - T
+    - U
+    - A
+    - R
+    - Y
+  - id: en-0152
+    lang: en
+    rank: 3
+    answer: FOUNTAIN
+    clue: A decorative structure that shoots jets of water into the air
+    fact: 
+    tiles:
+    - F
+    - O
+    - U
+    - N
+    - T
+    - A
+    - I
+    - N
+  - id: en-0153
+    lang: en
+    rank: 3
+    answer: GARGOYLE
+    clue: A carved stone creature on a roof that spouts away rainwater
+    fact: Its name comes from an old French word for throat.
+    tiles:
+    - G
+    - A
+    - R
+    - G
+    - O
+    - Y
+    - L
+    - E
+  - id: en-0154
+    lang: en
+    rank: 3
+    answer: HORIZON
+    clue: The far line where the land or sea seems to meet the sky
+    fact: 
+    tiles:
+    - H
+    - O
+    - R
+    - I
+    - Z
+    - O
+    - N
+  - id: en-0155
+    lang: en
+    rank: 3
+    answer: IVORY
+    clue: The hard creamy-white material that forms an elephant's tusks
+    fact: 
+    tiles:
+    - I
+    - V
+    - O
+    - R
+    - Y
+  - id: en-0156
+    lang: en
+    rank: 3
+    answer: JUGGLER
+    clue: A performer who keeps several objects flying in the air at once
+    fact: 
+    tiles:
+    - J
+    - U
+    - G
+    - G
+    - L
+    - E
+    - R
+  - id: en-0157
+    lang: en
+    rank: 3
+    answer: KAYAK
+    clue: A narrow, light boat moved with a double-bladed oar
+    fact: Its name reads the same forwards and backwards.
+    tiles:
+    - K
+    - A
+    - Y
+    - A
+    - K
+  - id: en-0158
+    lang: en
+    rank: 3
+    answer: LABYRINTH
+    clue: A complicated network of winding paths that is easy to get lost in
+    fact: 
+    tiles:
+    - L
+    - A
+    - B
+    - Y
+    - R
+    - I
+    - N
+    - T
+    - H
+  - id: en-0159
+    lang: en
+    rank: 3
+    answer: MOSAIC
+    clue: A picture made by fitting together small pieces of colored stone or glass
+    fact: 
+    tiles:
+    - M
+    - O
+    - S
+    - A
+    - I
+    - C
+  - id: en-0160
+    lang: en
+    rank: 3
+    answer: NOMAD
+    clue: A person who moves from place to place with no fixed home
+    fact: 
+    tiles:
+    - N
+    - O
+    - M
+    - A
+    - D
+  - id: en-0161
+    lang: en
+    rank: 3
+    answer: OASIS
+    clue: A green spot in a desert where water rises from underground
+    fact: 
+    tiles:
+    - O
+    - A
+    - S
+    - I
+    - S
+  - id: en-0162
+    lang: en
+    rank: 3
+    answer: PEBBLE
+    clue: A small, smooth, rounded stone often found on beaches
+    fact: 
+    tiles:
+    - P
+    - E
+    - B
+    - B
+    - L
+    - E
+  - id: en-0163
+    lang: en
+    rank: 3
+    answer: RAVINE
+    clue: A deep, narrow, steep-sided gorge worn away by running water
+    fact: 
+    tiles:
+    - R
+    - A
+    - V
+    - I
+    - N
+    - E
+  - id: en-0164
+    lang: en
+    rank: 3
+    answer: SCARECROW
+    clue: A figure dressed in old clothes and set in a field to frighten birds
+    fact: 
+    tiles:
+    - S
+    - C
+    - A
+    - R
+    - E
+    - C
+    - R
+    - O
+    - W
+  - id: en-0165
+    lang: en
+    rank: 3
+    answer: TAPESTRY
+    clue: A heavy woven wall hanging with pictures worked into the cloth
+    fact: 
+    tiles:
+    - T
+    - A
+    - P
+    - E
+    - S
+    - T
+    - R
+    - Y
+  - id: en-0166
+    lang: en
+    rank: 3
+    answer: UNICORN
+    clue: A mythical white horse with a single spiral horn on its forehead
+    fact: It is the national animal of Scotland.
+    tiles:
+    - U
+    - N
+    - I
+    - C
+    - O
+    - R
+    - N
+  - id: en-0167
+    lang: en
+    rank: 3
+    answer: VULTURE
+    clue: A large bird with a bare head that feeds on dead animals
+    fact: 
+    tiles:
+    - V
+    - U
+    - L
+    - T
+    - U
+    - R
+    - E
+  - id: en-0168
+    lang: en
+    rank: 3
+    answer: WALNUT
+    clue: A wrinkled, brain-shaped seed inside a hard round shell
+    fact: 
+    tiles:
+    - W
+    - A
+    - L
+    - N
+    - U
+    - T
+  - id: en-0169
+    lang: en
+    rank: 3
+    answer: ANTHEM
+    clue: A song of praise or loyalty, such as one sung for a country
+    fact: 
+    tiles:
+    - A
+    - N
+    - T
+    - H
+    - E
+    - M
+  - id: en-0170
+    lang: en
+    rank: 3
+    answer: BEEHIVE
+    clue: A box or dome where a colony of honey-making insects lives
+    fact: 
+    tiles:
+    - B
+    - E
+    - E
+    - H
+    - I
+    - V
+    - E
+  - id: en-0171
+    lang: en
+    rank: 3
+    answer: CORAL
+    clue: Hard, colorful sea structures built by tiny animals in warm water
+    fact: 
+    tiles:
+    - C
+    - O
+    - R
+    - A
+    - L
+  - id: en-0172
+    lang: en
+    rank: 3
+    answer: DRAGONFLY
+    clue: A long-bodied insect with four clear wings that darts over ponds
+    fact: It can fly forwards, backwards and hover in place.
+    tiles:
+    - D
+    - R
+    - A
+    - G
+    - O
+    - N
+    - F
+    - L
+    - Y
+  - id: en-0173
+    lang: en
+    rank: 3
+    answer: ENVELOPE
+    clue: A flat paper wrapper with a sealable flap for posting a letter
+    fact: 
+    tiles:
+    - E
+    - N
+    - V
+    - E
+    - L
+    - O
+    - P
+    - E
+  - id: en-0174
+    lang: en
+    rank: 3
+    answer: FRECKLE
+    clue: A small light-brown spot on the skin, often brought out by sunshine
+    fact: 
+    tiles:
+    - F
+    - R
+    - E
+    - C
+    - K
+    - L
+    - E
+  - id: en-0175
+    lang: en
+    rank: 3
+    answer: GONDOLA
+    clue: A long, narrow boat steered with a single oar along canals
+    fact: In Venice they are traditionally painted black.
+    tiles:
+    - G
+    - O
+    - N
+    - D
+    - O
+    - L
+    - A
+  - id: en-0176
+    lang: en
+    rank: 3
+    answer: HELMET
+    clue: A hard protective hat worn by riders, builders and soldiers
+    fact: 
+    tiles:
+    - H
+    - E
+    - L
+    - M
+    - E
+    - T
+  - id: en-0177
+    lang: en
+    rank: 3
+    answer: ICICLE
+    clue: A hanging spike of ice formed when dripping water freezes
+    fact: 
+    tiles:
+    - I
+    - C
+    - I
+    - C
+    - L
+    - E
+  - id: en-0178
+    lang: en
+    rank: 3
+    answer: JAVELIN
+    clue: A light spear thrown as far as possible in an athletics event
+    fact: 
+    tiles:
+    - J
+    - A
+    - V
+    - E
+    - L
+    - I
+    - N
+  - id: en-0179
+    lang: en
+    rank: 3
+    answer: LEOPARD
+    clue: A big spotted cat that often drags its prey up into trees
+    fact: 
+    tiles:
+    - L
+    - E
+    - O
+    - P
+    - A
+    - R
+    - D
+  - id: en-0180
+    lang: en
+    rank: 3
+    answer: MAMMOTH
+    clue: A huge hairy elephant of the Ice Age, now long extinct
+    fact: Some survived on a remote Arctic island until about 4,000 years ago.
+    tiles:
+    - M
+    - A
+    - M
+    - M
+    - O
+    - T
+    - H
+  - id: en-0181
+    lang: en
+    rank: 4
+    answer: AVALANCHE
+    clue: A sudden mass of snow and ice crashing down a mountainside
+    fact: 
+    tiles:
+    - A
+    - V
+    - A
+    - L
+    - A
+    - N
+    - C
+    - H
+    - E
+  - id: en-0182
+    lang: en
+    rank: 4
+    answer: BOOMERANG
+    clue: A curved throwing stick that can spin back to the thrower
+    fact: 
+    tiles:
+    - B
+    - O
+    - O
+    - M
+    - E
+    - R
+    - A
+    - N
+    - G
+  - id: en-0183
+    lang: en
+    rank: 4
+    answer: CHAMELEON
+    clue: A lizard that can change its skin color and move each eye separately
+    fact: Its tongue can be longer than its own body.
+    tiles:
+    - C
+    - H
+    - A
+    - M
+    - E
+    - L
+    - E
+    - O
+    - N
+  - id: en-0184
+    lang: en
+    rank: 4
+    answer: DIPLOMAT
+    clue: An official who represents their country in talks with other nations
+    fact: 
+    tiles:
+    - D
+    - I
+    - P
+    - L
+    - O
+    - M
+    - A
+    - T
+  - id: en-0185
+    lang: en
+    rank: 4
+    answer: ESPRESSO
+    clue: Strong, dark coffee made by forcing hot water through fine grounds
+    fact: 
+    tiles:
+    - E
+    - S
+    - P
+    - R
+    - E
+    - S
+    - S
+    - O
+  - id: en-0186
+    lang: en
+    rank: 4
+    answer: FLAMINGO
+    clue: A tall pink wading bird that often stands on one leg
+    fact: Its pink color comes from pigments in the food it eats.
+    tiles:
+    - F
+    - L
+    - A
+    - M
+    - I
+    - N
+    - G
+    - O
+  - id: en-0187
+    lang: en
+    rank: 4
+    answer: GEOGRAPHY
+    clue: The study of the Earth's lands, seas, climate and peoples
+    fact: 
+    tiles:
+    - G
+    - E
+    - O
+    - G
+    - R
+    - A
+    - P
+    - H
+    - Y
+  - id: en-0188
+    lang: en
+    rank: 4
+    answer: HIBERNATE
+    clue: To spend the winter in a deep, sleep-like resting state
+    fact: 
+    tiles:
+    - H
+    - I
+    - B
+    - E
+    - R
+    - N
+    - A
+    - T
+    - E
+  - id: en-0189
+    lang: en
+    rank: 4
+    answer: ILLUSION
+    clue: Something that tricks the eye or mind into seeing what is not real
+    fact: 
+    tiles:
+    - I
+    - L
+    - L
+    - U
+    - S
+    - I
+    - O
+    - N
+  - id: en-0190
+    lang: en
+    rank: 4
+    answer: JUBILEE
+    clue: A special anniversary celebration, especially after 25 or 50 years
+    fact: 
+    tiles:
+    - J
+    - U
+    - B
+    - I
+    - L
+    - E
+    - E
+  - id: en-0191
+    lang: en
+    rank: 4
+    answer: KINGFISHER
+    clue: A small bright blue and orange bird that plunges into rivers for prey
+    fact: 
+    tiles:
+    - K
+    - I
+    - N
+    - G
+    - F
+    - I
+    - S
+    - H
+    - E
+    - R
+  - id: en-0192
+    lang: en
+    rank: 4
+    answer: LABORATORY
+    clue: A room equipped for scientific experiments and research
+    fact: 
+    tiles:
+    - L
+    - A
+    - B
+    - O
+    - R
+    - A
+    - T
+    - O
+    - R
+    - Y
+  - id: en-0193
+    lang: en
+    rank: 4
+    answer: MONASTERY
+    clue: A building where monks live, work and pray together
+    fact: 
+    tiles:
+    - M
+    - O
+    - N
+    - A
+    - S
+    - T
+    - E
+    - R
+    - Y
+  - id: en-0194
+    lang: en
+    rank: 4
+    answer: NAVIGATOR
+    clue: The crew member who plans and directs a ship's or plane's route
+    fact: 
+    tiles:
+    - N
+    - A
+    - V
+    - I
+    - G
+    - A
+    - T
+    - O
+    - R
+  - id: en-0195
+    lang: en
+    rank: 4
+    answer: OBSIDIAN
+    clue: A shiny black glass formed when lava cools very quickly
+    fact: Its freshly broken edges can be sharper than a steel blade.
+    tiles:
+    - O
+    - B
+    - S
+    - I
+    - D
+    - I
+    - A
+    - N
+  - id: en-0196
+    lang: en
+    rank: 4
+    answer: PARADOX
+    clue: A statement that seems to contradict itself yet may still be true
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - A
+    - D
+    - O
+    - X
+  - id: en-0197
+    lang: en
+    rank: 4
+    answer: QUARANTINE
+    clue: A period of isolation meant to stop a disease from spreading
+    fact: The word comes from the Italian for forty days.
+    tiles:
+    - Q
+    - U
+    - A
+    - R
+    - A
+    - N
+    - T
+    - I
+    - N
+    - E
+  - id: en-0198
+    lang: en
+    rank: 4
+    answer: RHINOCEROS
+    clue: A huge thick-skinned animal with one or two horns on its snout
+    fact: Its horn is made of keratin, the same stuff as fingernails.
+    tiles:
+    - R
+    - H
+    - I
+    - N
+    - O
+    - C
+    - E
+    - R
+    - O
+    - S
+  - id: en-0199
+    lang: en
+    rank: 4
+    answer: SCORPION
+    clue: A creature with eight legs, pincers and a curved stinging tail
+    fact: They glow under ultraviolet light.
+    tiles:
+    - S
+    - C
+    - O
+    - R
+    - P
+    - I
+    - O
+    - N
+  - id: en-0200
+    lang: en
+    rank: 4
+    answer: TRAMPOLINE
+    clue: A stretchy fabric sheet held by springs that people bounce on
+    fact: 
+    tiles:
+    - T
+    - R
+    - A
+    - M
+    - P
+    - O
+    - L
+    - I
+    - N
+    - E
+  - id: en-0201
+    lang: en
+    rank: 4
+    answer: UKULELE
+    clue: A small four-stringed instrument like a tiny guitar, from Hawaii
+    fact: 
+    tiles:
+    - U
+    - K
+    - U
+    - L
+    - E
+    - L
+    - E
+  - id: en-0202
+    lang: en
+    rank: 4
+    answer: VOCABULARY
+    clue: All the words a person knows or that belong to a language
+    fact: 
+    tiles:
+    - V
+    - O
+    - C
+    - A
+    - B
+    - U
+    - L
+    - A
+    - R
+    - Y
+  - id: en-0203
+    lang: en
+    rank: 4
+    answer: WHIRLPOOL
+    clue: A swirling current of water that drags things toward its center
+    fact: 
+    tiles:
+    - W
+    - H
+    - I
+    - R
+    - L
+    - P
+    - O
+    - O
+    - L
+  - id: en-0204
+    lang: en
+    rank: 4
+    answer: ALGORITHM
+    clue: A step-by-step set of rules for solving a problem, used by computers
+    fact: 
+    tiles:
+    - A
+    - L
+    - G
+    - O
+    - R
+    - I
+    - T
+    - H
+    - M
+  - id: en-0205
+    lang: en
+    rank: 4
+    answer: BLACKSMITH
+    clue: A worker who heats and hammers iron to make tools and horseshoes
+    fact: 
+    tiles:
+    - B
+    - L
+    - A
+    - C
+    - K
+    - S
+    - M
+    - I
+    - T
+    - H
+  - id: en-0206
+    lang: en
+    rank: 4
+    answer: CRESCENT
+    clue: The curved shape of the Moon when only a thin sliver is lit
+    fact: 
+    tiles:
+    - C
+    - R
+    - E
+    - S
+    - C
+    - E
+    - N
+    - T
+  - id: en-0207
+    lang: en
+    rank: 4
+    answer: DROMEDARY
+    clue: A camel with only a single hump on its back
+    fact: It can drink over 100 litres of water in just a few minutes.
+    tiles:
+    - D
+    - R
+    - O
+    - M
+    - E
+    - D
+    - A
+    - R
+    - Y
+  - id: en-0208
+    lang: en
+    rank: 4
+    answer: EQUATOR
+    clue: The imaginary line circling the middle of the Earth
+    fact: 
+    tiles:
+    - E
+    - Q
+    - U
+    - A
+    - T
+    - O
+    - R
+  - id: en-0209
+    lang: en
+    rank: 4
+    answer: FRAGRANCE
+    clue: A pleasant, sweet smell, like that of flowers or perfume
+    fact: 
+    tiles:
+    - F
+    - R
+    - A
+    - G
+    - R
+    - A
+    - N
+    - C
+    - E
+  - id: en-0210
+    lang: en
+    rank: 4
+    answer: GLADIATOR
+    clue: A trained fighter who battled in the arenas of ancient Rome
+    fact: 
+    tiles:
+    - G
+    - L
+    - A
+    - D
+    - I
+    - A
+    - T
+    - O
+    - R
+  - id: en-0211
+    lang: en
+    rank: 4
+    answer: HEMISPHERE
+    clue: One half of the Earth, split north and south or east and west
+    fact: 
+    tiles:
+    - H
+    - E
+    - M
+    - I
+    - S
+    - P
+    - H
+    - E
+    - R
+    - E
+  - id: en-0212
+    lang: en
+    rank: 4
+    answer: ISTHMUS
+    clue: A narrow strip of land joining two larger land areas
+    fact: 
+    tiles:
+    - I
+    - S
+    - T
+    - H
+    - M
+    - U
+    - S
+  - id: en-0213
+    lang: en
+    rank: 4
+    answer: JAGUAR
+    clue: A powerful spotted big cat of Central and South American rainforests
+    fact: Unlike most cats, it is a strong swimmer that enjoys water.
+    tiles:
+    - J
+    - A
+    - G
+    - U
+    - A
+    - R
+  - id: en-0214
+    lang: en
+    rank: 4
+    answer: LUMINOUS
+    clue: Giving off light; glowing brightly in the dark
+    fact: 
+    tiles:
+    - L
+    - U
+    - M
+    - I
+    - N
+    - O
+    - U
+    - S
+  - id: en-0215
+    lang: en
+    rank: 4
+    answer: MANUSCRIPT
+    clue: A book or document written by hand, or an author's draft
+    fact: 
+    tiles:
+    - M
+    - A
+    - N
+    - U
+    - S
+    - C
+    - R
+    - I
+    - P
+    - T
+  - id: en-0216
+    lang: en
+    rank: 4
+    answer: NOSTALGIA
+    clue: A warm, wistful longing for happy times in the past
+    fact: 
+    tiles:
+    - N
+    - O
+    - S
+    - T
+    - A
+    - L
+    - G
+    - I
+    - A
+  - id: en-0217
+    lang: en
+    rank: 4
+    answer: ORCHESTRA
+    clue: A large group of musicians playing strings, brass, woodwind and percussion
+    fact: 
+    tiles:
+    - O
+    - R
+    - C
+    - H
+    - E
+    - S
+    - T
+    - R
+    - A
+  - id: en-0218
+    lang: en
+    rank: 4
+    answer: PLATYPUS
+    clue: An egg-laying mammal with a duck-like bill and webbed feet
+    fact: Males have venomous spurs on their back legs.
+    tiles:
+    - P
+    - L
+    - A
+    - T
+    - Y
+    - P
+    - U
+    - S
+  - id: en-0219
+    lang: en
+    rank: 4
+    answer: PERISCOPE
+    clue: A tube with mirrors that lets submarine crews see above the water
+    fact: 
+    tiles:
+    - P
+    - E
+    - R
+    - I
+    - S
+    - C
+    - O
+    - P
+    - E
+  - id: en-0220
+    lang: en
+    rank: 4
+    answer: RESILIENT
+    clue: Able to bounce back quickly after hardship or damage
+    fact: 
+    tiles:
+    - R
+    - E
+    - S
+    - I
+    - L
+    - I
+    - E
+    - N
+    - T
+  - id: en-0221
+    lang: en
+    rank: 4
+    answer: SYMPHONY
+    clue: A long piece of music for a full orchestra, usually in four movements
+    fact: 
+    tiles:
+    - S
+    - Y
+    - M
+    - P
+    - H
+    - O
+    - N
+    - Y
+  - id: en-0222
+    lang: en
+    rank: 4
+    answer: TARANTULA
+    clue: A large, hairy spider found in warm parts of the world
+    fact: 
+    tiles:
+    - T
+    - A
+    - R
+    - A
+    - N
+    - T
+    - U
+    - L
+    - A
+  - id: en-0223
+    lang: en
+    rank: 4
+    answer: UMPIRE
+    clue: An official who watches a game and enforces its rules
+    fact: 
+    tiles:
+    - U
+    - M
+    - P
+    - I
+    - R
+    - E
+  - id: en-0224
+    lang: en
+    rank: 4
+    answer: VOLUNTEER
+    clue: Someone who offers to do work freely, without being paid
+    fact: 
+    tiles:
+    - V
+    - O
+    - L
+    - U
+    - N
+    - T
+    - E
+    - E
+    - R
+  - id: en-0225
+    lang: en
+    rank: 4
+    answer: WILDERNESS
+    clue: A vast natural region untouched by farms, roads or towns
+    fact: 
+    tiles:
+    - W
+    - I
+    - L
+    - D
+    - E
+    - R
+    - N
+    - E
+    - S
+    - S
+  - id: en-0226
+    lang: en
+    rank: 4
+    answer: ARCHITECT
+    clue: A person who designs buildings and oversees their construction
+    fact: 
+    tiles:
+    - A
+    - R
+    - C
+    - H
+    - I
+    - T
+    - E
+    - C
+    - T
+  - id: en-0227
+    lang: en
+    rank: 4
+    answer: BAROMETER
+    clue: An instrument that measures air pressure to help forecast weather
+    fact: 
+    tiles:
+    - B
+    - A
+    - R
+    - O
+    - M
+    - E
+    - T
+    - E
+    - R
+  - id: en-0228
+    lang: en
+    rank: 4
+    answer: CATAPULT
+    clue: An ancient war machine for hurling heavy stones at walls
+    fact: 
+    tiles:
+    - C
+    - A
+    - T
+    - A
+    - P
+    - U
+    - L
+    - T
+  - id: en-0229
+    lang: en
+    rank: 4
+    answer: DETECTIVE
+    clue: Someone who investigates crimes and gathers clues to solve mysteries
+    fact: 
+    tiles:
+    - D
+    - E
+    - T
+    - E
+    - C
+    - T
+    - I
+    - V
+    - E
+  - id: en-0230
+    lang: en
+    rank: 4
+    answer: EXPEDITION
+    clue: An organised journey made by a group for exploration or research
+    fact: 
+    tiles:
+    - E
+    - X
+    - P
+    - E
+    - D
+    - I
+    - T
+    - I
+    - O
+    - N
+  - id: en-0231
+    lang: en
+    rank: 4
+    answer: FORTRESS
+    clue: A heavily protected stronghold built to withstand attack
+    fact: 
+    tiles:
+    - F
+    - O
+    - R
+    - T
+    - R
+    - E
+    - S
+    - S
+  - id: en-0232
+    lang: en
+    rank: 4
+    answer: GRATITUDE
+    clue: The feeling of being thankful and wanting to show it
+    fact: 
+    tiles:
+    - G
+    - R
+    - A
+    - T
+    - I
+    - T
+    - U
+    - D
+    - E
+  - id: en-0233
+    lang: en
+    rank: 4
+    answer: HIEROGLYPH
+    clue: A picture symbol used in ancient Egyptian writing
+    fact: A carved stone found in 1799 helped experts finally read them.
+    tiles:
+    - H
+    - I
+    - E
+    - R
+    - O
+    - G
+    - L
+    - Y
+    - P
+    - H
+  - id: en-0234
+    lang: en
+    rank: 4
+    answer: INSOMNIA
+    clue: The condition of being unable to fall or stay asleep
+    fact: 
+    tiles:
+    - I
+    - N
+    - S
+    - O
+    - M
+    - N
+    - I
+    - A
+  - id: en-0235
+    lang: en
+    rank: 4
+    answer: MERIDIAN
+    clue: An imaginary line running from the North Pole to the South Pole
+    fact: 
+    tiles:
+    - M
+    - E
+    - R
+    - I
+    - D
+    - I
+    - A
+    - N
+  - id: en-0236
+    lang: en
+    rank: 4
+    answer: NEBULA
+    clue: A vast cloud of gas and dust in space where stars can form
+    fact: 
+    tiles:
+    - N
+    - E
+    - B
+    - U
+    - L
+    - A
+  - id: en-0237
+    lang: en
+    rank: 4
+    answer: PENDULUM
+    clue: A weight swinging freely back and forth, often used in old clocks
+    fact: 
+    tiles:
+    - P
+    - E
+    - N
+    - D
+    - U
+    - L
+    - U
+    - M
+  - id: en-0238
+    lang: en
+    rank: 4
+    answer: SILHOUETTE
+    clue: A dark outline of a shape seen against a bright background
+    fact: 
+    tiles:
+    - S
+    - I
+    - L
+    - H
+    - O
+    - U
+    - E
+    - T
+    - T
+    - E
+  - id: en-0239
+    lang: en
+    rank: 4
+    answer: TELEPATHY
+    clue: Supposed sharing of thoughts directly from one mind to another
+    fact: 
+    tiles:
+    - T
+    - E
+    - L
+    - E
+    - P
+    - A
+    - T
+    - H
+    - Y
+  - id: en-0240
+    lang: en
+    rank: 4
+    answer: MIGRATION
+    clue: The seasonal journey of animals from one region to another
+    fact: Arctic terns fly from pole to pole and back every year.
+    tiles:
+    - M
+    - I
+    - G
+    - R
+    - A
+    - T
+    - I
+    - O
+    - N

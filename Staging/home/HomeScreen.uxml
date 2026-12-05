@@ -1,0 +1,90 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
+    <!-- Home [04]. Icons and the Lumi owl are drawn in code (LumiIcon / LumiOwl) into the *-icon and owl-slot elements. -->
+    <ui:VisualElement name="root" class="lumi-root theme-night-sky">
+        <ui:VisualElement name="safe" class="safe">
+            <ui:VisualElement class="page hp-page">
+                <ui:VisualElement name="home-stack" class="hp-stack">
+                    <ui:VisualElement class="top-bar hp-item">
+                        <ui:Button name="settings" class="icon-btn hp-icon-btn">
+                            <ui:VisualElement name="settings-icon" class="hp-icon" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="sparks-pill" class="pill hp-pill">
+                            <ui:VisualElement class="coin hp-coin" picking-mode="Ignore" />
+                            <ui:Label name="sparks" text="0" class="display hp-pill-count" picking-mode="Ignore" />
+                            <ui:VisualElement class="hp-pill-plus" picking-mode="Ignore">
+                                <ui:VisualElement name="plus-icon" class="hp-icon hp-icon-small" picking-mode="Ignore" />
+                            </ui:VisualElement>
+                        </ui:Button>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement name="hero" class="hp-hero hp-item">
+                        <ui:VisualElement class="hp-star" picking-mode="Ignore" style="left: 30px; top: 0;" />
+                        <ui:VisualElement class="hp-star hp-star-big" picking-mode="Ignore" style="right: 40px; top: 60px;" />
+                        <ui:VisualElement class="hp-star hp-star-small" picking-mode="Ignore" style="right: 170px; top: 300px;" />
+                        <ui:VisualElement class="hp-star" picking-mode="Ignore" style="left: 110px; top: 270px;" />
+                        <ui:VisualElement name="owl-slot" class="hp-owl-slot" picking-mode="Ignore" />
+                        <ui:VisualElement class="hp-title-row" picking-mode="Ignore">
+                            <ui:Label text="Lumi" class="display hp-title" />
+                            <ui:Label text="Words" class="display hp-title hp-title-accent" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement name="rank-card" class="hp-rank-card hp-item">
+                        <ui:VisualElement class="hp-rank-head">
+                            <ui:Label name="rank-name" text="RANK 1 · STARGAZER" class="hp-rank-label" />
+                            <ui:Label name="rank-count" text="Word 1 of 60" class="hp-rank-label hp-rank-count" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="hp-bar">
+                            <ui:VisualElement name="rank-fill" class="hp-bar-fill" />
+                        </ui:VisualElement>
+                        <ui:VisualElement class="hp-rank-next-row">
+                            <ui:Label name="rank-next" text="60 words until you reach" class="hp-rank-next" />
+                            <ui:Label name="rank-next-name" text="Moonwatcher" class="hp-rank-next hp-rank-next-name" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:Button name="play" class="btn btn-primary hp-play hp-item">
+                        <ui:VisualElement name="play-icon" class="hp-icon hp-play-icon" picking-mode="Ignore" />
+                        <ui:Label name="play-label" text="Play word 1" class="hp-play-label" picking-mode="Ignore" />
+                    </ui:Button>
+
+                    <ui:VisualElement name="home-grid" class="hp-grid hp-item">
+                        <ui:Button name="starmap" class="hp-tile">
+                            <ui:VisualElement name="starmap-icon" class="hp-icon hp-tile-icon" picking-mode="Ignore" />
+                            <ui:Label text="Star map" class="hp-tile-label" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="gift" class="hp-tile">
+                            <ui:VisualElement name="gift-icon" class="hp-icon hp-tile-icon" picking-mode="Ignore" />
+                            <ui:Label text="Daily gift" class="hp-tile-label" picking-mode="Ignore" />
+                            <ui:VisualElement name="gift-dot" class="hp-dot" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="trophies" class="hp-tile">
+                            <ui:VisualElement name="trophies-icon" class="hp-icon hp-tile-icon" picking-mode="Ignore" />
+                            <ui:Label text="Trophies" class="hp-tile-label" picking-mode="Ignore" />
+                        </ui:Button>
+                        <ui:Button name="shop" class="hp-tile">
+                            <ui:VisualElement name="shop-icon" class="hp-icon hp-tile-icon" picking-mode="Ignore" />
+                            <ui:Label text="Shop" class="hp-tile-label" picking-mode="Ignore" />
+                        </ui:Button>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:Label name="toast" text="Coming soon" class="toast" />
+
+        <!-- Confirm exit dialog (Android back on Home) -->
+        <ui:VisualElement name="exit-confirm" class="overlay">
+            <ui:VisualElement class="overlay-card hp-dialog">
+                <ui:VisualElement name="exit-owl-slot" class="hp-dialog-owl" picking-mode="Ignore" />
+                <ui:Label text="Leave Lumi Words?" class="display hp-dialog-title" />
+                <ui:Label text="Your progress is saved. Lumi will keep your stars lit until you come back." class="hp-dialog-msg" />
+                <ui:VisualElement class="hp-dialog-buttons">
+                    <ui:Button name="exit-no" text="Keep playing" class="btn btn-primary hp-dialog-btn" />
+                    <ui:Button name="exit-yes" text="Exit game" class="btn hp-dialog-btn hp-dialog-btn-secondary" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

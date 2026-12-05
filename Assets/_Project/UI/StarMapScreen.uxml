@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
+    <ui:VisualElement name="root" class="lumi-root theme-night-sky">
+        <ui:VisualElement name="safe" class="safe">
+            <ui:VisualElement class="page" style="padding-bottom: 0;">
+                <ui:VisualElement class="top-bar">
+                    <ui:Button name="back" text="&lt;" class="icon-btn" />
+                    <ui:Label text="Star map" class="display screen-title" />
+                    <ui:VisualElement class="pill">
+                        <ui:VisualElement class="coin" />
+                        <ui:Label name="sparks" text="0" class="display" style="font-size: 50px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:ListView name="map" class="map-list" />
+            </ui:VisualElement>
+            <ui:VisualElement class="map-bottom">
+                <ui:VisualElement style="flex-grow: 1;">
+                    <ui:Label name="map-rank" text="Stargazer" class="display" style="font-size: 52px; flex-shrink: 0;" />
+                    <ui:Label name="map-progress" text="Word 1 of 60" class="muted" style="font-size: 34px; flex-shrink: 0;" />
+                    <ui:VisualElement class="bar"><ui:VisualElement name="map-bar" class="bar-fill" /></ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Button name="map-play" text="Play" class="btn btn-primary map-play" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="toast" text="" class="toast" />
+    </ui:VisualElement>
+</ui:UXML>

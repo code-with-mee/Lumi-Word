@@ -179,3 +179,28 @@ Button { transition-property: scale, translate, background-color, opacity, borde
 .settings-row.danger .settings-row-title { color: #FF8A7A; }
 .km-font, .km-font Label { -unity-font: url("project://database/Assets/_Project/Fonts/NotoSansKhmer/NotoSansKhmer-Variable.ttf"); -unity-font-style: normal; }
 .badge.infinite { font-size: 54px; padding-bottom: 6px; }
+
+/* Rank up [09] */
+.rankup-stars { flex-direction: row; justify-content: center; align-items: center; margin: 50px 0 20px 0; }
+.rk-star { width: 60px; height: 60px; margin: 0 22px; border-radius: 30px; background-color: var(--accent); rotate: 45deg;
+    transition-property: scale, opacity; transition-duration: 0.35s, 0.3s; transition-timing-function: ease-out-back, ease-out; }
+.rk-star.big { width: 96px; height: 96px; border-radius: 20px; background-color: var(--accent2); }
+.rk-star.enter { scale: 0 0; opacity: 0; transition-duration: 0s, 0s; }
+.rankup-title { font-size: 76px; -unity-text-align: middle-center; white-space: normal; }
+
+/* Star map [05] */
+.map-list { flex-grow: 1; margin-top: 20px; }
+.map-list .unity-scroll-view__content-container { padding-bottom: 60px; }
+.map-row { height: 250px; overflow: visible; }
+.unity-list-view__item { overflow: visible; background-color: rgba(0,0,0,0); }
+.map-banner { position: absolute; left: 0; right: 0; top: 0; -unity-text-align: middle-center; font-size: 32px; color: var(--accent2); -unity-font-style: bold; letter-spacing: 3px; }
+.map-node { position: absolute; top: 64px; width: 140px; height: 140px; border-radius: 70px; font-size: 48px; -unity-font-style: bold;
+    -unity-font: url("project://database/Assets/_Project/Fonts/Baloo2/Baloo2-Variable.ttf"); }
+.map-node.solved { background-color: var(--accent); color: var(--on-accent); }
+.map-node.current { background-color: var(--bg); color: var(--accent); border-width: 10px; border-color: var(--accent); scale: 1.12 1.12; }
+.map-node.locked { background-color: var(--surface); color: var(--muted); border-width: 4px; border-color: var(--surface2); }
+.map-bottom { flex-shrink: 0; flex-direction: row; align-items: center; padding: 40px 56px 64px 56px; background-color: var(--surface);
+    border-top-left-radius: 70px; border-top-right-radius: 70px; }
+.map-play { width: 340px; height: 160px; margin-left: 30px; }
+.bar { flex-shrink: 0; height: 22px; border-radius: 11px; background-color: var(--surface2); margin-top: 16px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 11px; background-color: var(--accent); width: 0; transition-property: width; transition-duration: 0.6s; transition-timing-function: ease-out-cubic; }

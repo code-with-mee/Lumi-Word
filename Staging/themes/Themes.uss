@@ -1,0 +1,56 @@
+/* Lumi Words — themes (F-E1, F-E2) and live background layer (F-E3..F-E6).
+   Load AFTER Lumi.uss (second <Style> in each UXML, or append to the end of Lumi.uss).
+   Palettes follow mockup artboard 18 "Theme & Live Background" (ThemeLab).
+   Every theme defines the same 10 UI tokens as .theme-night-sky in Lumi.uss, plus 6 scene tokens
+   read by LiveBackground: --bg-a (gradient top), --bg-b (gradient bottom), --star, --fx-a, --fx-b, --fx-alpha.
+   Keep the scene tokens in sync with ThemeService.Palette() (the C# fallback). */
+
+/* ---------- Night Sky: scene tokens only (UI tokens live in Lumi.uss) ---------- */
+.theme-night-sky {
+    --bg-a: #0B1031; --bg-b: #1E2A5E; --star: #F3F1EA; --fx-a: #FFB547; --fx-b: #7FB2FF; --fx-alpha: 1;
+}
+
+/* ---------- Daybreak: warm light dawn, dark text ---------- */
+.theme-daybreak {
+    --bg: #FFF4E8; --surface: #FFFFFF; --surface2: #F6E3D3; --text: #2A1E3B; --muted: #66566E;
+    --accent: #FF6F59; --accent-shadow: #D9503C; --on-accent: #2A1E3B; --accent2: #3E8E9E; --key-shadow: #E7CDB8;
+    --bg-a: #FBEFEA; --bg-b: #FFDDC2; --star: #FFB547; --fx-a: #FF6F59; --fx-b: #3E8E9E; --fx-alpha: 1.15;
+}
+
+/* ---------- Aurora: deep teal, mint and violet ---------- */
+.theme-aurora {
+    --bg: #062A2E; --surface: #0D3B40; --surface2: #155159; --text: #EAFBF6; --muted: #9CC9C0;
+    --accent: #6EF0B5; --accent-shadow: #3FB884; --on-accent: #062A2E; --accent2: #B794FF; --key-shadow: #04201F;
+    --bg-a: #03191D; --bg-b: #0A3B3D; --star: #EAFBF6; --fx-a: #6EF0B5; --fx-b: #B794FF; --fx-alpha: 1;
+}
+
+/* ---------- Per-theme overrides for colours that Lumi.uss hard-codes for Night Sky ---------- */
+.theme-daybreak .btn-primary:hover { background-color: #FF8571; }
+.theme-daybreak .tile:hover, .theme-daybreak .hint-row:hover { background-color: #EFD3BD; }
+.theme-daybreak .overlay { background-color: rgba(42, 30, 59, 0.78); }
+.theme-daybreak .sheet-scrim { background-color: rgba(42, 30, 59, 0.55); }
+.theme-daybreak .settings-row.danger .settings-row-title { color: #C8432E; }
+
+.theme-aurora .btn-primary:hover { background-color: #8FF5C6; }
+.theme-aurora .tile:hover, .theme-aurora .hint-row:hover { background-color: #1C626B; }
+.theme-aurora .overlay { background-color: rgba(2, 20, 22, 0.88); }
+.theme-aurora .sheet-scrim { background-color: rgba(2, 20, 22, 0.7); }
+
+/* ---------- Smooth theme switch (F-E2): ThemeService adds .theme-fade to the root for ~0.6 s ---------- */
+.theme-fade, .theme-fade * {
+    transition-property: background-color, color, border-color, -unity-background-image-tint-color;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-in-out;
+}
+
+/* ---------- Live background (LiveBackground.cs): first child of .lumi-root, behind .safe ---------- */
+.live-bg { position: absolute; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden; }
+.live-bg-layer { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.live-bg-letter { position: absolute; left: 0; top: 0; margin: 0; padding: 0; -unity-font-style: bold; -unity-text-align: middle-center; }
+
+/* ---------- Theme picker rows (ThemeService.BuildPicker, Settings [13]) ---------- */
+.theme-row { padding: 18px 30px; }
+.theme-swatch { width: 170px; height: 130px; border-radius: 30px; margin-right: 36px; flex-direction: row; align-items: flex-end; justify-content: center; padding-bottom: 22px; flex-shrink: 0; }
+.theme-swatch-dot { width: 36px; height: 36px; border-radius: 10px; margin: 0 5px; }
+.theme-row-text { flex-grow: 1; flex-shrink: 1; }
+.theme-row-text .settings-row-sub { -unity-text-align: middle-left; white-space: normal; }
