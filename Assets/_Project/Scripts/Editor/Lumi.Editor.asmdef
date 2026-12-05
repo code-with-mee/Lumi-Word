@@ -1,0 +1,7 @@
+{
+  "name": "Lumi.Editor",
+  "rootNamespace": "Lumi.Editor",
+  "references": ["Lumi.Core", "Lumi.Data", "Lumi.Gameplay", "Lumi.UI"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}

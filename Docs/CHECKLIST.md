@@ -28,25 +28,25 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 ### 0.2 Project setup
 - [x] Unity 6000.6 project created (2D, URP)
 - [x] Unity Pipeline package installed & Editor connected
-- [ ] `git init` (local only, D11), add Unity `.gitignore` (exclude `Library/`, `Temp/`, `Logs/`, `UserSettings/`, `Reference/`)
+- [x] `git init` (local only, D11), add Unity `.gitignore` (exclude `Library/`, `Temp/`, `Logs/`, `UserSettings/`, `Reference/`)
 - [ ] Set up Git LFS for art/audio (`*.png *.psd *.wav *.ogg *.ttf`)
-- [ ] First commit; set up a regular folder backup (no remote)
-- [ ] Create folder structure `Assets/_Project/{Scenes,Scripts,Prefabs,Art,Audio,Data,Fonts}`
-- [ ] Create assembly definitions (`Lumi.Core`, `Lumi.Data`, `Lumi.Gameplay`, `Lumi.UI`, `Lumi.Services`, `Lumi.Editor`, tests)
-- [ ] Remove template/Welcome content not needed
+- [x] First commit; set up a regular folder backup (no remote)
+- [x] Create folder structure `Assets/_Project/{Scenes,Scripts,Prefabs,Art,Audio,Data,Fonts}`
+- [x] Create assembly definitions (`Lumi.Core`, `Lumi.Data`, `Lumi.Gameplay`, `Lumi.UI`, `Lumi.Services`, `Lumi.Editor`, tests)
+- [x] Remove template/Welcome content not needed
 - [ ] Install packages: TextMeshPro, Localization, Mobile Notifications (later)
-- [ ] Import fonts Baloo 2 + Nunito, create TMP font assets (with accented glyphs É È Ê À Ç Ñ Ü Ö…)
-- [ ] Import a Khmer font (Noto Sans Khmer or Kantumruy Pro); test TMP Khmer shaping with sample clusters
+- [x] Import fonts Baloo 2 + Nunito, create TMP font assets (with accented glyphs É È Ê À Ç Ñ Ü Ö…)
+- [x] Import a Khmer font (Noto Sans Khmer or Kantumruy Pro); test TMP Khmer shaping with sample clusters
 
 ### 0.3 Editor & player settings (Editor-first, D12)
-- [ ] Company `ftsdm14`, Product `Lumi Words`, Version `0.1.0`
-- [ ] Package name → `com.ftsdm14.lumi` (D2)
-- [ ] **Default orientation: Portrait** (currently AutoRotation); Upside Down ✘, Landscape Left ✘, Landscape Right ✘
-- [ ] Game view: add 1080×1920 portrait and 1080×2400 portrait resolutions
+- [x] Company `ftsdm14`, Product `Lumi Words`, Version `0.1.0`
+- [x] Package name → `com.ftsdm14.lumi` (D2)
+- [x] **Default orientation: Portrait** (currently AutoRotation); Upside Down ✘, Landscape Left ✘, Landscape Right ✘
+- [x] Game view: add 1080×1920 portrait and 1080×2400 portrait resolutions
 - [ ] Device Simulator presets: 720×1280, 1080×1920, 1080×2340, 1080×2400, 1440×3200, tablet 1536×2048
-- [ ] Active Input Handling = Input System Package (mouse = touch in Editor)
+- [x] Active Input Handling = Input System Package (mouse = touch in Editor)
 - [ ] Quality: single "Mobile" level (no shadows, MSAA off); Physics 2D auto-simulation off
-- [ ] `Application.targetFrameRate = 60` in bootstrap
+- [x] `Application.targetFrameRate = 60` in bootstrap
 - [ ] *(Moved to Phase 15: Android Build Support, switch target to Android, IL2CPP/ARM64, AAB, keystore, device build)*
 
 **Exit criteria:** project in local git, opens clean with 0 console errors, folder structure in place, Game view runs in portrait 1080×1920.
@@ -55,19 +55,19 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 
 ## Phase 1 — Core architecture
 
-- [ ] Scenes: `Boot`, `Main`, `Game` added to Build Settings
-- [ ] `GameBootstrap` (loads save, config, word packs, then Main)
-- [ ] `ServiceLocator` / simple DI for services
+- [x] Scenes: `Boot`, `Main`, `Game` added to Build Settings
+- [x] `GameBootstrap` (loads save, config, word packs, then Main)
+- [x] `ServiceLocator` / simple DI for services
 - [ ] `ScreenManager` with push / pop / replace + popup layer (F-D6)
 - [ ] `UIScreen` & `UIPopup` base classes with open/close animations (F-I5)
-- [ ] Canvas setup: Scale With Screen Size 1080×1920, match 0.5
-- [ ] `SafeArea` component (F-L4)
-- [ ] `SaveService`: JSON, versioned, write-temp-then-swap (F-K1)
-- [ ] `PlayerData` model (progress, sparks, free letters, streak, settings, gift state)
-- [ ] `GameConfig` ScriptableObject for all tunable numbers (F-B8)
-- [ ] `EventBus` for decoupled events (WordSolved, SparksChanged, ThemeChanged…)
+- [x] Canvas setup: Scale With Screen Size 1080×1920, match 0.5
+- [x] `SafeArea` component (F-L4)
+- [x] `SaveService`: JSON, versioned, write-temp-then-swap (F-K1)
+- [x] `PlayerData` model (progress, sparks, free letters, streak, settings, gift state)
+- [x] `GameConfig` ScriptableObject for all tunable numbers (F-B8)
+- [x] `EventBus` for decoupled events (WordSolved, SparksChanged, ThemeChanged…)
 - [ ] Android back-button handling routed through ScreenManager (F-D6)
-- [ ] EditMode tests for SaveService & PlayerData
+- [x] EditMode tests for SaveService & PlayerData
 
 **Exit criteria:** Boot → Main loads; data saves/loads across restarts; tests green.
 
@@ -75,16 +75,16 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 
 ## Phase 2 — Word content pipeline
 
-- [ ] `WordEntry` model `{id, clue, answer, rank, lang, fact}` (F-H1)
-- [ ] `WordPack` ScriptableObject per language × rank (F-H2)
-- [ ] CSV/JSON → WordPack importer (Editor menu) (F-H2)
+- [x] `WordEntry` model `{id, clue, answer, rank, lang, fact}` (F-H1)
+- [x] `WordPack` ScriptableObject per language × rank (F-H2)
+- [x] CSV/JSON → WordPack importer (Editor menu) (F-H2)
 - [ ] Content validator: length, letters, duplicates, banned words, empty clues (F-H3)
-- [ ] Distractor generator using letter frequency per language (F-H4)
-- [ ] Unit tests: every answer spellable from its generated dock
-- [ ] Write/license **test pack**: 60 EN words for rank 1 (F-H5)
-- [ ] Khmer tokeniser: split words into syllable/cluster tiles; validator for clusters (F-H6)
-- [ ] Small Khmer test pack (20 words) to prove tiles & rendering (F-H6)
-- [ ] Record source & licence for each pack (F-H5)
+- [x] Distractor generator using letter frequency per language (F-H4)
+- [x] Unit tests: every answer spellable from its generated dock
+- [x] Write/license **test pack**: 60 EN words for rank 1 (F-H5)
+- [x] Khmer tokeniser: split words into syllable/cluster tiles; validator for clusters (F-H6)
+- [x] Small Khmer test pack (20 words) to prove tiles & rendering (F-H6)
+- [x] Record source & licence for each pack (F-H5)
 
 **Exit criteria:** test pack imports and validates with 0 errors.
 
@@ -92,19 +92,19 @@ don't start the next phase until they pass. Feature IDs (F-xx) link to [FEATURES
 
 ## Phase 3 — Core gameplay prototype (Game scene)
 
-- [ ] Clue card UI (F-A1)
-- [ ] Answer slots prefab with states: empty / active / filled / hint (F-A2)
-- [ ] Letter tile prefab + dock grid 2×6 (F-A3)
-- [ ] `GameSession`: current word, slot state, dock state
-- [ ] Tap tile → place; tap slot → return (F-A4)
-- [ ] Erase button (F-A5)
+- [x] Clue card UI (F-A1)
+- [x] Answer slots prefab with states: empty / active / filled / hint (F-A2)
+- [x] Letter tile prefab + dock grid 2×6 (F-A3)
+- [x] `GameSession`: current word, slot state, dock state
+- [x] Tap tile → place; tap slot → return (F-A4)
+- [x] Erase button (F-A5)
 - [ ] Shuffle button with animation (F-A6)
-- [ ] Auto-check + Check button; wrong = shake & keep (F-A7)
-- [ ] Simple solved state → next word
-- [ ] Save & resume current word mid-play (F-A10)
+- [x] Auto-check + Check button; wrong = shake & keep (F-A7)
+- [x] Simple solved state → next word
+- [x] Save & resume current word mid-play (F-A10)
 - [ ] PlayMode tests: place/return/erase never lose letters
-- [ ] Play 60 test words start to finish **in the Editor**
-- [ ] Play the Khmer test words with cluster tiles in the Editor
+- [x] Play 60 test words start to finish **in the Editor**
+- [x] Play the Khmer test words with cluster tiles in the Editor
 
 **Exit criteria:** full rank of test words playable in the Editor (portrait Game view), no stuck states.
 

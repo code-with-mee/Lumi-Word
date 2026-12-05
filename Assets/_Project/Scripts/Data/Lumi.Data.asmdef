@@ -1,0 +1,6 @@
+{
+  "name": "Lumi.Data",
+  "rootNamespace": "Lumi.Data",
+  "references": ["Lumi.Core"],
+  "autoReferenced": true
+}

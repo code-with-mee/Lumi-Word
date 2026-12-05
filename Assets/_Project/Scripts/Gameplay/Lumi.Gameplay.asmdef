@@ -1,0 +1,6 @@
+{
+  "name": "Lumi.Gameplay",
+  "rootNamespace": "Lumi.Gameplay",
+  "references": ["Lumi.Core", "Lumi.Data"],
+  "autoReferenced": true
+}

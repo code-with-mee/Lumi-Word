@@ -1,0 +1,51 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
+    <ui:VisualElement name="root" class="lumi-root theme-night-sky">
+        <ui:VisualElement name="safe" class="safe">
+            <ui:VisualElement class="page">
+                <ui:VisualElement class="top-bar">
+                    <ui:Button name="pause" text="II" class="icon-btn" />
+                    <ui:VisualElement class="top-title">
+                        <ui:Label name="word-no" text="Word 1" class="display" style="font-size: 54px;" />
+                        <ui:Label name="rank" text="RANK 1" class="muted" style="font-size: 32px; -unity-font-style: bold;" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="pill">
+                        <ui:VisualElement class="coin" />
+                        <ui:Label name="sparks" text="0" class="display" style="font-size: 50px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="clue-card" class="clue-card">
+                    <ui:Label name="clue-tag" text="CLUE · 6 LETTERS" class="clue-tag" />
+                    <ui:Label name="clue" text="Clue text" class="clue" />
+                </ui:VisualElement>
+                <ui:VisualElement name="slots" class="slots" />
+                <ui:Label name="hint-note" text="Blue letters were revealed by a hint" class="hint-note" />
+                <ui:VisualElement class="spacer" />
+                <ui:VisualElement name="dock" class="dock" />
+                <ui:VisualElement class="actions">
+                    <ui:Button name="hints" text="Hint" class="action" />
+                    <ui:Button name="erase" text="Erase" class="action" />
+                    <ui:Button name="shuffle" text="Shuffle" class="action" />
+                    <ui:Button name="check" text="Check" class="action check" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="toast" text="Not quite" class="toast" />
+        <ui:VisualElement name="solved" class="overlay">
+            <ui:VisualElement class="overlay-card">
+                <ui:Label text="Star lit!" class="overlay-title display" />
+                <ui:Label name="solved-word" text="WORD" class="solved-word display" />
+                <ui:Label name="solved-reward" text="+25 sparks" class="solved-reward" />
+                <ui:Label name="solved-fact" text="" class="solved-fact" />
+                <ui:Button name="next" text="Next word" class="btn btn-primary" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="done" class="overlay">
+            <ui:VisualElement class="overlay-card">
+                <ui:Label text="All words solved!" class="overlay-title display" style="font-size: 80px;" />
+                <ui:Label text="More words are coming soon." class="solved-fact" />
+                <ui:Button name="done-home" text="Back to home" class="btn btn-primary" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

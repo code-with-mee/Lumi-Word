@@ -1,0 +1,785 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e81f86f35f2354ff791f97783198d3fa, type: 3}
+  m_Name: WordPack_en
+  m_EditorClassIdentifier: Lumi.Data::Lumi.Data.WordPack
+  language: en
+  source: en_test_rank1.csv
+  words:
+  - id: en-0001
+    lang: en
+    rank: 1
+    answer: BEACON
+    clue: A light or fire set up high as a signal or a warning
+    fact: Hilltop fires were once used to pass warnings across whole countries in a few hours.
+    tiles:
+    - B
+    - E
+    - A
+    - C
+    - O
+    - N
+  - id: en-0002
+    lang: en
+    rank: 1
+    answer: FERRY
+    clue: A boat that carries people and cars across water, back and forth
+    fact: 
+    tiles:
+    - F
+    - E
+    - R
+    - R
+    - Y
+  - id: en-0003
+    lang: en
+    rank: 1
+    answer: OWL
+    clue: A night bird with big round eyes that can turn its head far around
+    fact: Many owls can turn their heads about 270 degrees.
+    tiles:
+    - O
+    - W
+    - L
+  - id: en-0004
+    lang: en
+    rank: 1
+    answer: STAR
+    clue: A huge ball of burning gas that looks like a tiny dot of light at night
+    fact: 
+    tiles:
+    - S
+    - T
+    - A
+    - R
+  - id: en-0005
+    lang: en
+    rank: 1
+    answer: BREAD
+    clue: A baked food made from flour, water and yeast
+    fact: 
+    tiles:
+    - B
+    - R
+    - E
+    - A
+    - D
+  - id: en-0006
+    lang: en
+    rank: 1
+    answer: CANDLE
+    clue: A stick of wax with a wick that you light for a small flame
+    fact: 
+    tiles:
+    - C
+    - A
+    - N
+    - D
+    - L
+    - E
+  - id: en-0007
+    lang: en
+    rank: 1
+    answer: GARDEN
+    clue: A piece of land where flowers or vegetables are grown
+    fact: 
+    tiles:
+    - G
+    - A
+    - R
+    - D
+    - E
+    - N
+  - id: en-0008
+    lang: en
+    rank: 1
+    answer: PLANET
+    clue: A large round world that moves around a star
+    fact: 
+    tiles:
+    - P
+    - L
+    - A
+    - N
+    - E
+    - T
+  - id: en-0009
+    lang: en
+    rank: 1
+    answer: RIVER
+    clue: A long stream of fresh water that flows to the sea
+    fact: 
+    tiles:
+    - R
+    - I
+    - V
+    - E
+    - R
+  - id: en-0010
+    lang: en
+    rank: 1
+    answer: PENCIL
+    clue: A writing tool with a grey core that can be rubbed out
+    fact: 
+    tiles:
+    - P
+    - E
+    - N
+    - C
+    - I
+    - L
+  - id: en-0011
+    lang: en
+    rank: 1
+    answer: WINDOW
+    clue: A glass opening in a wall that lets in light
+    fact: 
+    tiles:
+    - W
+    - I
+    - N
+    - D
+    - O
+    - W
+  - id: en-0012
+    lang: en
+    rank: 1
+    answer: CLOUD
+    clue: A white or grey shape of tiny water drops floating in the sky
+    fact: 
+    tiles:
+    - C
+    - L
+    - O
+    - U
+    - D
+  - id: en-0013
+    lang: en
+    rank: 1
+    answer: MIRROR
+    clue: A shiny surface that shows your own reflection
+    fact: 
+    tiles:
+    - M
+    - I
+    - R
+    - R
+    - O
+    - R
+  - id: en-0014
+    lang: en
+    rank: 1
+    answer: BRIDGE
+    clue: Something built so people can cross over a river or road
+    fact: 
+    tiles:
+    - B
+    - R
+    - I
+    - D
+    - G
+    - E
+  - id: en-0015
+    lang: en
+    rank: 1
+    answer: HONEY
+    clue: A sweet golden food made by bees
+    fact: 
+    tiles:
+    - H
+    - O
+    - N
+    - E
+    - Y
+  - id: en-0016
+    lang: en
+    rank: 1
+    answer: ISLAND
+    clue: A piece of land with water all around it
+    fact: 
+    tiles:
+    - I
+    - S
+    - L
+    - A
+    - N
+    - D
+  - id: en-0017
+    lang: en
+    rank: 1
+    answer: JACKET
+    clue: A short coat you wear to stay warm
+    fact: 
+    tiles:
+    - J
+    - A
+    - C
+    - K
+    - E
+    - T
+  - id: en-0018
+    lang: en
+    rank: 1
+    answer: KETTLE
+    clue: A pot with a spout used to boil water
+    fact: 
+    tiles:
+    - K
+    - E
+    - T
+    - T
+    - L
+    - E
+  - id: en-0019
+    lang: en
+    rank: 1
+    answer: LEMON
+    clue: A sour yellow fruit
+    fact: 
+    tiles:
+    - L
+    - E
+    - M
+    - O
+    - N
+  - id: en-0020
+    lang: en
+    rank: 1
+    answer: MAGNET
+    clue: An object that pulls iron and steel toward it
+    fact: 
+    tiles:
+    - M
+    - A
+    - G
+    - N
+    - E
+    - T
+  - id: en-0021
+    lang: en
+    rank: 1
+    answer: NEST
+    clue: A home that birds build for their eggs
+    fact: 
+    tiles:
+    - N
+    - E
+    - S
+    - T
+  - id: en-0022
+    lang: en
+    rank: 1
+    answer: ORANGE
+    clue: A round fruit that shares its name with a colour
+    fact: 
+    tiles:
+    - O
+    - R
+    - A
+    - N
+    - G
+    - E
+  - id: en-0023
+    lang: en
+    rank: 1
+    answer: PILLOW
+    clue: A soft cushion for your head in bed
+    fact: 
+    tiles:
+    - P
+    - I
+    - L
+    - L
+    - O
+    - W
+  - id: en-0024
+    lang: en
+    rank: 1
+    answer: QUEEN
+    clue: A woman who rules a country, or the strongest chess piece
+    fact: 
+    tiles:
+    - Q
+    - U
+    - E
+    - E
+    - N
+  - id: en-0025
+    lang: en
+    rank: 1
+    answer: ROCKET
+    clue: A vehicle that blasts off into space
+    fact: 
+    tiles:
+    - R
+    - O
+    - C
+    - K
+    - E
+    - T
+  - id: en-0026
+    lang: en
+    rank: 1
+    answer: SHADOW
+    clue: The dark shape made when something blocks the light
+    fact: 
+    tiles:
+    - S
+    - H
+    - A
+    - D
+    - O
+    - W
+  - id: en-0027
+    lang: en
+    rank: 1
+    answer: TIGER
+    clue: A big wild cat with orange fur and black stripes
+    fact: 
+    tiles:
+    - T
+    - I
+    - G
+    - E
+    - R
+  - id: en-0028
+    lang: en
+    rank: 1
+    answer: UMBRELLA
+    clue: You open it over your head when it rains
+    fact: 
+    tiles:
+    - U
+    - M
+    - B
+    - R
+    - E
+    - L
+    - L
+    - A
+  - id: en-0029
+    lang: en
+    rank: 1
+    answer: VIOLIN
+    clue: A string instrument played with a bow under the chin
+    fact: 
+    tiles:
+    - V
+    - I
+    - O
+    - L
+    - I
+    - N
+  - id: en-0030
+    lang: en
+    rank: 1
+    answer: WHALE
+    clue: The largest animal in the sea; it breathes air
+    fact: 
+    tiles:
+    - W
+    - H
+    - A
+    - L
+    - E
+  - id: en-0031
+    lang: en
+    rank: 1
+    answer: ANCHOR
+    clue: A heavy metal hook that keeps a ship from drifting
+    fact: 
+    tiles:
+    - A
+    - N
+    - C
+    - H
+    - O
+    - R
+  - id: en-0032
+    lang: en
+    rank: 1
+    answer: BASKET
+    clue: A woven container for carrying things
+    fact: 
+    tiles:
+    - B
+    - A
+    - S
+    - K
+    - E
+    - T
+  - id: en-0033
+    lang: en
+    rank: 1
+    answer: CASTLE
+    clue: A large old stone building with towers and thick walls
+    fact: 
+    tiles:
+    - C
+    - A
+    - S
+    - T
+    - L
+    - E
+  - id: en-0034
+    lang: en
+    rank: 1
+    answer: DESERT
+    clue: A very dry place with little rain and lots of sand
+    fact: 
+    tiles:
+    - D
+    - E
+    - S
+    - E
+    - R
+    - T
+  - id: en-0035
+    lang: en
+    rank: 1
+    answer: ENGINE
+    clue: The part of a machine that makes it move
+    fact: 
+    tiles:
+    - E
+    - N
+    - G
+    - I
+    - N
+    - E
+  - id: en-0036
+    lang: en
+    rank: 1
+    answer: FOREST
+    clue: A large area covered with trees
+    fact: 
+    tiles:
+    - F
+    - O
+    - R
+    - E
+    - S
+    - T
+  - id: en-0037
+    lang: en
+    rank: 1
+    answer: GLOVE
+    clue: Something you wear on your hand, with a place for each finger
+    fact: 
+    tiles:
+    - G
+    - L
+    - O
+    - V
+    - E
+  - id: en-0038
+    lang: en
+    rank: 1
+    answer: HARBOR
+    clue: A safe place on the coast where boats stay
+    fact: 
+    tiles:
+    - H
+    - A
+    - R
+    - B
+    - O
+    - R
+  - id: en-0039
+    lang: en
+    rank: 1
+    answer: IGLOO
+    clue: A dome-shaped house made of blocks of snow
+    fact: 
+    tiles:
+    - I
+    - G
+    - L
+    - O
+    - O
+  - id: en-0040
+    lang: en
+    rank: 1
+    answer: JUNGLE
+    clue: A thick, hot, wet forest full of plants and animals
+    fact: 
+    tiles:
+    - J
+    - U
+    - N
+    - G
+    - L
+    - E
+  - id: en-0041
+    lang: en
+    rank: 1
+    answer: KITTEN
+    clue: A young cat
+    fact: 
+    tiles:
+    - K
+    - I
+    - T
+    - T
+    - E
+    - N
+  - id: en-0042
+    lang: en
+    rank: 1
+    answer: LADDER
+    clue: Something with steps you climb to reach high places
+    fact: 
+    tiles:
+    - L
+    - A
+    - D
+    - D
+    - E
+    - R
+  - id: en-0043
+    lang: en
+    rank: 1
+    answer: MARKET
+    clue: A place where people buy and sell food and goods
+    fact: 
+    tiles:
+    - M
+    - A
+    - R
+    - K
+    - E
+    - T
+  - id: en-0044
+    lang: en
+    rank: 1
+    answer: NEEDLE
+    clue: A thin pointed tool used for sewing
+    fact: 
+    tiles:
+    - N
+    - E
+    - E
+    - D
+    - L
+    - E
+  - id: en-0045
+    lang: en
+    rank: 1
+    answer: OCEAN
+    clue: A very large body of salt water
+    fact: 
+    tiles:
+    - O
+    - C
+    - E
+    - A
+    - N
+  - id: en-0046
+    lang: en
+    rank: 1
+    answer: PARROT
+    clue: A bright-coloured bird that can copy words
+    fact: 
+    tiles:
+    - P
+    - A
+    - R
+    - R
+    - O
+    - T
+  - id: en-0047
+    lang: en
+    rank: 1
+    answer: PUZZLE
+    clue: A game or problem that makes you think to solve it
+    fact: 
+    tiles:
+    - P
+    - U
+    - Z
+    - Z
+    - L
+    - E
+  - id: en-0048
+    lang: en
+    rank: 1
+    answer: RAINBOW
+    clue: An arc of colours in the sky after rain
+    fact: 
+    tiles:
+    - R
+    - A
+    - I
+    - N
+    - B
+    - O
+    - W
+  - id: en-0049
+    lang: en
+    rank: 1
+    answer: SPIDER
+    clue: A small creature with eight legs that spins webs
+    fact: 
+    tiles:
+    - S
+    - P
+    - I
+    - D
+    - E
+    - R
+  - id: en-0050
+    lang: en
+    rank: 1
+    answer: TICKET
+    clue: A small paper that lets you ride a train or enter a show
+    fact: 
+    tiles:
+    - T
+    - I
+    - C
+    - K
+    - E
+    - T
+  - id: en-0051
+    lang: en
+    rank: 1
+    answer: VALLEY
+    clue: Low land between hills or mountains
+    fact: 
+    tiles:
+    - V
+    - A
+    - L
+    - L
+    - E
+    - Y
+  - id: en-0052
+    lang: en
+    rank: 1
+    answer: WIZARD
+    clue: A man in stories who can do magic
+    fact: 
+    tiles:
+    - W
+    - I
+    - Z
+    - A
+    - R
+    - D
+  - id: en-0053
+    lang: en
+    rank: 1
+    answer: YOGURT
+    clue: A thick creamy food made from milk
+    fact: 
+    tiles:
+    - Y
+    - O
+    - G
+    - U
+    - R
+    - T
+  - id: en-0054
+    lang: en
+    rank: 1
+    answer: ZEBRA
+    clue: An African animal like a horse with black and white stripes
+    fact: 
+    tiles:
+    - Z
+    - E
+    - B
+    - R
+    - A
+  - id: en-0055
+    lang: en
+    rank: 1
+    answer: COMPASS
+    clue: A tool with a needle that always points north
+    fact: 
+    tiles:
+    - C
+    - O
+    - M
+    - P
+    - A
+    - S
+    - S
+  - id: en-0056
+    lang: en
+    rank: 1
+    answer: LANTERN
+    clue: A lamp with a case around it that you can carry
+    fact: 
+    tiles:
+    - L
+    - A
+    - N
+    - T
+    - E
+    - R
+    - N
+  - id: en-0057
+    lang: en
+    rank: 1
+    answer: BLANKET
+    clue: A warm cover you put on a bed
+    fact: 
+    tiles:
+    - B
+    - L
+    - A
+    - N
+    - K
+    - E
+    - T
+  - id: en-0058
+    lang: en
+    rank: 1
+    answer: CHIMNEY
+    clue: A tall pipe that lets smoke out of a house
+    fact: 
+    tiles:
+    - C
+    - H
+    - I
+    - M
+    - N
+    - E
+    - Y
+  - id: en-0059
+    lang: en
+    rank: 1
+    answer: DOLPHIN
+    clue: A smart, friendly sea mammal that jumps and plays
+    fact: 
+    tiles:
+    - D
+    - O
+    - L
+    - P
+    - H
+    - I
+    - N
+  - id: en-0060
+    lang: en
+    rank: 1
+    answer: GALAXY
+    clue: A huge group of billions of stars, like the Milky Way
+    fact: 
+    tiles:
+    - G
+    - A
+    - L
+    - A
+    - X
+    - Y

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07131ffe4fcd744589d22120e0043793, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Lumi.Core::Lumi.Core.GameConfig
+  letterDockSize: 12
+  minDistractors: 2
+  khmerDistractors: 4
+  khmerDockMax: 10
+  freeHintsPerDay: 5
+  revealCostSparks: 60
+  clearWrongCostSparks: 90
+  solveCostSparks: 200
+  solveReward: 25
+  maxStreakMultiplier: 3
+  rankUpReward: 300
+  wordsPerRank: 60

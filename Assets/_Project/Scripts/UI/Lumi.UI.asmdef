@@ -1,0 +1,6 @@
+{
+  "name": "Lumi.UI",
+  "rootNamespace": "Lumi.UI",
+  "references": ["Lumi.Core", "Lumi.Data", "Lumi.Gameplay", "Unity.InputSystem"],
+  "autoReferenced": true
+}

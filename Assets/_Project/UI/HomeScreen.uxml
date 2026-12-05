@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Project/UI/Lumi.uss" />
+    <ui:VisualElement name="root" class="lumi-root theme-night-sky">
+        <ui:VisualElement name="safe" class="safe">
+            <ui:VisualElement class="page">
+                <ui:VisualElement class="top-bar" style="justify-content: flex-end;">
+                    <ui:VisualElement class="pill">
+                        <ui:VisualElement class="coin" />
+                        <ui:Label name="sparks" text="0" class="display" style="font-size: 50px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label text="Lumi" class="home-title display" />
+                <ui:Label text="Words" class="home-title display home-title-accent" style="margin-top: -40px;" />
+                <ui:Label name="progress" text="EN · word 1 of 60" class="home-sub muted" />
+                <ui:VisualElement class="lang-row">
+                    <ui:Button name="lang-en" text="EN" class="lang-btn" />
+                    <ui:Button name="lang-fr" text="FR" class="lang-btn" />
+                    <ui:Button name="lang-es" text="ES" class="lang-btn" />
+                    <ui:Button name="lang-km" text="ខ្មែរ" class="lang-btn km-font" />
+                </ui:VisualElement>
+                <ui:VisualElement class="spacer" />
+                <ui:Button name="play" text="Play" class="btn btn-primary" style="height: 190px; font-size: 72px;" />
+                <ui:Button name="reset" text="Reset progress (dev)" class="btn" style="margin-top: 40px; height: 120px; font-size: 36px;" />
+                <ui:Label text="Temporary home screen · full Home comes in Phase 6" class="muted" style="-unity-text-align: middle-center; margin-top: 30px; font-size: 30px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
